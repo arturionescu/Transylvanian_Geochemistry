@@ -1,0 +1,25 @@
+<div class="pdf-container">
+
+    <iframe
+        src="{{ '/assets/pdfjs/web/viewer.html' | relative_url }}?file={{ include.file | relative_url | url_encode }}"
+        width="100%"
+        height="{{ include.height | default: '800px' }}"
+        style="border: 1px solid #ddd; border-radius: 8px;"
+        title="{{ include.title | default: 'PDF document' | escape }}"
+        loading="lazy"
+        allowfullscreen>
+    </iframe>
+
+    <p style="text-align: center;">
+        <a href="{{ include.file | relative_url }}"
+           target="_blank" rel="noopener">
+           Open PDF in new tab
+        </a>
+        |
+        <a href="{{ include.file | relative_url }}"
+           download>
+           Download PDF
+        </a>
+    </p>
+
+</div>
