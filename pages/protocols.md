@@ -28,36 +28,30 @@ learn from collaborators and gain experience in new environments.
 
 {% include pdf-viewer.html
    file="/assets/pdf/1_TGRG_Fieldwork_Expedition_Guidelines_V1.pdf"
-   title="Sampling Handbook"
-   height="800px"
+   title="Fieldwork Guide"
 %}
 
 {% include pdf-viewer.html
    file="/assets/pdf/2_TGRG_handbook_V2.pdf"
-   title="Sampling Handbook"
-   height="800px"
+   title="Handbook"
 %}
 
 {% include pdf-viewer.html
    file="/assets/pdf/3_TGRG_Sampling_Handbook_V2.pdf"
    title="Sampling Handbook"
-   height="800px"
 %}
 
 {% include pdf-viewer.html
    file="/assets/pdf/4_TGRG_Field_Safety_Handbook_V1.pdf"
-   title="Sampling Handbook"
-   height="800px"
+   title="Field Safety"
 %}
 
 {% include pdf-viewer.html
    file="/assets/pdf/5_TGRG_Field_Medical_Kits_V1.pdf"
-   title="Sampling Handbook"
-   height="800px"
+   title="Medical Kits"
 %}
 
 {% include pdf-viewer.html
    file="/assets/pdf/6_TGRG_Cold_Weather_Calorie_and_Snack_Guide_V1.pdf"
-   title="Sampling Handbook"
-   height="800px"
+   title="Cold Weather"
 %}
