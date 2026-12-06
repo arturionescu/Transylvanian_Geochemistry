@@ -1,0 +1,13 @@
+# Keys match the name field in _previousmemb.
+# Each thesis value is a publication id from _data/publications.yml.
+catalincirje:
+  thesis: cirje-2026
+  fieldwork:
+    - title: "Where Science Meets Collaboration"
+      url: /science-and-colalboration/
+
+elodkomives:
+  thesis: komives-2025
+
+kingapako:
+  thesis: pako-2026
