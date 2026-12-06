@@ -105,4 +105,4 @@ description: A little more about the science produced in the framework of the gr
 
 ## Interships
 
-1. "Present and past deep carbon emissions in the Carpathian mofettic area" by Alessandra Ariano, University of Perugia, Department of Physics and Geology, from the Doctoral School of Earth System and Global Changes
+1. "Present and past deep carbon emissions in the Carpathian mofettic area" by Alessandra Ariano, University of Perugia, Department of Physics and Geology, from the Doctoral School of Earth System and Global Changes, 2023.
