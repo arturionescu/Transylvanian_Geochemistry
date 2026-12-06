@@ -17,7 +17,7 @@ layout: page
 
   <p>{{ page.bio }}</p>
 
-{% assign has_projects = false %}
+{% include member-project-logos.html member=page %}
 
 {% for project in site.data.projects %}
   {% if project.team contains page.name %}
