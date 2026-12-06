@@ -7,11 +7,11 @@
   description: "Thermal waters, karst circulation, and water–rock interactions."
 
 - slug: carbochron
-  title: "CARBOCHRON — Carpathian Carbon Emissions"
+  title: "CARBOCHRON: Carpathian Carbon Emissions"
   description: "Reconstructing present and past deep-carbon emissions."
 
 - slug: ursu
-  title: "Lacul Ursu — The Carbon Mystery"
+  title: "Lacul Ursu: The Carbon Mystery"
   description: "Carbon cycling and fluid geochemistry in a heliothermal lake."
 
 - slug: baraolt
@@ -23,11 +23,11 @@
   description: "Sulfur-rich cave fluids and their geochemical environments."
 
 - slug: covasna
-  title: "Covasna — Topo-Transylvania"
+  title: "Covasna: Topo-Transylvania"
   description: "Mapping Earth's hidden forces and geological gas emissions."
 
 - slug: lazarfalva
-  title: "Lazárfalva — Living Along Volcanic Carbon Dioxide"
+  title: "Lazárfalva:Living Along Volcanic Carbon Dioxide"
   description: "Natural CO₂ emissions and their environmental interactions."
 
 - slug: movile
@@ -35,7 +35,7 @@
   description: "Fluid geochemistry and chemoautotrophic cave ecosystems."
 
 - slug: buzau
-  title: "Geoseep Methane — The Pulse of Buzău County"
+  title: "Geoseep Methane: The Pulse of Buzău County"
   description: "Methane seeps and associated geological processes."
 
 - slug: megaco2
@@ -67,7 +67,7 @@
   description: "Cryogeochemistry and frozen cave environments."
 
 - slug: cagua
-  title: "From Acid to Life — Cagua Volcano"
+  title: "From Acid to Life: Cagua Volcano"
   description: "Hydrothermal fluid chemistry and extreme environments."
 
 - slug: history
@@ -79,7 +79,7 @@
   description: "Living with the Earth's hidden gases."
 
 - slug: erdoviz
-  title: "Erdővíz — From Rain to Mineral Springs"
+  title: "Erdővíz:From Rain to Mineral Springs"
   description: "Water isotopes and mineral-water chemistry in Erdővidék."
 
 - slug: pixels
@@ -91,9 +91,9 @@
   description: "Connecting sulfur geochemistry and geomicrobiology."
 
 - slug: serpenth2
-  title: "SERPENTH2"
+  title: "SerpentH2"
   description: "Structural controls on serpentinization and natural hydrogen."
 
 - slug: seep_frontiers
-  title: "Into the Seep — Microbial Frontiers"
+  title: "Into the Seep: Microbial Frontiers"
   description: "Exploring microbial communities in terrestrial hydrocarbon seeps."
