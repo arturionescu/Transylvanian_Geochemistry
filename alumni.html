@@ -11,151 +11,57 @@ permalink: /alumni/
     always part of the story.</h2>
 <p>Our former members have contributed to the growth of the group<br>
    through fieldwork, research, ideas, design and collaboration.<br>
-   Some joined us as students, others as researchers or specialists,<br> 
+   Some joined us as students, others as researchers or specialists,<br>
    but each helped shape the group along the way.<br>
    Their paths may now lead elsewhere,<br>
    but their work, curiosity and memories remain part of the group.</p>
-<h2>Different journeys. Shared science.<br> 
+<h2>Different journeys. Shared science.<br>
     Always part of the team.</h2>
 
-  <div class="tgrg-alumni-grid">
-    {% for alumnus in site.previousmemb %}
-      {% assign contributions = site.data.alumni_contributions[alumnus.name] %}
-      {% assign thesis = nil %}
-      {% if contributions.thesis %}
-        {% assign thesis = site.data.publications | where: "id", contributions.thesis | first %}
-      {% endif %}
+<div class="staff">
+  <div class="item">
+    <section class="staff">
+      <div class="details">
+        {% for alumnus in site.previousmemb %}
+          {% assign contributions = site.data.alumni_contributions[alumnus.name] %}
+          {% assign thesis = nil %}
+          {% if contributions.thesis %}
+            {% assign thesis = site.data.publications | where: "id", contributions.thesis | first %}
+          {% endif %}
 
-      {% capture project_links %}
-        {% for project in site.data.projects %}
-          {% if project.team contains alumnus.name %}
-            {% assign project_url = '/pages/research_projects/' | append: project.slug | append: '/' %}
-            <li><a href="{{ project_url | relative_url }}">{{ project.title | escape }}</a></li>
+          <h2 class="name" id="alumnus-{{ alumnus.name | escape }}">
+            {% if alumnus.photo %}
+              <img class="img-rounded" src="{{ alumnus.photo | relative_url }}" width="300" alt="">
+            {% endif %}
+            <a href="{{ alumnus.url | relative_url }}">{{ alumnus.display_name | escape }}</a>
+            {% if alumnus.position %}
+              <p class="position">{{ alumnus.position | escape }}</p>
+            {% endif %}
+          </h2>
+
+          {% if alumnus.bio %}
+            <p>{{ alumnus.bio | escape }}</p>
+          {% endif %}
+
+          {% include member-project-logos.html member=alumnus %}
+
+          {% if thesis %}
+            <h3>Thesis</h3>
+            <p>{{ thesis.title | escape }}{% if thesis.year %} ({{ thesis.year }}){% endif %}</p>
+          {% endif %}
+
+          {% if contributions.fieldwork.size > 0 %}
+            <h3>Fieldwork</h3>
+            <ul>
+              {% for report in contributions.fieldwork %}
+                <li><a href="{{ report.url | relative_url }}">{{ report.title | escape }}</a></li>
+              {% endfor %}
+            </ul>
           {% endif %}
         {% endfor %}
-      {% endcapture %}
-      {% assign project_links = project_links | strip %}
-
-      <article class="tgrg-alumni-card" aria-labelledby="alumnus-{{ alumnus.name | escape }}">
-        <header class="tgrg-alumni-card-header">
-          {% if alumnus.photo %}
-            <img class="tgrg-alumni-photo" src="{{ alumnus.photo | relative_url }}"
-                 width="84" height="84" alt="" loading="lazy">
-          {% endif %}
-          <div>
-            <h2 id="alumnus-{{ alumnus.name | escape }}">
-              <a href="{{ alumnus.url | relative_url }}">{{ alumnus.display_name | escape }}</a>
-            </h2>
-            {% if alumnus.position %}
-              <p class="tgrg-alumni-position">{{ alumnus.position | escape }}</p>
-            {% endif %}
-          </div>
-        </header>
-
-        {% if alumnus.bio %}
-          <p>{{ alumnus.bio | escape }}</p>
-        {% endif %}
-
-        {% if thesis %}
-          <h3>Thesis</h3>
-          <p>
-            {{ thesis.title | escape }}
-            {% if thesis.year %}<span class="tgrg-alumni-year">({{ thesis.year }})</span>{% endif %}
-          </p>
-        {% endif %}
-
-        {% if project_links != '' %}
-          <h3>Research projects</h3>
-        {% include member-project-logos.html member=alumnus %}
-        {% endif %}
-
-        {% if contributions.fieldwork.size > 0 %}
-          <h3>Fieldwork</h3>
-          <ul>
-            {% for report in contributions.fieldwork %}
-              <li><a href="{{ report.url | relative_url }}">{{ report.title | escape }}</a></li>
-            {% endfor %}
-          </ul>
-        {% endif %}
-      </article>
-    {% endfor %}
+      </div>
+    </section>
   </div>
+</div>
 
-  <p class="tgrg-alumni-catalogue">
-    <a href="{{ '/science/' | relative_url }}">Browse the publications and thesis catalogue</a>
-  </p>
-</section>
-
-<style>
-  .tgrg-alumni-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr));
-    gap: 1.25rem;
-    margin-top: 1.75rem;
-  }
-
-  .tgrg-alumni-card {
-    align-self: start;
-    min-width: 0;
-    padding: 1.25rem;
-    border: 1px solid rgba(95, 116, 105, .4);
-    border-radius: .75rem;
-  }
-
-  .tgrg-alumni-card-header {
-    display: flex;
-    align-items: flex-start;
-    gap: 1rem;
-    margin-bottom: 1rem;
-  }
-
-  .tgrg-alumni-card .tgrg-alumni-photo {
-    flex: 0 0 84px;
-    width: 84px;
-    height: 84px;
-    margin: 0;
-    border-radius: .5rem;
-    object-fit: cover;
-    object-position: center 35%;
-  }
-
-  .tgrg-alumni-card h2,
-  .tgrg-alumni-card h3 {
-    text-transform: none;
-    letter-spacing: normal;
-  }
-
-  .tgrg-alumni-card h2 {
-    margin: 0;
-    font-size: 1.2rem;
-    line-height: 1.35;
-  }
-
-  .tgrg-alumni-card h3 {
-    margin: 1rem 0 .25rem;
-    font-size: 1rem;
-  }
-
-  .tgrg-alumni-card p,
-  .tgrg-alumni-card ul {
-    margin: 0;
-  }
-
-  .tgrg-alumni-card .tgrg-alumni-position {
-    margin-top: .3rem;
-    font-size: .92em;
-    line-height: 1.45;
-  }
-
-  .tgrg-alumni-card ul {
-    padding-left: 1.25rem;
-  }
-
-  .tgrg-alumni-year {
-    white-space: nowrap;
-  }
-
-  .tgrg-alumni-catalogue {
-    margin-top: 1.5rem;
-  }
-</style>
+<p><a href="{{ '/science/' | relative_url }}">Browse the publications and thesis catalogue</a></p>
