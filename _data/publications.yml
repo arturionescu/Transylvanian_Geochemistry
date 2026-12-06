@@ -1,0 +1,115 @@
+  type: thesis
+  year: 2026
+  title: Investigation of water-rock-gas interactions in Covasna using chemical and isotopic analyses
+  authors: Iulia-Georgiana Ungur
+  venue: Babeș-Bolyai University, Faculty of Environmental Science and Engineering
+  details: BSc thesis
+  topics:
+    - Water–Gas–Rock Interactions
+    - Hydrogeochemistry
+  members: []
+  projects: []
+- id: thesis-08
+  type: thesis
+  year: 2026
+  title: Monitoring CO₂ and H₂S emissions in the Covasna area using low-cost MultiGAS stations
+  authors: Ioan Chis
+  venue: Babeș-Bolyai University, Faculty of Environmental Science and Engineering
+  details: BSc thesis (in Romanian)
+  topics:
+    - Gas Monitoring
+    - Geogenic Gas Emissions
+  members: []
+  projects: []
+- id: thesis-07
+  type: thesis
+  year: 2026
+  title: "Risk associated with natural CO₂ emissions in anthropized areas: A case study of Lăzărești"
+  authors: Catalin-George Cirje
+  venue: Babeș-Bolyai University, Faculty of Environmental Science and Engineering
+  details: BSc thesis (in Romanian)
+  topics:
+    - Geogenic Gas Hazards
+    - Deep Carbon
+  members: []
+  projects: []
+- id: thesis-06
+  type: thesis
+  year: 2025
+  title: Inventory of mineral waters and deep carbon emissions in the Baraolt Mountains
+  authors: Botond Holinka
+  venue: Babeș-Bolyai University, Faculty of Environmental Science and Engineering
+  details: BSc thesis (in Hungarian)
+  topics:
+    - Hydrogeochemistry
+    - Deep Carbon
+  members: []
+  projects: []
+- id: thesis-05
+  type: thesis
+  year: 2025
+  title: Eruption history of the Pokolsár mud volcano in Covasna and its relationship with Vrancea seismicity
+  authors: Elod Komives
+  venue: Babeș-Bolyai University, Faculty of Environmental Science and Engineering
+  details: BSc thesis (in Hungarian)
+  topics:
+    - Mud Volcanoes
+    - Seismicity
+  members: []
+  projects: []
+- id: thesis-04
+  type: thesis
+  year: 2019
+  title: Hydrogeological characteristics of the mineral waters in the Eastern Carpathians
+  authors: Anita Szocs
+  venue: Babes-Bolyai University, Faculty of Environmental Science and Engineering
+  details: BSc thesis (in Romanian)
+  topics:
+    - Hydrogeochemistry
+  members: []
+  projects: []
+- id: thesis-03
+  type: thesis
+  year: 2017
+  title: Geochemical evaluation of the mineral waters in Covasna city, Romania
+  authors: Anamaria Sarlea
+  venue: Babes-Bolyai University, Faculty of Environmental Science and Engineering
+  details: MSc thesis (in Romanian)
+  topics:
+    - Hydrogeochemistry
+  members: []
+  projects: []
+- id: thesis-02
+  type: thesis
+  year: 2017
+  title: Geochemical evaluation of the mineral waters in the Middle Ciuc Basin, and quantification of the CO2 and CH4 emissions
+  authors: Attila Ferencz
+  venue: Babes-Bolyai University, Faculty of Biology and Geology, Department of Geology
+  details: BSc thesis (in Hungarian)
+  topics:
+    - Hydrogeochemistry
+    - Geogenic Gas Emissions
+  members: []
+  projects: []
+- id: thesis-01
+  type: thesis
+  year: 2017
+  title: Gas seepage investigations around Korund locality (CO2 and CH4)
+  authors: Levente Ravasz
+  venue: Babes-Bolyai University, Faculty of Geography
+  details: BSc thesis (in Hungarian)
+  topics:
+    - Hydrocarbon Seeps
+    - Gas Geochemistry
+  members: []
+  projects: []
+- id: internship-01
+  type: internship
+  title: Present and past deep carbon emissions in the Carpathian mofettic area
+  authors: Alessandra Ariano
+  venue: University of Perugia, Department of Physics and Geology, from the Doctoral School of Earth System and Global Changes
+  details: Research internship
+  topics:
+    - Deep Carbon
+  members: []
+  projects: []
