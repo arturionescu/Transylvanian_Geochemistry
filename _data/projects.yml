@@ -1,0 +1,99 @@
+- slug: carpathians
+  title: "Discovering the Carpathian Volcanism"
+  description: "Exploring volcanism and its geological evolution in the Carpathians."
+
+- slug: herculane
+  title: "Thermal Karst of Herculane"
+  description: "Thermal waters, karst circulation, and water–rock interactions."
+
+- slug: carbochron
+  title: "CARBOCHRON — Carpathian Carbon Emissions"
+  description: "Reconstructing present and past deep-carbon emissions."
+
+- slug: ursu
+  title: "Lacul Ursu — The Carbon Mystery"
+  description: "Carbon cycling and fluid geochemistry in a heliothermal lake."
+
+- slug: baraolt
+  title: "Mineral Waters of the Baraolt Mountains"
+  description: "Investigating the geochemistry of natural mineral waters."
+
+- slug: albania
+  title: "Sulfidic Caves of Albania"
+  description: "Sulfur-rich cave fluids and their geochemical environments."
+
+- slug: covasna
+  title: "Covasna — Topo-Transylvania"
+  description: "Mapping Earth's hidden forces and geological gas emissions."
+
+- slug: lazarfalva
+  title: "Lazárfalva — Living Along Volcanic Carbon Dioxide"
+  description: "Natural CO₂ emissions and their environmental interactions."
+
+- slug: movile
+  title: "Movile Cave"
+  description: "Fluid geochemistry and chemoautotrophic cave ecosystems."
+
+- slug: buzau
+  title: "Geoseep Methane — The Pulse of Buzău County"
+  description: "Methane seeps and associated geological processes."
+
+- slug: megaco2
+  title: "MEGA CO₂"
+  description: "Citizen-science monitoring of geological carbon dioxide."
+
+- slug: radon
+  title: "Radon Activity in Mineral and Thermal Waters"
+  description: "Investigating radon activity and water geochemistry."
+
+- slug: fluids_vs_rock
+  title: "From Fluids to Rocks"
+  description: "Connecting fluid geochemistry with igneous petrology."
+
+- slug: harghita_persani
+  title: "Harghita–Perșani"
+  description: "Investigating water–gas–rock interactions."
+
+- slug: budos
+  title: "Torjai Büdös Barlang"
+  description: "Mineral geochemistry in a volcanic gas cave."
+
+- slug: cosmogenic
+  title: "Where Water Meets Time"
+  description: "Hydrology and cosmogenic isotopes."
+
+- slug: scarisoara
+  title: "Scărișoara Ice Cave"
+  description: "Cryogeochemistry and frozen cave environments."
+
+- slug: cagua
+  title: "From Acid to Life — Cagua Volcano"
+  description: "Hydrothermal fluid chemistry and extreme environments."
+
+- slug: history
+  title: "History of CO₂ Emission Research"
+  description: "Historical investigations of Eastern Carpathian gas emissions."
+
+- slug: breath_carpathians
+  title: "Breath of the Carpathians"
+  description: "Living with the Earth's hidden gases."
+
+- slug: erdoviz
+  title: "Erdővíz — From Rain to Mineral Springs"
+  description: "Water isotopes and mineral-water chemistry in Erdővidék."
+
+- slug: pixels
+  title: "From Pixels to Chemistry"
+  description: "Developing accessible optical techniques for field chemistry."
+
+- slug: sulfur_nexus
+  title: "Baia di Levante Sulfur Nexus"
+  description: "Connecting sulfur geochemistry and geomicrobiology."
+
+- slug: serpenth2
+  title: "SERPENTH2"
+  description: "Structural controls on serpentinization and natural hydrogen."
+
+- slug: seep_frontiers
+  title: "Into the Seep — Microbial Frontiers"
+  description: "Exploring microbial communities in terrestrial hydrocarbon seeps."
