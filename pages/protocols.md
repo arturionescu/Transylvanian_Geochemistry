@@ -34,30 +34,35 @@ learn from collaborators and gain experience in new environments.
 %}
 
 **General Handbook**
+
 {% include pdf-viewer.html
    file="/assets/pdf/2_TGRG_handbook_V2.pdf"
    title="Handbook"
 %}
 
 **Samling Handbook**
+
 {% include pdf-viewer.html
    file="/assets/pdf/3_TGRG_Sampling_Handbook_V2.pdf"
    title="Sampling Handbook"
 %}
 
 **Field Safety Handbook**
+
 {% include pdf-viewer.html
    file="/assets/pdf/4_TGRG_Field_Safety_Handbook_V1.pdf"
    title="Field Safety"
 %}
 
 **Medical Kits**
+
 {% include pdf-viewer.html
    file="/assets/pdf/5_TGRG_Field_Medical_Kits_V1.pdf"
    title="Medical Kits"
 %}
 
 **Cold Weather Guide**
+
 {% include pdf-viewer.html
    file="/assets/pdf/6_TGRG_Cold_Weather_Calorie_and_Snack_Guide_V1.pdf"
    title="Cold Weather"
