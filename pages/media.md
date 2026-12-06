@@ -4,38 +4,223 @@ menu: false
 date: '2022-04-25 01:53:59'
 title: Media
 permalink: /media/
-description: 
+description: Media coverage, films and public outreach from the Transylvanian Geochemistry Research Group.
+coverage:
+  - title: "Volcanic lakes workshop held in San Pablo City"
+    source: "CIO San Pablo · Bagong San Pablo News Updates"
+    description: "Facebook news reel reporting on the volcanic lakes workshop in San Pablo City, Philippines."
+    url: "https://www.facebook.com/share/v/1DF5hiaYSF/"
+    facebook: "https://www.facebook.com/reel/2007469423142404/"
+    portrait: true
+  - title: "International scientists hold a workshop at Lakes Pandin and Mojicap"
+    source: "CIO San Pablo · Bagong San Pablo News Updates"
+    description: "Facebook news reel covering the workshop in San Pablo, Philippines."
+    url: "https://web.facebook.com/share/v/1CU47mTGh4/"
+    facebook: "https://www.facebook.com/reel/3954191938209641/"
+    portrait: true
+  - title: "Hányadán állunk a vulkáni gázokkal és az ásványvizekkel?"
+    source: "Kolozsvári Rádió"
+    date_label: "21 August 2025"
+    language: Hungarian
+    description: "Gergely Zsuzsa and Ferencz Zsolt interview Artur Ionescu about volcanic gases and mineral waters."
+    url: "https://www.kolozsvariradio.ro/2025/08/21/hanyadan-allunk-a-vulkani-gazokkal-es-az-asvanyvizekkel/"
+  - title: "Artur Ionescu on his visit to Vulcano"
+    source: "Kolozsvári Rádió · Hangoló"
+    language: Hungarian
+    description: "A radio interview excerpt about his visit to the island of Vulcano, shared on Facebook."
+    url: "https://fb.watch/LlEGZo9MkR/"
+    facebook: "https://www.facebook.com/kolozsvariradio/videos/1467937562027177/"
+  - title: "Artur Ionescu on volcanic lakes research in the Philippines"
+    source: "Kolozsvári Rádió · Hangoló"
+    language: Hungarian
+    description: "A radio interview about his trip to the Philippines and his election as international secretary of the Commission on Volcanic Lakes."
+    url: "https://fb.watch/LlEHRaffyR/"
+    facebook: "https://www.facebook.com/kolozsvariradio/videos/1418786786220702/"
+  - title: "Research and conservation at Lake Saint Anne"
+    source: "Krónika"
+    language: Hungarian
+    description: "Coverage of the first joint IAVCEI workshop on volcanic gases and volcanic lakes."
+    url: "https://kronikaonline.ro/szines/a-kutatasok-es-termeszetvedelmi-intezkedesek-segitenek-a-szent-anna-tavat-jo-allapotban-atadni-a-kovetkezo-generacioknak"
+  - title: "Lagos Vulcânicos. Investigadores internacionais em São Miguel"
+    source: RTP
+    date_label: "2023"
+    language: Portuguese
+    description: "Television coverage of the volcanic lakes workshop in the Azores."
+    url: "https://www.rtp.pt/noticias/pais/lagos-vulcanicos-investigadores-internacionais-em-sao-miguel_v1511543"
+  - title: "Vorstoß ins Innere eines Vulkans"
+    source: GEO
+    date_label: "January 2022"
+    language: German
+    description: "A magazine report on the Mount St. Helens glacier caves."
+    url: "https://www.geo.de/wissen/mount-st--helens--mein-trip-in-den-feuerberg-31439832.html"
+  - title: "Sampling in Triglav National Park"
+    source: "Acta Triglavensia"
+    date_label: "December 2019"
+    language: Slovenian
+    description: "A notice in the park’s official journal."
+    url: "https://drive.google.com/file/d/1DR7xE6DUKX9HkR7YWx0KwSO7_TKG0BLJ/view?usp=sharing"
+  - title: "Sampling natural gas springs and mineral waters"
+    source: "Geological Survey of Slovenia"
+    date_label: "4 June 2019"
+    language: Slovenian
+    url: "https://www.geo-zs.si/index.php/47-slovenian/novice/533-vzor%C4%8Denje-naravnih-izvirov-plina-co2-in-mineralne-vode-4-6-2019"
+  - title: "Investigating the Origins of Carbon Degassing in Romania"
+    source: "Deep Carbon Observatory"
+    date_label: "22 October 2018"
+    description: "A field report on the Discovering the Carpathian Volcanism expedition."
+    url: "https://drive.google.com/file/d/166678PsyW17zGcLm9SZFv2lUI4pOSWeU/view?usp=sharing"
+  - title: "Etnalogia"
+    source: "Nyitott Szemmel"
+    date_label: "27 October 2016"
+    description: "A conversation with Laczko Vass Robert about the first Etna International Training School of Geochemistry."
+    url: "https://drive.google.com/file/d/1-e0phcXL16HMzeXATKnb6RdAKbobAm-E/view?usp=sharing"
+  - title: "Lelegzetelallito het az Etnan"
+    source: "Krónika"
+    date_label: "August 2016"
+    language: Hungarian
+    description: "A newspaper interview about the group’s first Etna volcano experience."
+    url: "https://drive.google.com/file/d/1sPlhTPdnKrvAT4kw3FvELY0IOanbrkWn/view?usp=sharing"
+films:
+  - title: "Volcanic Glacier"
+    video: "F-XPr6kpWP4"
+    watch: "https://www.youtube.com/watch?v=F-XPr6kpWP4&t=17s"
+    description: "A short film from the Mount St. Helens expedition, with additional scenes from Jason Nelson (Visual Adventures)."
+  - title: "A World of Snow and Ice"
+    video: "MVCfNZWki04"
+    description: "A collection of video clips."
+  - title: "Drone flight in the Mt. St. Helens Glacier Caves"
+    video: "Uw-9ytq0x0E"
+outreach:
+  - title: "IAVCEI-CVL 12"
+    url: "https://drive.google.com/file/d/1SYylqEmV32T7Pix5vf4Nq228vqqHwWQB/view?usp=sharing"
+    drive_file: "1SYylqEmV32T7Pix5vf4Nq228vqqHwWQB"
+  - title: "11th Workshop on Volcanic Lakes"
+    date_label: "Azores · 2023"
+    description: "The workshop review film and event website."
+    url: "https://cvl11workshop.wixsite.com/2023"
+    video: "aaBeS4lbTk0"
 ---
+
 # The Transylvanian Geochemistry Research Group in the media
 
-Follow our hashtag [#transylvaniangeochem](https://www.instagram.com/transylvanian_geochem_rg/) on Instagram to stay updated on our work and activities!
+Interviews, press coverage, films and outreach from the group’s fieldwork and research.
 
-Here some highligts of our media appearances and some of our outreach events of the group and team members.
+<div class="tgrg-media">
+  <nav class="media-nav" aria-label="Media sections">
+    <a href="#coverage">Press and interviews</a>
+    <a href="#films">Films and field footage</a>
+    <a href="#outreach">Workshops and outreach</a>
+  </nav>
 
-- Interview about the first Etna volcano experince in Kronika newspaper: "[Lelegzetelallito het az Etnan](https://drive.google.com/file/d/1sPlhTPdnKrvAT4kw3FvELY0IOanbrkWn/view?usp=sharing)" (in Hungarian) - appered im August 2016
+  {% assign sections = 'coverage|films|outreach' | split: '|' %}
+  {% assign headings = 'Press and interviews|Films and field footage|Workshops and outreach' | split: '|' %}
+  {% for section_id in sections %}
+    {% assign items = page[section_id] %}
+    <section aria-labelledby="{{ section_id }}">
+      <h2 id="{{ section_id }}">{{ headings[forloop.index0] }}</h2>
+      <div class="media-list">
+        {% for item in items %}
+          <article class="media-entry">
+            <h3>
+              {% if item.url and item.drive_file == nil %}
+                <a href="{{ item.url | escape }}">{{ item.title | escape }}</a>
+              {% else %}
+                {{ item.title | escape }}
+              {% endif %}
+            </h3>
+            {% if item.source or item.date_label or item.language %}
+              <p class="media-meta">
+                {{ item.source | escape }}
+                {% if item.date_label %}{% if item.source %} · {% endif %}{{ item.date_label | escape }}{% endif %}
+                {% if item.language %}{% if item.source or item.date_label %} · {% endif %}{{ item.language | escape }}{% endif %}
+              </p>
+            {% endif %}
+            {% if item.description %}<p>{{ item.description | escape }}</p>{% endif %}
+            {% if item.video %}
+              {% assign watch_url = 'https://www.youtube.com/watch?v=' | append: item.video %}
+              <iframe class="media-player"
+                      src="https://www.youtube.com/embed/{{ item.video | escape }}"
+                      title="{{ item.title | escape }}"
+                      loading="lazy"
+                      referrerpolicy="strict-origin-when-cross-origin"
+                      allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
+              <a href="{{ item.watch | default: watch_url | escape }}" aria-label="Watch {{ item.title | escape }} on YouTube">Watch on YouTube</a>
+            {% elsif item.facebook %}
+              <iframe class="media-player{% if item.portrait %} media-player-portrait{% endif %}"
+                      src="https://www.facebook.com/plugins/video.php?href={{ item.facebook | url_encode }}&amp;show_text=false"
+                      title="{{ item.title | escape }}"
+                      loading="lazy"
+                      allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
+              <a href="{{ item.url | escape }}" aria-label="Watch {{ item.title | escape }} on Facebook">Watch on Facebook</a>
+            {% elsif item.drive_file %}
+              <iframe class="media-player"
+                      src="https://drive.google.com/file/d/{{ item.drive_file | escape }}/preview"
+                      title="{{ item.title | escape }}"
+                      loading="lazy"
+                      allowfullscreen></iframe>
+              <a href="{{ item.url | escape }}" aria-label="Watch {{ item.title | escape }} on Google Drive">Watch on Google Drive</a>
+            {% endif %}
+          </article>
+        {% endfor %}
+      </div>
+    </section>
+  {% endfor %}
 
-- Interview about the 1st Etna International Training School of Geochemistry at "Nyitott Szemmel" entitled "[Etnalogia](https://drive.google.com/file/d/1-e0phcXL16HMzeXATKnb6RdAKbobAm-E/view?usp=sharing)" conversation evening with Laczko Vass Robert - 2016.10.27
+  <p class="media-social"><a href="https://www.instagram.com/transylvanian_geochem_rg/">Follow TGRG on Instagram</a></p>
+</div>
 
-- Field report on the expedition "Discovering the Carpathian Volcanism ("[Investigating the Origins of Carbon degassing in Romania](https://drive.google.com/file/d/166678PsyW17zGcLm9SZFv2lUI4pOSWeU/view?usp=sharing)") on te Deep Carbon Observatory website news section, 22.10.2018
+<style>
+  .tgrg-media {
+    box-sizing: border-box;
+    max-width: 50rem;
+    margin: 1.5rem auto;
+    padding-inline: 1.25rem;
+    font: 400 1.0625rem / 1.875rem "Titillium Web", "Helvetica Neue", Helvetica, sans-serif;
+  }
 
-- Appered in the Slovenian Geologic Surveys ("[Geoloski zavod Slovenije](https://www.geo-zs.si/index.php/47-slovenian/novice/533-vzor%C4%8Denje-naravnih-izvirov-plina-co2-in-mineralne-vode-4-6-2019)"), websites news section (in Slovenian), 04.06.2019
+  @media (min-width: 37.5rem) {
+    .tgrg-media { font-size: 1.25rem; }
+  }
 
-- A notice on our sampling in the Triglav National Park which is published in the official journal of the Park, "[Acta Triglavensia](https://drive.google.com/file/d/1DR7xE6DUKX9HkR7YWx0KwSO7_TKG0BLJ/view?usp=sharing)" (in Slovenian), December 2019.
+  .media-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .25rem 1rem;
+  }
 
-- Report in Geo Magazine "[Vorstoß ins Innere eines Vulkans](https://www.geo.de/wissen/mount-st--helens--mein-trip-in-den-feuerberg-31439832.html)" (Advance into the interior of a volcano in German) - appered in January 2022
+  .post-content .tgrg-media h2,
+  .post-content .tgrg-media h3,
+  .post-content .tgrg-media p {
+    max-width: none;
+    padding: 0;
+  }
 
-- "[Volcanic Glacier](https://www.youtube.com/watch?v=F-XPr6kpWP4&t=17s)" Short movie of the Mount Saint Helens expedition, and some extra scenes thanks to Jason Nelson (Visual Adventures) 
+  .post-content .tgrg-media h2 { margin: 1.75rem 0 .5rem; }
+  .post-content .tgrg-media h3 { margin: 0; font-size: 1.2rem; }
+  .post-content .tgrg-media p { margin: .25rem 0; }
+  .post-content .tgrg-media .media-meta { font-size: .9em; }
+  .post-content .tgrg-media .media-social { margin-top: 1.5rem; }
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/F-XPr6kpWP4" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+  .media-entry {
+    padding: .8rem 0;
+    border-block-start: 1px solid rgba(95, 116, 105, .4);
+    overflow-wrap: anywhere;
+  }
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/MVCfNZWki04" title="A World of Snow and Ice | Recent video clips" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  .post-content .tgrg-media .media-player {
+    box-sizing: border-box;
+    display: block;
+    width: 100%;
+    max-width: none;
+    aspect-ratio: 16 / 9;
+    height: auto;
+    margin: .5rem 0;
+    padding: 0;
+    border: 0;
+  }
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/Uw-9ytq0x0E" title="Drone flight in the Mt. St. Helens Glacier Caves" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-
-- Television apperence of the 11th IAVCEI Volcanic Lakes workshop on RTP, "[Lagos Vulcanicos. Investigadores internacionais em Sao Miguel](https://www.rtp.pt/noticias/pais/lagos-vulcanicos-investigadores-internacionais-em-sao-miguel_v1511543)" in Portugal.
-
-- Review movie on the "[11th IAVCEI_CVL](https://cvl11workshop.wixsite.com/2023)" workshop on volcanic lakes
-
-<iframe width="560" height="315" src="https://www.youtube.com/embed/aaBeS4lbTk0" title="11th  Workshop on Volcanic Lakes | Azores 2023" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-
-- Newspaper article about the first IAVCEI CCVG-CVL joint workshop, in Kronika, with the title "[A kutatasok es termeszetvedelmi intezkedesek segitenek a Szent Anna-tavat jo allapotban atadni a kovetkezo generacioknak](https://kronikaonline.ro/szines/a-kutatasok-es-termeszetvedelmi-intezkedesek-segitenek-a-szent-anna-tavat-jo-allapotban-atadni-a-kovetkezo-generacioknak?fbclid=IwY2xjawHWmvJleHRuA2FlbQIxMAABHU4xWSufiJyAFvqnkyL8QmU8_AMfQx6hQpDhmU5mneC9sbeVrlnP_xVUng_aem_gCyGst92JTtYYXBPiGtnjA#&gid=1&pid=2)" in Hungarian
+  .post-content .tgrg-media .media-player-portrait {
+    max-width: 22rem;
+    aspect-ratio: 9 / 16;
+  }
+</style>
