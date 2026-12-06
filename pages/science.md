@@ -9,8 +9,10 @@ description: A little more about the science produced in the framework of the gr
 
 # The Transylvanian Geochemsitry Research Group's scientific and technical products
 
-
 ## Articles
+28. Li Vigni L., Temovski M., Cardellini C., Molnár K., Ionescu A., Mirčovski V., Daskalopoulou K., Chiodini G., Parello F., D’Alessandro W. (2025). Toward Solving the Mystery of Elevated Tectonic Degassing in South Eastern Europe: Insights From Gas Discharges Along the Vardar Suture (North Macedonia). Geochemistry, Geophysics, Geosystems 26(7), e2025GC012177
+
+27. Randazzo P., Aiuppa A., Borović S., Buttitta D., Cardellini C., Chiodini G., Ionescu A., Tamburello G., Caracausi A. (2025). Degassing of deep fluids in the Pannonian basin and adjacent areas. Earth-Science Reviews 267(3):105168
 
 26. Sobolewski L., Stenner C., Florea L.J., McWethy G., Gomez-Patron A.I., Zorn E.U., Ionescu A., Cartaya E., Pflitsch A. (2025). Long-term development of lava dome morphology and thermal energy release in the crater of Mount St. Helens, Washington (USA). Journal of Volcanology and Geothermal Research, 108274.
 
@@ -77,6 +79,21 @@ description: A little more about the science produced in the framework of the gr
 1. Florea L., Stenner C., Burgess S., Sobolewski L., Pflitsch A., Paton M., Nadeau J., Ionescu A. (2022). Glaciovolcanic caves beyond Earth and the use of Earth’s glaciovolcanic caves as extra-planetary analogs.
 
 ## Theses
+12. BSc thesis “Harghita-Persani Volcanic Range (Romania): Water-Gas-Rock interaction modelling using fluid geochemistry and whole rock composition” by Efthymia Efstathiou, National and Kapodistrian University of Athens, School of Science, Department of Geology and Geoenvironment, 2026.
+
+11. BSc thesis “Geochemical investigation of sulfur deposits in the Stinky Cave of Turia” by Balazs-Zoltan Veress (in Hungarian), Babeș-Bolyai University, Faculty of Environmental Science and Engineering, 2026.
+
+10. BSc thesis “History of research on mineral waters and gas emissions in the Eastern Carpathians from the 17th to the 19th century” by Kinga Pako (in Hungarian), Babeș-Bolyai University, Faculty of Environmental Science and Engineering, 2026.
+
+9. BSc thesis “Investigation of water-rock-gas interactions in Covasna using chemical and isotopic analyses” by Iulia-Georgiana Ungur, Babeș-Bolyai University, Faculty of Environmental Science and Engineering, 2026.
+
+8. BSc thesis “Monitoring CO₂ and H₂S emissions in the Covasna area using low-cost MultiGAS stations” by Ioan Chis (in Romanian), Babeș-Bolyai University, Faculty of Environmental Science and Engineering, 2026.
+
+7. BSc thesis “Risk associated with natural CO₂ emissions in anthropized areas: A case study of Lăzărești” by Catalin-George Cirje (in Romanian), Babeș-Bolyai University, Faculty of Environmental Science and Engineering, 2026
+
+6. BSc thesis “Inventory of mineral waters and deep carbon emissions in the Baraolt Mountains” by Botond Holinka (in Hungarian), Babeș-Bolyai University, Faculty of Environmental Science and Engineering, 2025
+
+5. BSc thesis “Eruption history of the Pokolsár mud volcano in Covasna and its relationship with Vrancea seismicity” by Elod Komives (in Hungarian), Babeș-Bolyai University, Faculty of Environmental Science and Engineering, 2025
 
 4. BSc thesis “Hydrogeological characteristics of the mineral waters in the Eastern Carpathians” by Anita Szocs (in Romanian), Babes-Bolyai University, Faculty of Environmental Science and Engineering, 2019.
 
