@@ -25,7 +25,7 @@ Some of us hunt CO₂, H₂ and CH₄. Others track radon, groundwater, mineral 
     <summary>Field · Collect samples and measure on site</summary>
     <div class="about-workflow-body">
       <p>At springs, mofettas, caves and volcanic lakes, we collect samples and record the conditions around them. A gas measurement makes more sense when we know where it was taken and how it relates to nearby springs, soils and faults.</p>
-      <a href="{{ '/expeditions/' | relative_url }}">See where we work in the field</a>
+      <a href="{{ '/research/' | relative_url }}">Explore the research projects</a>
     </div>
   </details>
 
@@ -52,10 +52,11 @@ What connects us is field-based science, curiosity and the belief that the most 
 
 From the Eastern Carpathians to volcanic islands and other tectonically active regions, we try to understand how fluids move through the Earth, how they interact with rocks and life, and what those interactions can tell us about the deeper geosphere.
 
-**Different backgrounds. Different tools. Same curiosity. 
+**Different backgrounds. Different tools. Same curiosity.
 Let’s see what the Earth is trying to tell us.**
 
-<img src="/assets/img/uploads/galapagos.jpg" alt="A fumarolic field in Galapagos" width="100%">
+<img src="{{ '/assets/img/uploads/galapagos.jpg' | relative_url }}" alt="A fumarolic field in Galápagos" width="100%">
+
 <style>
   .about-workflow {
     margin: 2rem 0;
@@ -68,10 +69,31 @@ Let’s see what the Earth is trying to tell us.**
   }
 
   .about-workflow summary {
+    display: block;
     padding: .8rem 1rem;
+    list-style: none;
     cursor: pointer;
     font-weight: 700;
     line-height: 1.4;
+  }
+
+  .about-workflow summary::-webkit-details-marker {
+    display: none;
+  }
+
+  .about-workflow summary::before {
+    display: inline-block;
+    box-sizing: border-box;
+    width: .55em;
+    height: .55em;
+    margin-inline-end: .55em;
+    border: 1px solid currentColor;
+    vertical-align: .08em;
+    content: "";
+  }
+
+  .about-workflow details[open] > summary::before {
+    background: currentColor;
   }
 
   .about-workflow summary:focus-visible {
