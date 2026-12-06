@@ -82,9 +82,9 @@
   title: "Erdővíz:From Rain to Mineral Springs"
   description: "Water isotopes and mineral-water chemistry in Erdővidék."
 
-- slug: pixels
-  title: "From Pixels to Chemistry"
-  description: "Developing accessible optical techniques for field chemistry."
+- slug: field_diy
+  title: "Field DIY Lab"
+  description: "Developing Low-Cost DIY Field Equipments."
 
 - slug: sulfur_nexus
   title: "Baia di Levante Sulfur Nexus"
