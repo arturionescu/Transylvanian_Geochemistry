@@ -19,37 +19,6 @@ layout: page
 
 {% include member-project-logos.html member=page %}
 
-{% for project in site.data.projects %}
-  {% if project.team contains page.name %}
-    {% assign has_projects = true %}
-  {% endif %}
-{% endfor %}
-
-{% if has_projects %}
-
-<h2>Research Projects</h2>
-
-<ul>
-{% for project in site.data.projects %}
-
-  {% if project.team contains page.name %}
-
-    {% assign project_url = '/pages/research_projects/'
-       | append: project.slug | append: '/' %}
-
-    <li>
-      <a href="{{ project_url | relative_url }}">
-        {{ project.title | escape }}
-      </a>
-    </li>
-
-  {% endif %}
-
-{% endfor %}
-</ul>
-
-{% endif %}
-
   <h2>Posts</h2>
 
   <ul>
