@@ -1,77 +1,198 @@
+
 ---
 layout: page
 ---
 
-{% if site.email or site.formspree_form_id %}
+<section class="tgrg-contact">
 
-<style type="text/css" media="screen">
-  .container {
-    margin: 0px auto;
-    max-width: 600px;
-  }
-</style>
+  <h2>Get in touch</h2>
 
-<div class="container">
+  <p class="tgrg-contact-intro">
+    Science thrives through collaboration, shared curiosity
+    and different perspectives.
 
-  <h2>{{ site.translations.contact.title | default: "Get in touch with us!" }}</h2>
+    Whether you are a researcher, student, educator or
+    science communicator, we welcome opportunities to
+    explore our planet together.
+  </p>
 
-<h3>Artur Ionescu - Fluid Geochemist</h3>
-<p>Faculty of Environmental Science and Engineering</br>
-  Babes-Bolyai University</br>
-  Cluj-Napoca, Romani </br>
-  <a href="mailto:artur.ionescu@ubbcluj.ro">artur.ionescu@ubbcluj.ro</a></p>
+  <div class="tgrg-contact-details">
 
+    <h3>Transylvanian Geochemistry Research Group</h3>
 
-</div>
+    <p>
+      <strong>Dr. Artur Ionescu</strong><br>
+      Faculty of Environmental Science and Engineering<br>
+      Babeș-Bolyai University<br>
+      Cluj-Napoca, Romania
+    </p>
 
-<script type="text/javascript">
-function adjust_textarea(h) {
-    h.style.height = "200px";
-    h.style.height = (h.scrollHeight)+"px";
+    <p>
+      <strong>Email:</strong>
+      <a href="mailto:artur.ionescu@ubbcluj.ro">
+        artur.ionescu@ubbcluj.ro
+      </a>
+    </p>
+
+  </div>
+
+  <h3>How can we collaborate?</h3>
+
+  <div class="tgrg-contact-grid">
+
+    <article class="tgrg-contact-card">
+      <h4>Scientific Collaborations</h4>
+
+      <p>
+        Joint research, fluid geochemistry,
+        geochemical and isotopic analyses,
+        interdisciplinary studies and
+        international research projects.
+      </p>
+
+      <a href="mailto:artur.ionescu@ubbcluj.ro?subject=TGRG%20Scientific%20Collaboration">
+        Discuss a collaboration
+      </a>
+    </article>
+
+    <article class="tgrg-contact-card">
+      <h4>Students & Research Opportunities</h4>
+
+      <p>
+        BSc, MSc and PhD research,
+        field training, thesis supervision
+        and research internships.
+      </p>
+
+      <a href="mailto:artur.ionescu@ubbcluj.ro?subject=TGRG%20Student%20Research">
+        Enquire about research
+      </a>
+    </article>
+
+    <article class="tgrg-contact-card">
+      <h4>Fieldwork & Expeditions</h4>
+
+      <p>
+        Joint field campaigns,
+        geological gas investigations,
+        mineral and thermal water sampling,
+        and field methodology development.
+      </p>
+
+      <a href="mailto:artur.ionescu@ubbcluj.ro?subject=TGRG%20Fieldwork">
+        Discuss fieldwork
+      </a>
+    </article>
+
+    <article class="tgrg-contact-card">
+      <h4>Media & Science Outreach</h4>
+
+      <p>
+        Scientific interviews, public lectures,
+        documentaries, educational activities
+        and science communication.
+      </p>
+
+      <a href="mailto:artur.ionescu@ubbcluj.ro?subject=TGRG%20Media%20Enquiry">
+        Contact us about outreach
+      </a>
+    </article>
+
+  </div>
+
+  <p class="tgrg-contact-note">
+    When contacting us, please include a short description
+    of your enquiry and, where relevant, your institution
+    and proposed research topic.
+  </p>
+
+</section>
+
+<style>
+.tgrg-contact {
+  max-width: 900px;
+  margin: 0 auto 40px;
 }
-</script>
 
-<script src="https://unpkg.com/vue@2.4.2"></script>
-<script src="https://unpkg.com/vee-validate@2.0.0-rc.8"></script>
-<script type="text/javascript">
-Vue.use(VeeValidate);
+.tgrg-contact h2 {
+  font-size: 28px;
+  margin-bottom: 15px;
+}
 
-const dictionary = {
-  {{ site.translations.contact.errors.locale | default: 'en' }}: {
-    custom: {
-      name: {
-        required: "{{ site.translations.contact.errors.empty_name | default: 'Name is required' }}"
-      },
-      email: {
-        required: "{{ site.translations.contact.errors.empty_email | default: 'Email is required' }}",
-        email: "{{ site.translations.contact.errors.invalid_email | default: 'Email is invalid' }}"
-      },
-      message: {
-        required: "{{ site.translations.contact.errors.empty_message | default: 'Message is required' }}"
-      }
-    }
+.tgrg-contact-intro {
+  line-height: 1.8;
+  margin-bottom: 30px;
+}
+
+.tgrg-contact-details {
+  padding: 25px;
+  border-left: 4px solid #245b45;
+  background: rgba(36,91,69,0.06);
+  border-radius: 10px;
+  margin: 25px 0 35px;
+}
+
+.tgrg-contact-details h3 {
+  font-size: 20px;
+  margin: 0 0 15px;
+}
+
+.tgrg-contact-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  margin: 25px 0;
+}
+
+.tgrg-contact-card {
+  padding: 24px;
+  border: 1px solid #d6ddd9;
+  border-radius: 12px;
+  transition: box-shadow 0.2s ease;
+}
+
+.tgrg-contact-card h4 {
+  font-size: 18px;
+  margin: 0 0 12px;
+}
+
+.tgrg-contact-card p {
+  font-size: 14px;
+  line-height: 1.7;
+  margin-bottom: 18px;
+}
+
+.tgrg-contact-card a {
+  font-size: 14px;
+  font-weight: 600;
+  color: #245b45;
+  text-decoration: underline;
+}
+
+.tgrg-contact-card:hover {
+  box-shadow: 0 5px 16px rgba(0,0,0,0.10);
+}
+
+.tgrg-contact a:focus-visible {
+  outline: 3px solid #245b45;
+  outline-offset: 3px;
+}
+
+.tgrg-contact-note {
+  font-size: 13px;
+  line-height: 1.7;
+  margin-top: 30px;
+  opacity: 0.8;
+}
+
+@media (max-width: 650px) {
+  .tgrg-contact-grid {
+    grid-template-columns: 1fr;
   }
-};
 
-VeeValidate.Validator.updateDictionary(dictionary);
-VeeValidate.Validator.setLocale("{{ site.translations.contact.errors.locale | default: 'en' }}");
-
-new Vue({
-  el: '#form',
-  delimiters: ['${', '}'],
-  methods: {
-    validateBeforeSubmit: function () {
-      this.$validator.validateAll();
-      if (!this.errors.any()) {
-        this.$refs.contact.submit();
-      }
-    }
+  .tgrg-contact-details,
+  .tgrg-contact-card {
+    padding: 18px;
   }
-});
-</script>
-
-{% else %}
-
-<script>window.location = "{% if site.url == '' and site.baseurl == '' %}/{% else %}{{ site.url }}{{ site.baseurl }}{% endif %}";</script>
-
-{% endif %}
+}
+</style>
