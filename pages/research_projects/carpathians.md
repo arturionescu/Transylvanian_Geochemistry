@@ -14,7 +14,6 @@ Exploring volcanism and its geological evolution in the Carpathians.
 
 ## Study areas
 
-## Research team
 {% include project-team.html slug="carpathians" %}
 
 ## Results and publications
