@@ -27,6 +27,7 @@ learn from collaborators and gain experience in new environments.
 **get back from the field safely.**
 
 **Fieldwork Guide**
+
 {% include pdf-iewer.html
    file="/assets/pdf/1_TGRG_Fieldwork_Expedition_Guidelines_V1.pdf"
    title="Fieldwork Guide"
