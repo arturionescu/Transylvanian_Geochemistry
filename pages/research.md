@@ -23,7 +23,7 @@ Click on a project to discover more.
    class="tgrg-project-card">
 
   <img
-    src="{{ logo_url | relative_url }}"
+    src="{{ '/assets/img/project-logos/' | append: project.slug | append: '.png' | relative_url }}"
     alt="{{ project.title | escape }} logo"
     loading="lazy">
 
