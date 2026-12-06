@@ -26,7 +26,7 @@ learn from collaborators and gain experience in new environments.
 **Record everything, but most importantly,**<br>
 **get back from the field safely.**
 
-{% include pdf-viewer.html
+{% include pdf-iewer.html
    file="/assets/pdf/1_TGRG_Fieldwork_Expedition_Guidelines_V1.pdf"
    title="Fieldwork Guide"
 %}
