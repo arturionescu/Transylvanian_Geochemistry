@@ -90,6 +90,10 @@
   title: "Baia di Levante Sulfur Nexus"
   description: "Connecting sulfur geochemistry and geomicrobiology."
 
+- slug: cryptokarst
+  title: "Cryptokarst"
+  description: "Hidden deep carbon degassing in karst springs."
+
 - slug: serpenth2
   title: "SerpentH2"
   description: "Structural controls on serpentinization and natural hydrogen."
