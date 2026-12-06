@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Research Projects
-permalink: /research/
+permalink: pages/research/
 ---
 
 <h1>Current Research Projects</h1>
