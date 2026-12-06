@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Research Projects
-permalink: pages/research/
+permalink: pages/research_projects/
 ---
 
 <h1>Current Research Projects</h1>
@@ -16,7 +16,7 @@ Click on a project to discover more.
 
 {% for project in site.data.projects %}
 
-{% assign project_url = 'pages/research/' | append: project.slug | append: '/' %}
+{% assign project_url = 'pages/research_projects/' | append: project.slug | append: '/' %}
 {% assign logo_url = '/assets/img/project-logos/' | append: project.slug | append: '.png' %}
 
 <a href="{{ project_url | relative_url }}"
