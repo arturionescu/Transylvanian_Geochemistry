@@ -17,6 +17,35 @@ To find out, we follow the signals that make their way upward. We chase gases, s
 
 Some of us hunt CO₂, H₂ and CH₄. Others track radon, groundwater, mineral reactions or microbial life. Some build sensors and reactors, some reconstruct hidden fluid pathways, and some make sure the rest of us actually make it back from the field.
 
+<section class="about-workflow" aria-labelledby="about-workflow-title">
+  <h2 id="about-workflow-title">From Field to Lab to Discovery</h2>
+  <p>Explore how we follow a signal at the surface to investigate what’s happening below.</p>
+
+  <details open>
+    <summary>Field · Collect samples and measure on site</summary>
+    <div class="about-workflow-body">
+      <p>At springs, mofettas, caves and volcanic lakes, we collect samples and record the conditions around them. A gas measurement makes more sense when we know where it was taken and how it relates to nearby springs, soils and faults.</p>
+      <a href="{{ '/expeditions/' | relative_url }}">See where we work in the field</a>
+    </div>
+  </details>
+
+  <details>
+    <summary>Lab · Analyse samples and test ideas</summary>
+    <div class="about-workflow-body">
+      <p>We analyse gases, waters and minerals to compare their chemical signatures. Experiments help us examine how fluids react with rocks, while microbiological analyses help us study the organisms that live in these environments.</p>
+      <a href="{{ '/protocols/' | relative_url }}">Explore the group’s protocols</a>
+    </div>
+  </details>
+
+  <details>
+    <summary>Discovery · Interpret the results</summary>
+    <div class="about-workflow-body">
+      <p>We bring field observations and lab results together to test where fluids came from, how they moved and what changed along the way. A model can point to the next place to sample or the next experiment to run.</p>
+      <a href="{{ '/science/' | relative_url }}">Browse published findings and theses</a>
+    </div>
+  </details>
+</section>
+
 Our laboratory is wherever the Earth gives us a clue: mofettas, mineral springs, volcanic lakes, caves, fault zones, hydrothermal systems, ophiolites and other environments where deep processes leave a fingerprint at the surface.
 
 What connects us is field-based science, curiosity and the belief that the most interesting questions usually sit between disciplines. Gases interact with waters, waters react with rocks, faults guide fluids, microbes take advantage of chemical energy, and all of these processes become pieces of the same puzzle.
@@ -27,3 +56,34 @@ From the Eastern Carpathians to volcanic islands and other tectonically active r
 Let’s see what the Earth is trying to tell us.**
 
 <img src="/assets/img/uploads/galapagos.jpg" alt="A fumarolic field in Galapagos" width="100%">
+<style>
+  .about-workflow {
+    margin: 2rem 0;
+  }
+
+  .about-workflow details {
+    margin: 0 0 .75rem;
+    border: 1px solid rgba(95, 116, 105, .5);
+    border-radius: .5rem;
+  }
+
+  .about-workflow summary {
+    padding: .8rem 1rem;
+    cursor: pointer;
+    font-weight: 700;
+    line-height: 1.4;
+  }
+
+  .about-workflow summary:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 3px;
+  }
+
+  .about-workflow-body {
+    padding: 0 1rem 1rem;
+  }
+
+  .about-workflow .about-workflow-body p {
+    margin: 0 0 .5rem;
+  }
+</style>
