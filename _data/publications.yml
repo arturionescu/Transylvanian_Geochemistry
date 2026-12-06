@@ -1,115 +1,504 @@
-  type: thesis
+- id: "efstathiou-2026"
+  type: "thesis"
   year: 2026
-  title: Investigation of water-rock-gas interactions in Covasna using chemical and isotopic analyses
-  authors: Iulia-Georgiana Ungur
-  venue: Babeș-Bolyai University, Faculty of Environmental Science and Engineering
-  details: BSc thesis
-  topics:
-    - Water–Gas–Rock Interactions
-    - Hydrogeochemistry
+  title: "Harghita-Persani Volcanic Range (Romania): Water-Gas-Rock interaction modelling using fluid geochemistry and whole rock composition"
+  authors: "Efthymia Efstathiou"
+  venue: "National and Kapodistrian University of Athens"
+  details: "BSc thesis · School of Science, Department of Geology and Geoenvironment"
+  degree: "BSc"
+  topics: ["Hydrogeochemistry", "Volcanology"]
   members: []
   projects: []
-- id: thesis-08
-  type: thesis
+
+- id: "veress-2026"
+  type: "thesis"
   year: 2026
-  title: Monitoring CO₂ and H₂S emissions in the Covasna area using low-cost MultiGAS stations
-  authors: Ioan Chis
-  venue: Babeș-Bolyai University, Faculty of Environmental Science and Engineering
-  details: BSc thesis (in Romanian)
-  topics:
-    - Gas Monitoring
-    - Geogenic Gas Emissions
+  title: "Geochemical investigation of sulfur deposits in the Stinky Cave of Turia"
+  authors: "Balazs-Zoltan Veress"
+  venue: "Babeș-Bolyai University"
+  details: "BSc thesis · Faculty of Environmental Science and Engineering · In Hungarian"
+  degree: "BSc"
+  language: "Hungarian"
+  topics: ["Cave Environments"]
   members: []
   projects: []
-- id: thesis-07
-  type: thesis
+
+- id: "pako-2026"
+  type: "thesis"
+  year: 2026
+  title: "History of research on mineral waters and gas emissions in the Eastern Carpathians from the 17th to the 19th century"
+  authors: "Kinga Pako"
+  venue: "Babeș-Bolyai University"
+  details: "BSc thesis · Faculty of Environmental Science and Engineering · In Hungarian"
+  degree: "BSc"
+  language: "Hungarian"
+  topics: ["Hydrogeochemistry", "Deep Carbon"]
+  members: []
+  projects: []
+
+- id: "ungur-2026"
+  type: "thesis"
+  year: 2026
+  title: "Investigation of water-rock-gas interactions in Covasna using chemical and isotopic analyses"
+  authors: "Iulia-Georgiana Ungur"
+  venue: "Babeș-Bolyai University"
+  details: "BSc thesis · Faculty of Environmental Science and Engineering"
+  degree: "BSc"
+  topics: ["Hydrogeochemistry"]
+  members: []
+  projects: []
+
+- id: "chis-2026"
+  type: "thesis"
+  year: 2026
+  title: "Monitoring CO₂ and H₂S emissions in the Covasna area using low-cost MultiGAS stations"
+  authors: "Ioan Chis"
+  venue: "Babeș-Bolyai University"
+  details: "BSc thesis · Faculty of Environmental Science and Engineering · In Romanian"
+  degree: "BSc"
+  language: "Romanian"
+  topics: ["Deep Carbon"]
+  members: []
+  projects: []
+
+- id: "cirje-2026"
+  type: "thesis"
   year: 2026
   title: "Risk associated with natural CO₂ emissions in anthropized areas: A case study of Lăzărești"
-  authors: Catalin-George Cirje
-  venue: Babeș-Bolyai University, Faculty of Environmental Science and Engineering
-  details: BSc thesis (in Romanian)
-  topics:
-    - Geogenic Gas Hazards
-    - Deep Carbon
+  authors: "Catalin-George Cirje"
+  venue: "Babeș-Bolyai University"
+  details: "BSc thesis · Faculty of Environmental Science and Engineering · In Romanian"
+  degree: "BSc"
+  language: "Romanian"
+  topics: ["Deep Carbon"]
   members: []
   projects: []
-- id: thesis-06
-  type: thesis
+
+- id: "li-vigni-2025"
+  type: "article"
   year: 2025
-  title: Inventory of mineral waters and deep carbon emissions in the Baraolt Mountains
-  authors: Botond Holinka
-  venue: Babeș-Bolyai University, Faculty of Environmental Science and Engineering
-  details: BSc thesis (in Hungarian)
-  topics:
-    - Hydrogeochemistry
-    - Deep Carbon
-  members: []
+  title: "Toward Solving the Mystery of Elevated Tectonic Degassing in South Eastern Europe: Insights From Gas Discharges Along the Vardar Suture (North Macedonia)"
+  authors: "Li Vigni L., Temovski M., Cardellini C., Molnár K., Ionescu A., Mirčovski V., Daskalopoulou K., Chiodini G., Parello F., D’Alessandro W."
+  venue: "Geochemistry, Geophysics, Geosystems"
+  details: "26(7), e2025GC012177"
+  topics: ["Deep Carbon"]
+  members: ["arturionescu"]
   projects: []
-- id: thesis-05
-  type: thesis
+
+- id: "randazzo-2025"
+  type: "article"
   year: 2025
-  title: Eruption history of the Pokolsár mud volcano in Covasna and its relationship with Vrancea seismicity
-  authors: Elod Komives
-  venue: Babeș-Bolyai University, Faculty of Environmental Science and Engineering
-  details: BSc thesis (in Hungarian)
-  topics:
-    - Mud Volcanoes
-    - Seismicity
+  title: "Degassing of deep fluids in the Pannonian basin and adjacent areas"
+  authors: "Randazzo P., Aiuppa A., Borović S., Buttitta D., Cardellini C., Chiodini G., Ionescu A., Tamburello G., Caracausi A."
+  venue: "Earth-Science Reviews"
+  details: "267(3):105168"
+  topics: ["Deep Carbon"]
+  members: ["arturionescu"]
+  projects: []
+
+- id: "sobolewski-2025"
+  type: "article"
+  year: 2025
+  title: "Long-term development of lava dome morphology and thermal energy release in the crater of Mount St. Helens, Washington (USA)"
+  authors: "Sobolewski L., Stenner C., Florea L.J., McWethy G., Gomez-Patron A.I., Zorn E.U., Ionescu A., Cartaya E., Pflitsch A."
+  venue: "Journal of Volcanology and Geothermal Research"
+  details: "108274"
+  topics: ["Volcanology"]
+  members: ["arturionescu"]
+  projects: []
+
+- id: "holinka-2025"
+  type: "thesis"
+  year: 2025
+  title: "Inventory of mineral waters and deep carbon emissions in the Baraolt Mountains"
+  authors: "Botond Holinka"
+  venue: "Babeș-Bolyai University"
+  details: "BSc thesis · Faculty of Environmental Science and Engineering · In Hungarian"
+  degree: "BSc"
+  language: "Hungarian"
+  topics: ["Hydrogeochemistry", "Deep Carbon"]
   members: []
   projects: []
-- id: thesis-04
-  type: thesis
+
+- id: "komives-2025"
+  type: "thesis"
+  year: 2025
+  title: "Eruption history of the Pokolsár mud volcano in Covasna and its relationship with Vrancea seismicity"
+  authors: "Elod Komives"
+  venue: "Babeș-Bolyai University"
+  details: "BSc thesis · Faculty of Environmental Science and Engineering · In Hungarian"
+  degree: "BSc"
+  language: "Hungarian"
+  topics: ["Mud Volcanism"]
+  members: []
+  projects: []
+
+- id: "ricardo-sanchez-murillo-2024"
+  type: "article"
+  year: 2024
+  title: "Tracing Urban Drinking Water Sources: Global State of the Art and Insights From an IAEA-Coordinated Research Project"
+  authors: "Ricardo Sanchez-Murillo R., Ortega L., Vreca P., Zagar K., Shrestha S., Kgotlaebonywe C., Esquivel-Hernandez G., Birkel C., Mosquera G.M., Crespo P., Zhina D.X., Persoiu A., Feher R., Ionescu A., Shakya B.M., Mallas R., Bissassa M., Bellarbi M., Qurtobi M., Sanyal P., Ajay A., Kebede S., Bowen G.J., Heliel J.F., Pinti D., Barbecot F., Shrestha S., Marchesi M., Van Ropyen J., Miller J."
+  venue: "Hydrological Processes"
+  details: "38(10), e15312"
+  topics: ["Hydrogeochemistry"]
+  members: ["arturionescu"]
+  projects: []
+
+- id: "lamberti-2024"
+  type: "article"
+  year: 2024
+  title: "Results of the CO2 diffuse degassing survey from the 2017 IAVCEI CCVG 13th volcanic gas workshop: Pululahua dome complex, Ecuador"
+  authors: "Lamberti M.C., Sierra D., Cardellini C., Viveiros F., Vasconez Muller F., Vasconez F.J., Narvaez D.F., Silva C., Melian G., Caliro S., Kis B.M., Ionescu A., Hidalgo S."
+  venue: "Journal of Volcanology and Geothermal Research"
+  details: "453, 108145"
+  topics: ["Deep Carbon", "Volcanology"]
+  members: ["arturionescu"]
+  projects: []
+
+- id: "ricci-2024"
+  type: "article"
+  year: 2024
+  title: "CO2 flux from the French Massif Central groundwaters: modelling and quantitative estimation of the degassing process"
+  authors: "Ricci L., Frondini F., Morgavi D., Vetuschi Zuccolini M., Boudoire G., Laumonier M., Caliro S., Cardellini C., Ionescu A., Ariano A., Chiodini G."
+  venue: "Chemical Geology"
+  details: "652, 122012"
+  topics: ["Deep Carbon", "Hydrogeochemistry"]
+  members: ["arturionescu"]
+  projects: []
+
+- id: "sobolewski-2023"
+  type: "article"
+  year: 2023
+  title: "The evolving volcano-ice interactions of Crater Glacier, Mount St. Helens, Washington (USA)"
+  authors: "Sobolewski L., Hansteen T.H., Zorn E.U., Stenner C., Florea L.J., Burgess S.A., Ionescu A., Cartaya E., Pflitsch A."
+  venue: "Bulletin of Volcanology"
+  details: "85 (4), 22"
+  topics: ["Volcanology"]
+  members: ["arturionescu"]
+  projects: []
+
+- id: "brad-2022"
+  type: "article"
+  year: 2022
+  title: "Potential for natural attenuation of domestic and agricultural pollution in karst groundwater environments"
+  authors: "Brad T., Bizic M., Ionescu D., Chiriac C.M., Kenesz M., Roba C., Ionescu A., Fekete A., Mirea I.C., Moldovan O.T."
+  venue: "Water"
+  details: "14 (10), 1597"
+  topics: ["Hydrogeochemistry", "Geomicrobiology"]
+  members: ["arturionescu"]
+  projects: []
+
+- id: "molnar-2022"
+  type: "article"
+  year: 2022
+  title: "The westernmost Late Miocene-Pliocene volcanic activity in the Vardar Zone (N. Macedonia)"
+  authors: "Molnar K., Lahitte P., Dibacto S., Benko Zs., Agostini S., Donczo B., Ionescu A., Milevski I., Szikszai Z., Kertesz Zs., Temovski M."
+  venue: "International Journal of Earth Sciences"
+  details: "111 (3), 749-766"
+  topics: ["Volcanology"]
+  members: ["arturionescu"]
+  projects: []
+
+- id: "li-vigni-2022"
+  type: "article"
+  year: 2022
+  title: "Duvalo “volcano” (North Macedonia): A purely tectonic related CO2 degassing system"
+  authors: "Li Vigni L., Cardellini C., Temovski M., Ionescu A., Molnar K., Palcsu L., Gagliano A.L., Cappuzzo S., D’Alessandro W."
+  venue: "Geochemistry, Geophysics, Geosystems"
+  details: "23 (4), e2021GC010198"
+  topics: ["Deep Carbon"]
+  members: ["arturionescu"]
+  projects: []
+
+- id: "florea-2022-preprint"
+  type: "preprint"
+  year: 2022
+  title: "Glaciovolcanic caves beyond Earth and the use of Earth’s glaciovolcanic caves as extra-planetary analogs"
+  authors: "Florea L., Stenner C., Burgess S., Sobolewski L., Pflitsch A., Paton M., Nadeau J., Ionescu A."
+  venue: "Preprint"
+  topics: ["Volcanology", "Cave Environments"]
+  members: ["arturionescu"]
+  projects: []
+
+- id: "randazzo-2021"
+  type: "article"
+  year: 2021
+  title: "Active degassing of deeply sourced fluids in central Europe: new evidences from a geochemical study in Serbia"
+  authors: "Randazzo P., Caracausi A., Aiuppa A., Cardellini C., Chiodini G., D’Alessandro W., Li Vigni L., Papic P., Marinkovic G., Ionescu A."
+  venue: "Geochemistry, Geophysics, Geosystems"
+  details: "22 (11), e2021GC010017"
+  topics: ["Deep Carbon"]
+  members: ["arturionescu"]
+  projects: []
+
+- id: "nicula-2021"
+  type: "article"
+  year: 2021
+  title: "Geochemical Features of the Thermal and Mineral Waters from the Apuseni Mountains (Romania)"
+  authors: "Nicula A.M., Ionescu A., Pop I.C., Roba C., Forray F.L., Oraseanu I., Baciu C."
+  venue: "Frontiers in Earth Science"
+  details: "9, 648179"
+  topics: ["Hydrogeochemistry"]
+  members: ["arturionescu"]
+  projects: []
+
+- id: "baricz-2021"
+  type: "article"
+  year: 2021
+  title: "Spatio-temporal insights into microbiology of the freshwater-to-hypersaline, oxic-hypoxic-euxinic waters of Ursu Lake"
+  authors: "Baricz A., Chiriac C.M., Andrei A.-S., Bulzu P.-A., Levei E.A., Cadar O., Battes K.P., Cimpean M., Senila M., Cristea A., Muntean V., Alexei M., Coman C., Szekeres E.K., Sicora C.I., Ionescu A., Blain D., O`Neill W.K., Edwards P., Hallsworth J.E., Banciu H.L."
+  venue: "Environmental Microbiology"
+  details: "23 (7), 3523-3540"
+  topics: ["Geomicrobiology", "Lake Geochemistry"]
+  members: ["arturionescu"]
+  projects: []
+
+- id: "cardace-2020"
+  type: "article"
+  year: 2020
+  title: "Editorial: Deep Carbon Science"
+  authors: "Cardace D., Bower D.J., Daniel I., Ionescu A., Mikhail S., Pistone M., Zahirovic S."
+  venue: "Frontiers in Earth Science"
+  details: "8, 551"
+  topics: ["Deep Carbon"]
+  members: ["arturionescu"]
+  projects: []
+
+- id: "kis-2019"
+  type: "article"
   year: 2019
-  title: Hydrogeological characteristics of the mineral waters in the Eastern Carpathians
-  authors: Anita Szocs
-  venue: Babes-Bolyai University, Faculty of Environmental Science and Engineering
-  details: BSc thesis (in Romanian)
-  topics:
-    - Hydrogeochemistry
+  title: "Noble gas and carbon isotope systematics at the seemingly inactive Ciomadul volcano (Eastern-Central Europe, Romania): evidence for volcanic degassing"
+  authors: "Kis B.M., Caracausi A., Palcsu L., Baciu C., Ionescu A., Futo I., Sciarra A., Harangi Sz."
+  venue: "Geochemistry, Geophysics, Geosystems"
+  details: "20 (6), 3019-3043"
+  topics: ["Deep Carbon", "Volcanology"]
+  members: ["arturionescu"]
+  projects: []
+
+- id: "nicula-2019"
+  type: "article"
+  year: 2019
+  title: "Preliminary Considerations Regarding the Geothermal Potential in the Apuseni Mountains Area"
+  authors: "Nicula A.-M., Ionescu A., Pop I.-C., Oraseanu I., Baciu C."
+  venue: "Studia Universitatis Babes-Bolyai, Ambientum"
+  details: "64/2, 45-66"
+  topics: ["Hydrogeochemistry"]
+  members: ["arturionescu"]
+  projects: []
+
+- id: "szocs-2019"
+  type: "thesis"
+  year: 2019
+  title: "Hydrogeological characteristics of the mineral waters in the Eastern Carpathians"
+  authors: "Anita Szocs"
+  venue: "Babes-Bolyai University"
+  details: "BSc thesis · Faculty of Environmental Science and Engineering · In Romanian"
+  degree: "BSc"
+  language: "Romanian"
+  topics: ["Hydrogeochemistry"]
   members: []
   projects: []
-- id: thesis-03
-  type: thesis
+
+- id: "sarbu-2018"
+  type: "article"
+  year: 2018
+  title: "Sulfur Cave (Romania), an extreme environment with microbial mats in a CO2-H2S/O2 gas chemocline dominated by mycobacteria"
+  authors: "Sarbu S.M., Aerts J.W., Flot J.-F., Van Spanning R.J.M., Baciu C., Ionescu A., Kis B.M., Incze R., Siko-Barabasi S., Para Z., Hegyeli B., Atudorei N.-V., Barr C., Nealson K.H., Forray F.L., Lascu C., Fleming E.J., Bitter W., Radu Popa R."
+  venue: "International Journal of Speleology"
+  details: "47(2), 173-187"
+  topics: ["Cave Environments", "Geomicrobiology"]
+  members: ["arturionescu"]
+  projects: []
+
+- id: "baciu-2018"
+  type: "article"
+  year: 2018
+  title: "Hydrocarbon seeps in Romania: gas origin and release to the atmosphere"
+  authors: "Baciu C., Ionescu A., Etiope G."
+  venue: "Marine and Petroleum Geology"
+  details: "89/1, 130-143"
+  topics: ["Deep Carbon"]
+  members: ["arturionescu"]
+  projects: []
+
+- id: "czellecz-2018"
+  type: "proceeding"
+  year: 2018
+  title: "Carbon gas flux from the Dealul Melcului geological reserve (Corund, Romania)"
+  authors: "Czellecz B., Ionescu A., Kis B.M., Ravasz L."
+  venue: "Air and Water Components of the Environment Conference Proceedings"
+  details: "13-20"
+  topics: ["Deep Carbon"]
+  members: ["arturionescu"]
+  projects: []
+
+- id: "kis-2017"
+  type: "article"
   year: 2017
-  title: Geochemical evaluation of the mineral waters in Covasna city, Romania
-  authors: Anamaria Sarlea
-  venue: Babes-Bolyai University, Faculty of Environmental Science and Engineering
-  details: MSc thesis (in Romanian)
-  topics:
-    - Hydrogeochemistry
-  members: []
+  title: "Quantification of carbon dioxide emissions of Ciomadul, the youngest volcano of the Carpathian-Pannonian Region (Eastern-Central Europe)"
+  authors: "Kis B.M., Ionescu A., Cardellini C., Harangi Sz., Baciu C., Caracausi A., Viveiros F."
+  venue: "Journal of Volcanology and Geothermal Research"
+  details: "341, 119-130"
+  topics: ["Deep Carbon", "Volcanology"]
+  members: ["arturionescu"]
   projects: []
-- id: thesis-02
-  type: thesis
+
+- id: "ionescu-2017-hysed-ro"
+  type: "article"
   year: 2017
-  title: Geochemical evaluation of the mineral waters in the Middle Ciuc Basin, and quantification of the CO2 and CH4 emissions
-  authors: Attila Ferencz
-  venue: Babes-Bolyai University, Faculty of Biology and Geology, Department of Geology
-  details: BSc thesis (in Hungarian)
-  topics:
-    - Hydrogeochemistry
-    - Geogenic Gas Emissions
-  members: []
+  title: "Inventory of Onshore Hydrocarbon Seeps in Romania (HYSED-RO Database)"
+  authors: "Ionescu A., Burrato P., Baciu C., Etiope G., Kis B.-M."
+  venue: "Geosciences MDPI"
+  details: "7, 39"
+  topics: ["Deep Carbon"]
+  members: ["arturionescu"]
   projects: []
-- id: thesis-01
-  type: thesis
+
+- id: "ionescu-2017-dissolved-hydrocarbons"
+  type: "article"
   year: 2017
-  title: Gas seepage investigations around Korund locality (CO2 and CH4)
-  authors: Levente Ravasz
-  venue: Babes-Bolyai University, Faculty of Geography
-  details: BSc thesis (in Hungarian)
-  topics:
-    - Hydrocarbon Seeps
-    - Gas Geochemistry
+  title: "Evaluation of dissolved light hydrocarbons in different geological settings in Romania"
+  authors: "Ionescu A., Baciu C., Kis B.-M., Sauer P.E."
+  venue: "Chemical Geology"
+  details: "469, 230-245"
+  topics: ["Deep Carbon", "Hydrogeochemistry"]
+  members: ["arturionescu"]
+  projects: []
+
+- id: "italiano-2017"
+  type: "article"
+  year: 2017
+  title: "Geochemistry of dissolved gases from the Eastern-Carpathians-Transylvanian Basin boundary"
+  authors: "Italiano F., Kis B. M., Baciu C., Ionescu A., Harangi Sz., Palcsu L."
+  venue: "Chemical Geology"
+  details: "469, 117-128"
+  topics: ["Hydrogeochemistry"]
+  members: ["arturionescu"]
+  projects: []
+
+- id: "popita-2017"
+  type: "article"
+  year: 2017
+  title: "Life Cycle Assessment (LCA) of Municipal Solid Waste Management Systems in Cluj Country, Romania"
+  authors: "Popita G.-E., Baciu C., Redey A., Frunzeti N., Ionescu A., Yuzhakova T., Popovici A."
+  venue: "Environmental Engineering and Management Journal"
+  details: "16(1), 47-57"
+  topics: ["Waste Management"]
+  members: ["arturionescu"]
+  projects: []
+
+- id: "sarlea-2017"
+  type: "thesis"
+  year: 2017
+  title: "Geochemical evaluation of the mineral waters in Covasna city, Romania"
+  authors: "Anamaria Sarlea"
+  venue: "Babes-Bolyai University"
+  details: "MSc thesis · Faculty of Environmental Science and Engineering · In Romanian"
+  degree: "MSc"
+  language: "Romanian"
+  topics: ["Hydrogeochemistry"]
   members: []
   projects: []
-- id: internship-01
-  type: internship
-  title: Present and past deep carbon emissions in the Carpathian mofettic area
-  authors: Alessandra Ariano
-  venue: University of Perugia, Department of Physics and Geology, from the Doctoral School of Earth System and Global Changes
-  details: Research internship
-  topics:
-    - Deep Carbon
+
+- id: "ferencz-2017"
+  type: "thesis"
+  year: 2017
+  title: "Geochemical evaluation of the mineral waters in the Middle Ciuc Basin, and quantification of the CO2 and CH4 emissions"
+  authors: "Attila Ferencz"
+  venue: "Babes-Bolyai University"
+  details: "BSc thesis · Faculty of Biology and Geology, Department of Geology · In Hungarian"
+  degree: "BSc"
+  language: "Hungarian"
+  topics: ["Hydrogeochemistry", "Deep Carbon"]
+  members: []
+  projects: []
+
+- id: "ravasz-2017"
+  type: "thesis"
+  year: 2017
+  title: "Gas seepage investigations around Korund locality (CO2 and CH4)"
+  authors: "Levente Ravasz"
+  venue: "Babes-Bolyai University"
+  details: "BSc thesis · Faculty of Geography · In Hungarian"
+  degree: "BSc"
+  language: "Hungarian"
+  topics: ["Deep Carbon"]
+  members: []
+  projects: []
+
+- id: "pop-2015"
+  type: "article"
+  year: 2015
+  title: "Methane seepage from geologic sources on the Moldavian Platform (Eastern Romania)"
+  authors: "Pop C.I., Ionescu A., Baciu C."
+  venue: "Carpathian Journal of Earth and Environmental Sciences"
+  details: "Vol. 10, No. 1, 203-210"
+  topics: ["Deep Carbon"]
+  members: ["arturionescu"]
+  projects: []
+
+- id: "andrei-2015"
+  type: "article"
+  year: 2015
+  title: "Contrasting taxonomic stratification of microbial communities in two hypersaline meromictic lakes"
+  authors: "Andrei A.S., Robeson M.S., Baricz A., Coman C., Muntean V., Ionescu A., Etiope G., Alexe M., Sicora C.I., Podar M., Banciu H.L."
+  venue: "The ISME Journal"
+  details: "9, 2642-2656"
+  topics: ["Geomicrobiology", "Lake Geochemistry"]
+  members: ["arturionescu"]
+  projects: []
+
+- id: "popita-2015"
+  type: "article"
+  year: 2015
+  title: "Evaluation of carbon dioxide and methane emission from Cluj-Napoca municipal landfill, Romania"
+  authors: "Popita G.-E., Frunzeti N., Ionescu A., Lazar A.L., Baciu C., Popovici A., Pop C., Faur V.C., Proorocu M."
+  venue: "Environmental Engineering and Management Journal"
+  details: "Vol 14 Issue 6, 1389-1398"
+  topics: ["Waste Management"]
+  members: ["arturionescu"]
+  projects: []
+
+- id: "etiope-2014"
+  type: "article"
+  year: 2014
+  title: "Low-temperature catalytic CO2 hydrogenation with geologic quantities of ruthenium: a possible abiotic CH4 source in chromitite-rich serpentinized rocks"
+  authors: "Etiope G., Ionescu A."
+  venue: "Geofluids"
+  details: "15/3, 438-452"
+  topics: ["Deep Carbon"]
+  members: ["arturionescu"]
+  projects: []
+
+- id: "baciu-2012"
+  type: "proceeding"
+  year: 2012
+  title: "Geogenic gas emissions in Romania and their value for tourism"
+  authors: "Baciu C., Frunzeti N., Ionescu A., Etiope G., Costin D., Malos C."
+  venue: "12th International Multidisciplinary Scientific Geoconference, SGEM 2012, Conference Proceedings"
+  details: "439-446"
+  topics: ["Deep Carbon"]
+  members: ["arturionescu"]
+  projects: []
+
+- id: "ionescu-2011"
+  type: "article"
+  year: 2011
+  title: "The exposure of primary school children to carbon monoxide, particulate matter and microclimate, from Alba county"
+  authors: "Ionescu A., Pop I.-C., Rosu C., Gurzau E.S., Neamtiu I."
+  venue: "Studia Universitatis Babes-Bolyai, Ambientum"
+  details: "56/1"
+  topics: ["Air Quality"]
+  members: ["arturionescu"]
+  projects: []
+
+- id: "ariano-internship"
+  type: "internship"
+  year: 2023
+  title: "Present and past deep carbon emissions in the Carpathian mofettic area"
+  authors: "Alessandra Ariano"
+  venue: "University of Perugia"
+  details: "Department of Physics and Geology, from the Doctoral School of Earth System and Global Changes"
+  topics: ["Deep Carbon"]
   members: []
   projects: []
