@@ -194,4 +194,66 @@ layout: page
     padding: 18px;
   }
 }
+
+/* TGRG Contact page layout refinements */
+
+.tgrg-contact {
+  width: 100%;
+  max-width: 760px;
+  padding: 0 12px;
+  margin: 0 auto 40px;
+  box-sizing: border-box;
+}
+
+.tgrg-contact h2,
+.tgrg-contact h3,
+.tgrg-contact h4 {
+  text-transform: none;
+  letter-spacing: normal;
+}
+
+.tgrg-contact h2 {
+  font-size: 26px;
+  font-weight: 500;
+}
+
+.tgrg-contact h3 {
+  font-size: 19px;
+  font-weight: 500;
+}
+
+.tgrg-contact-details {
+  padding: 20px;
+  border-left: 3px solid #245b45;
+}
+
+.tgrg-contact-grid {
+  display: grid;
+  grid-template-columns:
+    repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+  gap: 16px;
+}
+
+.tgrg-contact-card {
+  min-width: 0;
+  box-sizing: border-box;
+  padding: 18px;
+}
+
+.tgrg-contact-card h4 {
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.tgrg-contact-card p {
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+@media (max-width: 650px) {
+  .tgrg-contact-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
 </style>
