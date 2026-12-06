@@ -16,8 +16,8 @@ Click on a project to discover more.
 
 {% for project in site.data.projects %}
 
-{% assign project_url = '/research/' | append: project.slug | append: '/' %}
-{% assign logo_url = '/assets/project-logos/' | append: project.slug | append: '.png' %}
+{% assign project_url = 'pages/research/' | append: project.slug | append: '/' %}
+{% assign logo_url = '/assets/img/project-logos/' | append: project.slug | append: '.png' %}
 
 <a href="{{ project_url | relative_url }}"
    class="tgrg-project-card">
