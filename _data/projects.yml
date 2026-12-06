@@ -23,6 +23,12 @@
   team:
     - arturionescu
 
+- slug: pulse
+  title: "Carpathian Pulse"
+  description: "Exploring the hidden pulse of the Carpathians."
+  team:
+    - arturionescu
+
 - slug: baraolt
   title: "Mineral Waters of the Baraolt Mountains"
   description: "Investigating the geochemistry of natural mineral waters."
