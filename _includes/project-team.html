@@ -1,45 +1,25 @@
-
-{% assign selected_project = nil %}
-
-{% for project in site.data.projects %}
-  {% if project.slug == include.slug %}
-    {% assign selected_project = project %}
-    {% break %}
-  {% endif %}
-{% endfor %}
+{% assign selected_project = site.data.projects | where: "slug", include.slug | first %}
 
 {% if selected_project and selected_project.team.size > 0 %}
-
 <h2>Research Team</h2>
-
 <div class="tgrg-team-grid">
+  {% for member_id in selected_project.team %}
+    {% assign member = site.authors | where: "name", member_id | first %}
+    {% unless member %}
+      {% assign member = site.previousmemb | where: "name", member_id | first %}
+    {% endunless %}
 
-{% for member_id in selected_project.team %}
-
-  {% assign member = site.authors
-     | where: "name", member_id | first %}
-
-  {% if member %}
-
-  <a class="tgrg-team-card"
-     href="{{ member.url | relative_url }}">
-
-    {% if member.photo %}
-    <img
-      src="{{ member.photo | relative_url }}"
-      alt="{{ member.display_name | escape }}"
-      loading="lazy">
+    {% if member %}
+      <a class="tgrg-team-card" href="{{ member.url | relative_url }}">
+        {% if member.photo %}
+        <img src="{{ member.photo | relative_url }}"
+             alt="{{ member.display_name | escape }}" loading="lazy">
+        {% endif %}
+        <h3>{{ member.display_name | escape }}</h3>
+        <p>{{ member.position | escape }}</p>
+      </a>
     {% endif %}
-
-    <h3>{{ member.display_name | escape }}</h3>
-    <p>{{ member.position | escape }}</p>
-
-  </a>
-
-  {% endif %}
-
-{% endfor %}
-
+  {% endfor %}
 </div>
 
 <style>
@@ -48,11 +28,9 @@
   flex-direction: column;
   align-items: center;
   justify-content: flex-start;
-
   text-align: center;
   text-decoration: none !important;
   color: inherit;
-
   padding: 20px;
   border: 1px solid #dddddd;
   border-radius: 12px;
@@ -86,9 +64,8 @@
 }
 
 .tgrg-team-card p {
-  font-size: 13px;
   margin: 0;
-  color: inherit;
+  font-size: 13px;
 }
 
 .tgrg-team-card:hover {
