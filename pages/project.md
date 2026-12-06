@@ -59,7 +59,23 @@ Let’s see what the Earth is trying to tell us.**
 
 <style>
   .about-workflow {
-    margin: 2rem 0;
+    box-sizing: border-box;
+    max-width: 50rem;
+    margin: 2rem auto;
+    padding-inline: 1.25rem;
+    font: 400 1.0625rem / 1.875rem "Titillium Web", "Helvetica Neue", Helvetica, sans-serif;
+    letter-spacing: .025rem;
+  }
+
+  @media (min-width: 37.5rem) {
+    .about-workflow {
+      font-size: 1.25rem;
+    }
+  }
+
+  .post-content .about-workflow h2,
+  .post-content .about-workflow p {
+    padding-inline: 0;
   }
 
   .about-workflow details {
@@ -73,8 +89,7 @@ Let’s see what the Earth is trying to tell us.**
     padding: .8rem 1rem;
     list-style: none;
     cursor: pointer;
-    font-weight: 700;
-    line-height: 1.4;
+    font: inherit;
   }
 
   .about-workflow summary::-webkit-details-marker {
