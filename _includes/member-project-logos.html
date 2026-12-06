@@ -1,0 +1,51 @@
+
+{% assign member_id = include.member.name %}
+{% assign has_projects = false %}
+
+{% for project in site.data.projects %}
+  {% if project.team contains member_id %}
+    {% assign has_projects = true %}
+  {% endif %}
+{% endfor %}
+
+{% if has_projects %}
+
+<h3>Research Projects</h3>
+
+<div class="tgrg-member-logos"
+     style="display:flex;flex-wrap:wrap;
+            gap:15px;align-items:center;
+            margin:15px 0 30px;">
+
+{% for project in site.data.projects %}
+
+  {% if project.team contains member_id %}
+
+    {% assign project_url = '/pages/research_projects/'
+       | append: project.slug | append: '/' %}
+
+    {% assign logo_url = '/assets/img/project-logos/'
+       | append: project.slug | append: '.png' %}
+
+    <a href="{{ project_url | relative_url }}"
+       title="{{ project.title | escape }}"
+       aria-label="View {{ project.title | escape }}"
+       style="display:inline-block;">
+
+      <img
+        src="{{ logo_url | relative_url }}"
+        alt="{{ project.title | escape }} logo"
+        loading="lazy"
+        style="display:block;width:100px;
+               height:100px;object-fit:contain;
+               border-radius:8px;">
+
+    </a>
+
+  {% endif %}
+
+{% endfor %}
+
+</div>
+
+{% endif %}

@@ -29,9 +29,12 @@ permalink: /staff/
                 <p class="position">{{ author.position }}</p>
               </h2>
 
-        <p>{{ author.bio }}</p>
+       <p>{{ author.bio }}</p>
 
-          {% endfor %}
+        {% include member-project-logos.html member=author %}
+
+        {% endfor %}
+
       </div>
     </section>
   </div>
