@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Discovering the Carpathian Volcanism
-permalink: pages/research_projects/carpathians/
+permalink: pages/research_projects/carpathian/
 ---
 
 # Discovering the Carpathian Volcanism
