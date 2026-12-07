@@ -14,7 +14,7 @@
   type: "thesis"
   year: 2026
   title: "Geochemical investigation of sulfur deposits in the Stinky Cave of Turia"
-  authors: "Balazs-Zoltan Veress"
+  authors: "Balázs-Zoltán Veress"
   venue: "Babeș-Bolyai University"
   details: "BSc thesis · Faculty of Environmental Science and Engineering · In Hungarian"
   degree: "BSc"
@@ -27,7 +27,7 @@
   type: "thesis"
   year: 2026
   title: "History of research on mineral waters and gas emissions in the Eastern Carpathians from the 17th to the 19th century"
-  authors: "Kinga Pako"
+  authors: "Kinga Pakó"
   venue: "Babeș-Bolyai University"
   details: "BSc thesis · Faculty of Environmental Science and Engineering · In Hungarian"
   degree: "BSc"
@@ -52,7 +52,7 @@
   type: "thesis"
   year: 2026
   title: "Monitoring CO₂ and H₂S emissions in the Covasna area using low-cost MultiGAS stations"
-  authors: "Ioan Chis"
+  authors: "Ioan Chiș"
   venue: "Babeș-Bolyai University"
   details: "BSc thesis · Faculty of Environmental Science and Engineering · In Romanian"
   degree: "BSc"
@@ -65,7 +65,7 @@
   type: "thesis"
   year: 2026
   title: "Risk associated with natural CO₂ emissions in anthropized areas: A case study of Lăzărești"
-  authors: "Catalin-George Cirje"
+  authors: "Cătălin-George Cîrje"
   venue: "Babeș-Bolyai University"
   details: "BSc thesis · Faculty of Environmental Science and Engineering · In Romanian"
   degree: "BSc"
@@ -124,7 +124,7 @@
   type: "thesis"
   year: 2025
   title: "Eruption history of the Pokolsár mud volcano in Covasna and its relationship with Vrancea seismicity"
-  authors: "Elod Komives"
+  authors: "Előd Kőmives"
   venue: "Babeș-Bolyai University"
   details: "BSc thesis · Faculty of Environmental Science and Engineering · In Hungarian"
   degree: "BSc"
@@ -192,7 +192,7 @@
   type: "article"
   year: 2022
   title: "The westernmost Late Miocene-Pliocene volcanic activity in the Vardar Zone (N. Macedonia)"
-  authors: "Molnar K., Lahitte P., Dibacto S., Benko Zs., Agostini S., Donczo B., Ionescu A., Milevski I., Szikszai Z., Kertesz Zs., Temovski M."
+  authors: "Molnár K., Lahitte P., Dibacto S., Benko Zs., Agostini S., Donczo B., Ionescu A., Milevski I., Szikszai Z., Kertesz Zs., Temovski M."
   venue: "International Journal of Earth Sciences"
   details: "111 (3), 749-766"
   topics: ["Volcanology"]
@@ -290,7 +290,7 @@
   type: "thesis"
   year: 2019
   title: "Hydrogeological characteristics of the mineral waters in the Eastern Carpathians"
-  authors: "Anita Szocs"
+  authors: "Anita Szőcs"
   venue: "Babes-Bolyai University"
   details: "BSc thesis · Faculty of Environmental Science and Engineering · In Romanian"
   degree: "BSc"
@@ -391,7 +391,7 @@
   type: "thesis"
   year: 2017
   title: "Geochemical evaluation of the mineral waters in Covasna city, Romania"
-  authors: "Anamaria Sarlea"
+  authors: "Anamaria Șarlea"
   venue: "Babes-Bolyai University"
   details: "MSc thesis · Faculty of Environmental Science and Engineering · In Romanian"
   degree: "MSc"
