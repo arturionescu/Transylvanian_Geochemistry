@@ -1,3 +1,21 @@
+- name: "rebeccabiagi"
+  display_name: "Rebecca Biagi"
+  institution: "Department of Earth Sciences, University of Florence, Italy"
+  visit: "2025"
+  photo: "/assets/img/visitor/rebecca.png"
+  bio: >-
+    TThe air quality hunter, combining fluid geochemistry, low-cost sensors and mobile monitoring 
+    to understand how natural gas emissions influence the air we breathe.
+
+- name: "antoniorandazzo"
+  display_name: "Antonio Randazzo"
+  institution: "National Institute of Geophysics and Volcanology, Section Rome1,Italy"
+  visit: "2024"
+  photo: "/assets/img/visitor/antonio.png"
+  bio: >-
+    The holistic geochemist, looking beyond individual chemical compounds to understand the complex 
+    interplay between fluids, rocks, microorganisms and the environment.
+
 - name: "alessandraariano"
   display_name: "Alessandra Ariano"
   institution: "Department of Physics and Geology, University of Perugia, Italy"
@@ -6,3 +24,12 @@
   bio: >-
     The carbon timekeeper of the group, using travertines and tufa deposits to reconstruct
     past CO₂ fluxes and uncover how deep carbon emissions have changed through time.
+
+- name: "francescocapecchiacci"
+  display_name: "Francesco Capecchiacci"
+  institution: "Department of Earth Sciences, University of Florence, Italy, Italy"
+  visit: "2022-2024"
+  photo: "/assets/img/visitor/francesco.png"
+  bio: >-
+    The laboratory wizard, combining fluid and stable isotope geochemistry with analytical expertise to decode 
+    the chemical fingerprints of natural fluid systems.

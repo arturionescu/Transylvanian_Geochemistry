@@ -2,7 +2,8 @@
   title: "Discovering the Carpathian Volcanism"
   description: "Exploring volcanism and its geological evolution in the Carpathians."
   team:
-    - arturionescu 
+    - arturionescu
+    - francescocapecchiacci 
 
 - slug: herculane
   title: "Thermal Karst of Herculane"
@@ -24,6 +25,14 @@
   team:
     - arturionescu
     - alessandraariano
+    - francescocapecchiacci
+
+- slug: hydrotrace
+  title: "Hydrotrace"
+  description: "From Mountains to Plains."
+  team:
+    - arturionescu
+    - antoniorandazzo
 
 - slug: pulse
   title: "Carpathian Pulse"
@@ -62,6 +71,7 @@
     - andreimoldoveanu
     - szilardbalo
     - lucabumb
+    - rebeccabiagi
     - paulamuraru
 
 - slug: lazarfalva
