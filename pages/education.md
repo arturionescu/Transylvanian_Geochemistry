@@ -3,7 +3,7 @@ layout: page
 menu: false
 title: Education
 permalink: /education/
-description: Carpathian geochemistry summer schools, ReCoNnect Researchers’ Night events, and the Fluidumvadászok lecture.
+description: Carpathian geochemistry summer schools, ReConnect Researchers’ Night events, and the Fluidumvadászok lecture.
 schools:
   - title: "Third edition · 21–26 July 2025"
     document: "2025 programme"
