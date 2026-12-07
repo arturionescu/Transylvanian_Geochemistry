@@ -4,7 +4,7 @@ layout: page
 
 <section class="tgrg-contact">
 
-  <h2>Get in touch</h2>
+  <h2 id="contact-heading">Get in touch</h2>
 
   <p class="tgrg-contact-intro">
     Science thrives through collaboration, shared curiosity
@@ -35,11 +35,15 @@ layout: page
 
   </div>
 
-  <h3>How can we collaborate?</h3>
+  <h3 class="tgrg-contact-collaboration-title">How can we collaborate?</h3>
 
   <div class="tgrg-contact-grid">
 
     <article class="tgrg-contact-card">
+      <svg class="tgrg-contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+           stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+        <path d="M9 3h6M10 3v6l-5 8a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-8V3M8 14h8"/>
+      </svg>
       <h4>Scientific Collaborations</h4>
 
       <p>
@@ -55,6 +59,10 @@ layout: page
     </article>
 
     <article class="tgrg-contact-card">
+      <svg class="tgrg-contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+           stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+        <path d="m2 9 10-5 10 5-10 5-10-5Zm4 2v5c3 3 9 3 12 0v-5m4-2v6"/>
+      </svg>
       <h4>Students & Research Opportunities</h4>
 
       <p>
@@ -69,6 +77,10 @@ layout: page
     </article>
 
     <article class="tgrg-contact-card">
+      <svg class="tgrg-contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+           stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+        <circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5 5-2Z"/>
+      </svg>
       <h4>Fieldwork & Expeditions</h4>
 
       <p>
@@ -84,6 +96,10 @@ layout: page
     </article>
 
     <article class="tgrg-contact-card">
+      <svg class="tgrg-contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+           stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+        <rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0m-7 7v3m-3 0h6"/>
+      </svg>
       <h4>Media & Science Outreach</h4>
 
       <p>
@@ -256,4 +272,44 @@ layout: page
   }
 }
 
+#contact-heading {
+  color: #009de1;
+}
+
+.post-content .tgrg-contact-collaboration-title,
+.post-content .tgrg-contact-card h4 {
+  font-weight: 700;
+}
+
+.tgrg-contact-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.post-content .tgrg-contact-card h4,
+.post-content .tgrg-contact-card p {
+  padding: 0;
+}
+
+.post-content .tgrg-contact-card p {
+  margin: 0 0 1rem;
+}
+
+.tgrg-contact-card a {
+  margin-top: auto;
+}
+
+.tgrg-contact-icon {
+  box-sizing: content-box;
+  flex: none;
+  width: 1.5rem;
+  height: 1.5rem;
+  margin-bottom: .75rem;
+  padding: .5rem;
+  border-radius: 50%;
+  background: #e9f2ee;
+  color: #245b45;
+}
 </style>
