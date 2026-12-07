@@ -6,6 +6,14 @@ title: Media
 permalink: /media/
 description: Media coverage, films and public outreach from the Transylvanian Geochemistry Research Group.
 coverage:
+  - title: "Ghețarul de la Scărișoara se topește accelerat. Specialiștii avertizează că ar putea dispărea în următoarele decenii"
+    source: "Știrile ProTV"
+    source_url: "https://stirileprotv.ro/"
+    date_label: "14 February 2026"
+    language: Romanian
+    description: "A television report on ice loss at Scărișoara Cave and the research team’s measurements and sampling."
+    url: "https://stirileprotv.ro/video/play/07-topire-ghetarmp4/"
+    embed: "https://stirileprotv.ro/video/play/07-topire-ghetarmp4/EMBED/"
   - title: "Volcanic lakes workshop held in San Pablo City"
     source: "CIO San Pablo · Bagong San Pablo News Updates"
     description: "Facebook news reel reporting on the volcanic lakes workshop in San Pablo City, Philippines."
@@ -128,7 +136,11 @@ Interviews, press coverage, films and outreach from the group’s fieldwork and 
             </h3>
             {% if item.source or item.date_label or item.language %}
               <p class="media-meta">
-                {{ item.source | escape }}
+                {% if item.source_url %}
+                  <a href="{{ item.source_url | escape }}">{{ item.source | escape }}</a>
+                {% else %}
+                  {{ item.source | escape }}
+                {% endif %}
                 {% if item.date_label %}{% if item.source %} · {% endif %}{{ item.date_label | escape }}{% endif %}
                 {% if item.language %}{% if item.source or item.date_label %} · {% endif %}{{ item.language | escape }}{% endif %}
               </p>
@@ -157,6 +169,13 @@ Interviews, press coverage, films and outreach from the group’s fieldwork and 
                       loading="lazy"
                       allowfullscreen></iframe>
               <a href="{{ item.url | escape }}" aria-label="Watch {{ item.title | escape }} on Google Drive">Watch on Google Drive</a>
+            {% elsif item.embed %}
+              <iframe class="media-player"
+                      src="{{ item.embed | escape }}"
+                      title="{{ item.title | escape }}"
+                      loading="lazy"
+                      allowfullscreen></iframe>
+              <a href="{{ item.url | escape }}">Watch on {{ item.source | escape }}</a>
             {% endif %}
           </article>
         {% endfor %}
