@@ -99,7 +99,7 @@ outreach:
     video: "aaBeS4lbTk0"
 ---
 
-# The Transylvanian Geochemistry Research Group in the media
+<h1 id="the-transylvanian-geochemistry-research-group-in-the-media">The Transylvanian Geochemistry Research Group in the media</h1>
 
 Interviews, press coverage, films and outreach from the group’s fieldwork and research.
 
@@ -168,6 +168,10 @@ Interviews, press coverage, films and outreach from the group’s fieldwork and 
 </div>
 
 <style>
+  #the-transylvanian-geochemistry-research-group-in-the-media {
+    color: #009de1;
+  }
+
   .tgrg-media {
     box-sizing: border-box;
     max-width: 50rem;

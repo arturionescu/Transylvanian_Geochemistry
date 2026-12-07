@@ -1,224 +1,239 @@
 ---
 layout: page
 menu: false
-date: '2022-04-25 01:53:59'
-title: Media
-permalink: /media/
-description: Media coverage, films and public outreach from the Transylvanian Geochemistry Research Group.
-coverage:
-  - title: "Volcanic lakes workshop held in San Pablo City"
-    source: "CIO San Pablo · Bagong San Pablo News Updates"
-    description: "Facebook news reel reporting on the volcanic lakes workshop in San Pablo City, Philippines."
-    url: "https://www.facebook.com/share/v/1DF5hiaYSF/"
-    facebook: "https://www.facebook.com/reel/2007469423142404/"
-  - title: "International scientists hold a workshop at Lakes Pandin and Mojicap"
-    source: "CIO San Pablo · Bagong San Pablo News Updates"
-    description: "Facebook news reel covering the workshop in San Pablo, Philippines."
-    url: "https://web.facebook.com/share/v/1CU47mTGh4/"
-    facebook: "https://www.facebook.com/reel/3954191938209641/"
-  - title: "Hányadán állunk a vulkáni gázokkal és az ásványvizekkel?"
-    source: "Kolozsvári Rádió"
-    date_label: "21 August 2025"
-    language: Hungarian
-    description: "Gergely Zsuzsa and Ferencz Zsolt interview Artur Ionescu about volcanic gases and mineral waters."
-    url: "https://www.kolozsvariradio.ro/2025/08/21/hanyadan-allunk-a-vulkani-gazokkal-es-az-asvanyvizekkel/"
-  - title: "Artur Ionescu on his visit to Vulcano"
-    source: "Kolozsvári Rádió · Hangoló"
-    language: Hungarian
-    description: "A radio interview excerpt about his visit to the island of Vulcano, shared on Facebook."
-    url: "https://fb.watch/LlEGZo9MkR/"
-    facebook: "https://www.facebook.com/kolozsvariradio/videos/1467937562027177/"
-  - title: "Artur Ionescu on volcanic lakes research in the Philippines"
-    source: "Kolozsvári Rádió · Hangoló"
-    language: Hungarian
-    description: "A radio interview about his trip to the Philippines and his election as international secretary of the Commission on Volcanic Lakes."
-    url: "https://fb.watch/LlEHRaffyR/"
-    facebook: "https://www.facebook.com/kolozsvariradio/videos/1418786786220702/"
-  - title: "Research and conservation at Lake Saint Anne"
-    source: "Krónika"
-    language: Hungarian
-    description: "Coverage of the first joint IAVCEI workshop on volcanic gases and volcanic lakes."
-    url: "https://kronikaonline.ro/szines/a-kutatasok-es-termeszetvedelmi-intezkedesek-segitenek-a-szent-anna-tavat-jo-allapotban-atadni-a-kovetkezo-generacioknak"
-  - title: "Lagos Vulcânicos. Investigadores internacionais em São Miguel"
-    source: RTP
-    date_label: "2023"
-    language: Portuguese
-    description: "Television coverage of the volcanic lakes workshop in the Azores."
-    url: "https://www.rtp.pt/noticias/pais/lagos-vulcanicos-investigadores-internacionais-em-sao-miguel_v1511543"
-  - title: "Vorstoß ins Innere eines Vulkans"
-    source: GEO
-    date_label: "January 2022"
-    language: German
-    description: "A magazine report on the Mount St. Helens glacier caves."
-    url: "https://www.geo.de/wissen/mount-st--helens--mein-trip-in-den-feuerberg-31439832.html"
-  - title: "Sampling in Triglav National Park"
-    source: "Acta Triglavensia"
-    date_label: "December 2019"
-    language: Slovenian
-    description: "A notice in the park’s official journal."
-    url: "https://drive.google.com/file/d/1DR7xE6DUKX9HkR7YWx0KwSO7_TKG0BLJ/view?usp=sharing"
-  - title: "Sampling natural gas springs and mineral waters"
-    source: "Geological Survey of Slovenia"
-    date_label: "4 June 2019"
-    language: Slovenian
-    url: "https://www.geo-zs.si/index.php/47-slovenian/novice/533-vzor%C4%8Denje-naravnih-izvirov-plina-co2-in-mineralne-vode-4-6-2019"
-  - title: "Investigating the Origins of Carbon Degassing in Romania"
-    source: "Deep Carbon Observatory"
-    date_label: "22 October 2018"
-    description: "A field report on the Discovering the Carpathian Volcanism expedition."
-    url: "https://drive.google.com/file/d/166678PsyW17zGcLm9SZFv2lUI4pOSWeU/view?usp=sharing"
-  - title: "Etnalogia"
-    source: "Nyitott Szemmel"
-    date_label: "27 October 2016"
-    description: "A conversation with Laczko Vass Robert about the first Etna International Training School of Geochemistry."
-    url: "https://drive.google.com/file/d/1-e0phcXL16HMzeXATKnb6RdAKbobAm-E/view?usp=sharing"
-  - title: "Lelegzetelallito het az Etnan"
-    source: "Krónika"
-    date_label: "August 2016"
-    language: Hungarian
-    description: "A newspaper interview about the group’s first Etna volcano experience."
-    url: "https://drive.google.com/file/d/1sPlhTPdnKrvAT4kw3FvELY0IOanbrkWn/view?usp=sharing"
-films:
-  - title: "Volcanic Glacier"
-    video: "F-XPr6kpWP4"
-    watch: "https://www.youtube.com/watch?v=F-XPr6kpWP4&t=17s"
-    description: "A short film from the Mount St. Helens expedition, with additional scenes from Jason Nelson (Visual Adventures)."
-  - title: "A World of Snow and Ice"
-    video: "MVCfNZWki04"
-    description: "A collection of video clips."
-  - title: "Drone flight in the Mt. St. Helens Glacier Caves"
-    video: "Uw-9ytq0x0E"
-outreach:
-  - title: "IAVCEI-CVL 12"
-    url: "https://drive.google.com/file/d/1SYylqEmV32T7Pix5vf4Nq228vqqHwWQB/view?usp=sharing"
-    drive_file: "1SYylqEmV32T7Pix5vf4Nq228vqqHwWQB"
-  - title: "11th Workshop on Volcanic Lakes"
-    date_label: "Azores · 2023"
-    description: "The workshop review film and event website."
-    url: "https://cvl11workshop.wixsite.com/2023"
-    video: "aaBeS4lbTk0"
+title: Education
+permalink: /education/
+description: Carpathian Geochemistry Summer Schools, ReConnect Researchers’ Night events, and the Fluidumvadászok lecture.
+schools:
+  - title: "Third edition · 21–26 July 2025"
+    document: "2025 programme"
+    pdf: "/assets/education/carpathian-school-2025.pdf"
+    description: "The programme paired fieldwork at Lake Saint Anne, the Mohoș peat bog, and the Ciomadul degassing sites with sessions on fluid geochemistry, soil science, microbiology, geophysics, and geodynamics."
+  - title: "Second edition · 15–21 July 2024"
+    document: "2024 school circular"
+    pdf: "/assets/education/carpathian-school-2024.pdf"
+    description: "Participants worked at Lake Saint Anne and in the Ciomadul volcanic complex, with field training in gas and water sampling and measurements of emissions from soils and lakes."
+  - title: "First edition · 23–29 July 2023"
+    document: "2023 invitation and programme"
+    pdf: "/assets/education/carpathian-school-2023.pdf"
+    description: "The first school focused on sampling fluids in volcanic and tectonic settings, interpreting geochemical measurements, and building conceptual models. The programme included work at Băile Balvanyos and visits to Lake Saint Anne and Corund."
 ---
 
-<h1 id="the-transylvanian-geochemistry-research-group-in-the-media">The Transylvanian Geochemistry Research Group in the media</h1>
+<h1 id="education">Education</h1>
 
-Interviews, press coverage, films and outreach from the group’s fieldwork and research.
+<nav class="education-nav" aria-label="On this page">
+  <a href="#summer-schools">Carpathian schools</a>
+  <a href="#researchers-night">ReConnect events</a>
+  <a href="#public-lectures" lang="hu">Fluidumvadászok</a>
+</nav>
 
-<div class="tgrg-media">
-  <nav class="media-nav" aria-label="Media sections">
-    <a href="#coverage">Press and interviews</a>
-    <a href="#films">Films and field footage</a>
-    <a href="#outreach">Workshops and outreach</a>
-  </nav>
+<h2 id="summer-schools">Carpathian Fluid Geochemistry Summer School</h2>
 
-  {% assign sections = 'coverage|films|outreach' | split: '|' %}
-  {% assign headings = 'Press and interviews|Films and field footage|Workshops and outreach' | split: '|' %}
-  {% for section_id in sections %}
-    {% assign items = page[section_id] %}
-    <section aria-labelledby="{{ section_id }}">
-      <h2 id="{{ section_id }}">{{ headings[forloop.index0] }}</h2>
-      <div class="media-list">
-        {% for item in items %}
-          <article class="media-entry">
-            <h3>
-              {% if item.url and item.drive_file == nil %}
-                <a href="{{ item.url | escape }}">{{ item.title | escape }}</a>
-              {% else %}
-                {{ item.title | escape }}
-              {% endif %}
-            </h3>
-            {% if item.source or item.date_label or item.language %}
-              <p class="media-meta">
-                {{ item.source | escape }}
-                {% if item.date_label %}{% if item.source %} · {% endif %}{{ item.date_label | escape }}{% endif %}
-                {% if item.language %}{% if item.source or item.date_label %} · {% endif %}{{ item.language | escape }}{% endif %}
-              </p>
-            {% endif %}
-            {% if item.description %}<p>{{ item.description | escape }}</p>{% endif %}
-            {% if item.video %}
-              {% assign watch_url = 'https://www.youtube.com/watch?v=' | append: item.video %}
-              <iframe class="media-player"
-                      src="https://www.youtube.com/embed/{{ item.video | escape }}"
-                      title="{{ item.title | escape }}"
-                      loading="lazy"
-                      referrerpolicy="strict-origin-when-cross-origin"
-                      allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
-              <a href="{{ item.watch | default: watch_url | escape }}" aria-label="Watch {{ item.title | escape }} on YouTube">Watch on YouTube</a>
-            {% elsif item.facebook %}
-              <iframe class="media-player"
-                      src="https://www.facebook.com/plugins/video.php?href={{ item.facebook | url_encode }}&amp;show_text=false"
-                      title="{{ item.title | escape }}"
-                      loading="lazy"
-                      allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
-              <a href="{{ item.url | escape }}" aria-label="Watch {{ item.title | escape }} on Facebook">Watch on Facebook</a>
-            {% elsif item.drive_file %}
-              <iframe class="media-player"
-                      src="https://drive.google.com/file/d/{{ item.drive_file | escape }}/preview"
-                      title="{{ item.title | escape }}"
-                      loading="lazy"
-                      allowfullscreen></iframe>
-              <a href="{{ item.url | escape }}" aria-label="Watch {{ item.title | escape }} on Google Drive">Watch on Google Drive</a>
-            {% endif %}
-          </article>
-        {% endfor %}
-      </div>
-    </section>
+The Eastern Carpathians, Romania, hosted three editions of this field school. The archive brings together the original materials for each edition.
+
+{% assign education_pdf_viewer = '/assets/pdfjs/web/viewer.html' | relative_url %}
+<div class="education-outreach education-school-list">
+  {% for school in page.schools %}
+    {% assign pdf_url = school.pdf | relative_url %}
+    <article>
+      <h3>{{ school.title | escape }}</h3>
+      <p>{{ school.description | escape }}</p>
+      <details class="education-pdf">
+        <summary>Read the {{ school.document | escape }} on this page</summary>
+        <iframe src="{{ education_pdf_viewer }}?file={{ pdf_url | url_encode }}"
+                title="Carpathian Fluid Geochemistry Summer School · {{ school.document | escape }}"
+                loading="lazy"
+                allowfullscreen></iframe>
+      </details>
+      <p><a href="{{ pdf_url }}">Open the {{ school.document | escape }} as a PDF</a></p>
+    </article>
   {% endfor %}
+</div>
 
-  <p class="media-social"><a href="https://www.instagram.com/transylvanian_geochem_rg/">Follow TGRG on Instagram</a></p>
+<h2 id="researchers-night">European Researchers’ Night · ReConnect</h2>
+
+<div class="education-outreach">
+  <div class="education-poster-grid">
+    <article>
+      <a href="{{ '/assets/education/reconnect-2025.jpg' | relative_url }}" aria-label="View the full ReCoNnect 2025 poster">
+        <img src="{{ '/assets/education/reconnect-2025.jpg' | relative_url }}" width="2000" height="1414" loading="lazy"
+             alt="ReCoNnect 2025 poster showing a researcher amid volcanic vapour">
+      </a>
+      <h3 lang="ro">Alchimia Pământului</h3>
+      <p class="education-event-date"><time datetime="2025-09-26">26 September 2025</time> · Cluj-Napoca</p>
+      <p lang="ro">Ce ne zic rocile: vulcanism și prelevarea de gaze și ape.</p>
+      <p><a href="https://enviro.ubbcluj.ro/noaptea-cercetatorilor-reconnect/">2025 event announcement</a></p>
+    </article>
+    <article>
+      <a href="{{ '/assets/education/reconnect-2024.jpg' | relative_url }}" aria-label="View the full ReCoNnect 2024 poster">
+        <img src="{{ '/assets/education/reconnect-2024.jpg' | relative_url }}" width="2000" height="1414" loading="lazy"
+             alt="Breaking Gas poster showing volcanic gas sampling underwater">
+      </a>
+      <h3>Breaking Gas</h3>
+      <p class="education-event-date"><time datetime="2024-09-30">30 September 2024</time> · Cluj-Napoca</p>
+      <p>A public demonstration of how researchers sample volcanic gases on land and underwater.</p>
+      <p><a href="{{ '/3-breaking-gas/' | relative_url }}">Read the group’s event report</a></p>
+    </article>
+    <article>
+      <a href="{{ '/assets/education/reconnect-2023.jpg' | relative_url }}" aria-label="View the full ReCoNnect 2023 poster">
+        <img src="{{ '/assets/education/reconnect-2023.jpg' | relative_url }}" width="1200" height="630" loading="lazy"
+             alt="ReCoNnect 2023 poster showing two researchers at a volcanic gas vent">
+      </a>
+      <h3 lang="ro">Din provocările unei cariere de cercetator</h3>
+      <p class="education-event-date"><time datetime="2023-09-30">30 September 2023</time> · Cluj-Napoca</p>
+      <p lang="ro">Emisiile de gaze vulcanice: hazard sau risc pentru sănătatea umană?</p>
+      <p><a href="https://enviro.ubbcluj.ro/noaptea-cercetatorilor-2023/">2023 event programme</a></p>
+    </article>
+  </div>
+
+  <article class="education-museum">
+    <h3 lang="ro">Noaptea Cercetătorilor la Muzeul de Mineralogie</h3>
+    <p class="education-event-date"><time datetime="2024-09-27T13:00:00+03:00">27 September 2024, 13:00</time> · Victor Gorduza County Museum of Mineralogy, Baia Mare</p>
+    <p><strong lang="ro">Cercetarea și monitorizarea zonelor vulcanic active – premiză a prevenirii dezastrelor naturale</strong></p>
+    <ul>
+      <li><span lang="ro">„Vulcanii și monitorizarea acestora”</span>, a lecture by Associate Professor Marinel Kovacs.</li>
+      <li><span lang="ro">„Monitorizarea activității vulcanilor cu ajutorul geochimiei gazelor – de la teorie la aplicații”</span>, a lecture by Dr. Artur Ionescu.</li>
+      <li>Hands-on workshop with solid materials produced by volcanic activity.</li>
+      <li>Simulated eruption using a teaching model.</li>
+      <li>Demonstration of active-volcano monitoring techniques using a professional model.</li>
+    </ul>
+    <h4>Event report</h4>
+    <p>More than 90 students and teachers from Mihai Eminescu National College in Baia Mare took part. Marinel Kovacs explained how volcanoes work and why they are monitored. Artur Ionescu showed what the composition of volcanic gases can reveal about a volcano’s activity.</p>
+    <p>In the workshop, students examined volcanic rocks and viewed specimens under binocular microscopes. They watched a simulated eruption and used a professional model to see how researchers track volcanic activity through gas and temperature measurements.</p>
+    <p><a href="https://www.muzeuminbm.ro/2024/10/vulcanism-monitorizare-si-riscuri/" hreflang="ro">Museum report and photographs (Romanian)</a> · <a href="{{ '/2-volcanism-monitoring-and-risk/' | relative_url }}">TGRG event report (English)</a></p>
+  </article>
+</div>
+
+<h2 id="public-lectures">Public lectures</h2>
+
+<div class="education-outreach">
+  <article class="education-lecture">
+    <a href="{{ '/assets/education/fluidumvadaszok-2026.png' | relative_url }}" aria-label="View the full Fluidumvadászok lecture poster">
+      <img src="{{ '/assets/education/fluidumvadaszok-2026.png' | relative_url }}" width="748" height="1080" loading="lazy"
+           alt="Fluidumvadászok poster with a portrait of Dr. Artur Ionescu">
+    </a>
+    <div>
+      <h3 lang="hu">Fluidumvadászok</h3>
+      <p lang="hu">Mintavételtől a felszín alatti folyamatokig</p>
+      <p class="education-event-date">Dr. Artur Ionescu · <time datetime="2026-10-09T17:00">9 October 2026, 17:00</time></p>
+      <p>Babeș–Bolyai University, Sfântu Gheorghe (Sepsiszentgyörgy) Externsion · Faculty of Environmnetal Sciences and Engineering</p>
+      <p>A lecture in Hungarian on how researchers use samples collected in the field to investigate processes below the surface.</p>
+    </div>
+  </article>
 </div>
 
 <style>
-  #the-transylvanian-geochemistry-research-group-in-the-media {
+  #education {
     color: #009de1;
   }
 
-  .tgrg-media {
+  .education-nav {
     box-sizing: border-box;
+    display: flex;
+    flex-wrap: wrap;
+    gap: .25rem 1rem;
     max-width: 50rem;
-    margin: 1.5rem auto;
+    margin: 1.25rem auto 0;
     padding-inline: 1.25rem;
     font: 400 1.0625rem / 1.875rem "Titillium Web", "Helvetica Neue", Helvetica, sans-serif;
   }
 
   @media (min-width: 37.5rem) {
-    .tgrg-media { font-size: 1.25rem; }
+    .education-nav { font-size: 1.25rem; }
   }
 
-  .media-nav {
-    display: flex;
-    flex-wrap: wrap;
-    gap: .25rem 1rem;
+  #summer-schools,
+  #researchers-night,
+  #public-lectures {
+    scroll-margin-top: 4rem;
   }
 
-  .post-content .tgrg-media h2,
-  .post-content .tgrg-media h3,
-  .post-content .tgrg-media p {
-    max-width: none;
-    padding: 0;
-  }
-
-  .post-content .tgrg-media h2 { margin: 1.75rem 0 .5rem; }
-  .post-content .tgrg-media h3 { margin: 0; font-size: 1.2rem; }
-  .post-content .tgrg-media p { margin: .25rem 0; }
-  .post-content .tgrg-media .media-meta { font-size: .9em; }
-  .post-content .tgrg-media .media-social { margin-top: 1.5rem; }
-
-  .media-entry {
-    padding: .8rem 0;
-    border-block-start: 1px solid rgba(95, 116, 105, .4);
-    overflow-wrap: anywhere;
-  }
-
-  .post-content .tgrg-media .media-player {
+  .education-outreach {
     box-sizing: border-box;
+    max-width: 50rem;
+    margin: 1.25rem auto 0;
+    padding-inline: 1.25rem;
+  }
+
+  .education-poster-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+    gap: 1rem;
+  }
+
+  .education-poster-grid article {
+    min-width: 0;
+    padding: .8rem;
+    border: 1px solid rgba(95, 116, 105, .4);
+    border-radius: .5rem;
+  }
+
+  .post-content .education-poster-grid img {
     display: block;
     width: 100%;
-    max-width: none;
-    aspect-ratio: 16 / 9;
     height: auto;
-    margin: .5rem 0 0;
     padding: 0;
-    border: 0;
   }
 
+  .post-content .education-outreach h3,
+  .post-content .education-outreach h4,
+  .post-content .education-outreach p {
+    margin: .45rem 0 0;
+    padding: 0;
+  }
+
+  .post-content .education-outreach .education-event-date {
+    font-size: .95rem;
+  }
+
+  .education-museum {
+    margin-top: 1.75rem;
+  }
+
+  .post-content .education-museum ul {
+    padding-inline-start: 1.5rem;
+  }
+
+  .education-school-list article + article {
+    margin-top: 1.25rem;
+  }
+
+  .education-pdf {
+    margin-top: .65rem;
+    color: inherit;
+  }
+
+  .education-pdf summary {
+    cursor: pointer;
+    font: 600 1.0625rem / 1.6 "Titillium Web", "Helvetica Neue", Helvetica, sans-serif;
+  }
+
+  .post-content .education-pdf iframe {
+    box-sizing: border-box;
+    width: 100%;
+    height: clamp(22rem, 75vh, 52rem);
+    max-width: none;
+    margin: .5rem 0 0;
+    padding: 0;
+    border: 1px solid rgba(95, 116, 105, .4);
+    border-radius: .5rem;
+  }
+
+  .education-lecture {
+    display: grid;
+    grid-template-columns: minmax(0, 12rem) minmax(0, 1fr);
+    gap: 1rem;
+    align-items: start;
+  }
+
+  .post-content .education-lecture img {
+    width: 100%;
+    height: auto;
+    padding: 0;
+  }
+
+  @media (max-width: 35rem) {
+    .education-lecture { grid-template-columns: minmax(0, 1fr); }
+    .education-lecture > a { max-width: 12rem; }
+  }
 </style>
