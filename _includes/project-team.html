@@ -19,72 +19,53 @@
 
     {% if member %}
       <a class="tgrg-team-card" href="{{ member_url | relative_url }}">
-        {% if member.photo %}
-        <img src="{{ member.photo | relative_url }}"
-             alt="{{ member.display_name | escape }}" loading="lazy">
+        {% if member.photo and member.photo != '' %}
+          <img src="{{ member.photo | relative_url }}" width="88" height="88" alt="" loading="lazy" decoding="async">
         {% endif %}
-        <h3>{{ member.display_name | escape }}</h3>
-        {% assign member_detail = member.position | default: member.institution %}
-        {% if member_detail %}<p>{{ member_detail | escape }}</p>{% endif %}
+        <span>{{ member.display_name | default: member.name | escape }}</span>
       </a>
     {% endif %}
   {% endfor %}
 </div>
 
 <style>
-.tgrg-team-grid {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: flex-start;
-  text-align: center;
-  text-decoration: none !important;
-  color: inherit;
-  padding: 20px;
-  border: 1px solid #dddddd;
-  border-radius: 12px;
-}
+  .tgrg-team-grid {
+    box-sizing: border-box;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 7.5rem), 1fr));
+    gap: .75rem;
+    max-width: 50rem;
+    margin: 1rem auto 1.5rem;
+    padding-inline: 1.25rem;
+  }
 
-.tgrg-team-card {
-  text-align: center;
-  text-decoration: none !important;
-  color: inherit;
-  padding: 15px;
-  border: 1px solid #dddddd;
-  border-radius: 12px;
-}
+  .post-content .tgrg-team-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: .5rem;
+    min-width: 0;
+    padding: .5rem .25rem;
+    color: #009de1;
+    font-weight: 700;
+    line-height: 1.35;
+    text-align: center;
+    overflow-wrap: anywhere;
+  }
 
-.tgrg-team-card img {
-  display: block;
-  width: 130px;
-  height: 130px;
-  object-fit: cover;
-  border-radius: 50%;
-  margin: 0 auto 12px;
-  flex-shrink: 0;
-}
+  .post-content .tgrg-team-card img {
+    display: block;
+    width: 5.5rem;
+    height: 5.5rem;
+    margin: 0;
+    padding: 0;
+    border-radius: 50%;
+    object-fit: cover;
+  }
 
-.tgrg-team-card h3 {
-  display: block;
-  font-size: 16px;
-  margin: 0 0 5px;
-  color: inherit;
-  text-align: center;
-}
-
-.tgrg-team-card p {
-  margin: 0;
-  font-size: 13px;
-}
-
-.tgrg-team-card:hover {
-  border-color: #245b45;
-  box-shadow: 0 4px 12px rgba(0,0,0,0.12);
-}
-
-.tgrg-team-card:focus-visible {
-  outline: 3px solid #245b45;
-}
+  .tgrg-team-card:focus-visible {
+    outline: 2px solid #245b45;
+    outline-offset: 3px;
+  }
 </style>
-
 {% endif %}
