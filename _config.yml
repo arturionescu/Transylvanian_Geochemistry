@@ -21,6 +21,8 @@ menu:
     url: /external 
   - title: Alumni
     url: /alumni/
+  - title: Visitors
+    url: /visitors/
   - title: Protocols
     url: /protocols
   - title: Research Projects
