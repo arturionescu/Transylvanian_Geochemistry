@@ -11,13 +11,11 @@ coverage:
     description: "Facebook news reel reporting on the volcanic lakes workshop in San Pablo City, Philippines."
     url: "https://www.facebook.com/share/v/1DF5hiaYSF/"
     facebook: "https://www.facebook.com/reel/2007469423142404/"
-    portrait: true
   - title: "International scientists hold a workshop at Lakes Pandin and Mojicap"
     source: "CIO San Pablo · Bagong San Pablo News Updates"
     description: "Facebook news reel covering the workshop in San Pablo, Philippines."
     url: "https://web.facebook.com/share/v/1CU47mTGh4/"
     facebook: "https://www.facebook.com/reel/3954191938209641/"
-    portrait: true
   - title: "Hányadán állunk a vulkáni gázokkal és az ásványvizekkel?"
     source: "Kolozsvári Rádió"
     date_label: "21 August 2025"
@@ -146,7 +144,7 @@ Interviews, press coverage, films and outreach from the group’s fieldwork and 
                       allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
               <a href="{{ item.watch | default: watch_url | escape }}" aria-label="Watch {{ item.title | escape }} on YouTube">Watch on YouTube</a>
             {% elsif item.facebook %}
-              <iframe class="media-player{% if item.portrait %} media-player-portrait{% endif %}"
+              <iframe class="media-player"
                       src="https://www.facebook.com/plugins/video.php?href={{ item.facebook | url_encode }}&amp;show_text=false"
                       title="{{ item.title | escape }}"
                       loading="lazy"
@@ -214,12 +212,9 @@ Interviews, press coverage, films and outreach from the group’s fieldwork and 
     max-width: none;
     aspect-ratio: 16 / 9;
     height: auto;
-    margin: .5rem 0;
+    margin: .5rem 0 0;
     padding: 0;
     border: 0;
   }
 
-  .post-content .tgrg-media .media-player-portrait {
-    aspect-ratio: 9 / 16;
-  }
 </style>
