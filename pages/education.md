@@ -23,7 +23,7 @@ schools:
 
 <nav class="education-nav" aria-label="On this page">
   <a href="#summer-schools">Carpathian schools</a>
-  <a href="#researchers-night">ReCoNnect events</a>
+  <a href="#researchers-night">ReConnect events</a>
   <a href="#public-lectures" lang="hu">Fluidumvadászok</a>
 </nav>
 
@@ -50,7 +50,7 @@ The Eastern Carpathians, Romania, hosted three editions of this field school. Th
   {% endfor %}
 </div>
 
-<h2 id="researchers-night">European Researchers’ Night · ReCoNnect</h2>
+<h2 id="researchers-night">European Researchers’ Night · ReConnect</h2>
 
 <div class="education-outreach">
   <div class="education-poster-grid">
