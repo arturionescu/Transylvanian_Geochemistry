@@ -220,7 +220,6 @@ Interviews, press coverage, films and outreach from the group’s fieldwork and 
   }
 
   .post-content .tgrg-media .media-player-portrait {
-    max-width: 22rem;
     aspect-ratio: 9 / 16;
   }
 </style>
