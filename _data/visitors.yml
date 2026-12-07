@@ -1,7 +1,10 @@
-# - name: "alessandraariano"
-#   display_name: "Alessandra Ariano"
-#   institution: "Department of Physics and Geology, University of Perugia, Italy"
-#   visit: "2023"
-#   photo: "/assets/img/visitor/alessandra.png"
-#   bio: "The carbon timekeeper of the group, using travertines and tufa deposits to reconstruct 
-#   past CO₂ fluxes and uncover how deep carbon emissions have changed through time."
+# Use a unique name matching the visitor's entry in projects.yml team lists.
+- name: "alessandraariano"
+  display_name: "Alessandra Ariano"
+  institution: "Department of Physics and Geology, University of Perugia, Italy"
+  visit: "2023"
+  photo: "/assets/img/visitor/alessandra.png"
+  bio: >-
+    The carbon timekeeper of the group, using travertines and tufa deposits to reconstruct
+    past CO₂ fluxes and uncover how deep carbon emissions have changed through time.
+
