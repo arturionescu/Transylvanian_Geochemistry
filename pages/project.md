@@ -7,7 +7,7 @@ permalink: /project/
 description: About
 ---
 
-# About Us and Who We Are
+<h1 id="about-us-and-who-we-are">About Us and Who We Are</h1>
 
 We are a team of geochemists, geologists, microbiologists, engineers, environmental scientists, explorers and storytellers, brought together by one shared curiosity:
 
@@ -58,6 +58,10 @@ Let’s see what the Earth is trying to tell us.**
 <img src="{{ '/assets/img/uploads/galapagos.jpg' | relative_url }}" alt="A fumarolic field in Galápagos" width="100%">
 
 <style>
+  #about-us-and-who-we-are {
+    color: #009de1;
+  }
+
   .about-workflow {
     box-sizing: border-box;
     max-width: 50rem;
