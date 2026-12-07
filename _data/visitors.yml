@@ -1,10 +1,19 @@
-- name: "rebeccabiagi"
+- name: "lindasobolewski"
+  display_name: "Linda Sobolewski"
+  institution: "University of Iceland, Science Institute - Earth Sciences, Iceland"
+  visit: "2026"
+  photo: "/assets/img/visitor/linda.png"
+  bio: >-
+    The fire-and-ice explorer of the group, investigating the fascinating interactions between volcanoes, glaciers
+    hydrothermal systems, and exploring the hidden world of glaciovolcanic caves.
+  
+  - name: "rebeccabiagi"
   display_name: "Rebecca Biagi"
   institution: "Department of Earth Sciences, University of Florence, Italy"
   visit: "2025"
   photo: "/assets/img/visitor/rebecca.png"
   bio: >-
-    TThe air quality hunter, combining fluid geochemistry, low-cost sensors and mobile monitoring 
+    The air quality hunter, combining fluid geochemistry, low-cost sensors and mobile monitoring 
     to understand how natural gas emissions influence the air we breathe.
 
 - name: "antoniorandazzo"

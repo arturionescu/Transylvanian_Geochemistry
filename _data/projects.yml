@@ -11,6 +11,13 @@
   team:
     - arturionescu 
 
+- slug: glaciovolcanic
+  title: "Glaciovolcanic Caves Project"
+  description: "The study of glaciovolcanic cave systems."
+  team:
+  - arturionescu
+  - lindasobolewski
+
 - slug: carbochron
   title: "CARBOCHRON: Carpathian Carbon Emissions"
   description: "Reconstructing present and past deep-carbon emissions."
@@ -168,6 +175,7 @@
   team: 
     - arturionescu
     - mateirogozan
+    - lindasobolewski
 
 - slug: scarisoara
   title: "Scărișoara Ice Cave"
