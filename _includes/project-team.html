@@ -9,14 +9,23 @@
       {% assign member = site.previousmemb | where: "name", member_id | first %}
     {% endunless %}
 
+    {% assign member_url = member.url %}
+    {% unless member %}
+      {% assign member = site.data.visitors | where: "name", member_id | first %}
+      {% if member %}
+        {% assign member_url = '/visitors/#visitor-' | append: member.name %}
+      {% endif %}
+    {% endunless %}
+
     {% if member %}
-      <a class="tgrg-team-card" href="{{ member.url | relative_url }}">
+      <a class="tgrg-team-card" href="{{ member_url | relative_url }}">
         {% if member.photo %}
         <img src="{{ member.photo | relative_url }}"
              alt="{{ member.display_name | escape }}" loading="lazy">
         {% endif %}
         <h3>{{ member.display_name | escape }}</h3>
-        <p>{{ member.position | escape }}</p>
+        {% assign member_detail = member.position | default: member.institution %}
+        {% if member_detail %}<p>{{ member_detail | escape }}</p>{% endif %}
       </a>
     {% endif %}
   {% endfor %}

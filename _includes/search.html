@@ -1,7 +1,10 @@
-<div class="search-wrapper">
+<div class="search-wrapper" id="site-search">
     <div class="search-form">
-        <input type="text" class="search-field" placeholder="{{ site.translations.text.search | default: 'Search' }}">
-        <svg class="icon-remove-sign"><use xlink:href="#icon-close"></use></svg>
+        <input type="text" class="search-field" aria-label="Search the site"
+               placeholder="{{ site.translations.text.search | default: 'Search' }}">
+        <button type="button" class="icon-remove-sign" aria-label="Close search">
+            <svg aria-hidden="true"><use xlink:href="#icon-close"></use></svg>
+        </button>
         <ul class="search-results search-list"></ul>
     </div>
 </div>

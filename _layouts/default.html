@@ -7,10 +7,28 @@ layout: compress
     {% include head.html %}
     <body class="has-push-menu">
         {% include svg-icons.html %}
+        <a class="tgrg-skip-link" href="#main-content">Skip to main content</a>
         {% include header.html %}
-            <section class="content">
+            <main class="content" id="main-content" tabindex="-1">
                 {{ content }}
-            </section>
+            </main>
+        <style>
+          .tgrg-skip-link {
+            position: fixed;
+            top: .5rem;
+            left: .5rem;
+            z-index: 100;
+            padding: .5rem .75rem;
+            background: #fff;
+            color: #174e3c;
+            transform: translateY(calc(-100% - 1rem));
+          }
+
+          .tgrg-skip-link:focus {
+            transform: none;
+            outline: 2px solid currentColor;
+          }
+        </style>
         {% include footer.html %}
     </body>
 </html>

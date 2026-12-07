@@ -1,9 +1,9 @@
 <header class="bar-header">
-    <a id="menu" role="button">
-        <svg id="open" class="icon-menu"><use xlink:href="#icon-menu"></use></svg>
-    </a>
+    <button id="menu" type="button" aria-label="Open menu" aria-controls="sidebar" aria-expanded="false">
+        <svg id="open" class="icon-menu" aria-hidden="true"><use xlink:href="#icon-menu"></use></svg>
+    </button>
     <h1 class="logo">
-        <a href="{{ site.baseurl }}/">
+        <a href="{{ '/' | relative_url }}">
             {% if site.use_logo %}
                 {% include logo.html %}
             {% else %}
@@ -11,12 +11,66 @@
             {% endif %}
         </a>
     </h1>
-    <a id="search" class="dosearch" role="button">
-        <svg class="icon-search"><use xlink:href="#icon-search"></use></svg>
-    </a>
+    <button id="search" class="dosearch" type="button" aria-label="Search the site"
+            aria-controls="site-search" aria-expanded="false">
+        <svg class="icon-search" aria-hidden="true"><use xlink:href="#icon-search"></use></svg>
+    </button>
 </header>
 
 <div id="mask" class="overlay"></div>
-
 {% include menu.html %}
 {% include search.html %}
+
+<style>
+    .bar-header #menu,
+    .bar-header #search {
+        padding: 0;
+        border: 0;
+        background: transparent;
+        cursor: pointer;
+    }
+
+    .bar-header #menu { float: left; }
+    #sidebar { overflow-y: auto; }
+    #sidebar:not(.open),
+    #site-search:not(.active) { visibility: hidden; }
+    #site-search button.icon-remove-sign { border: 0; }
+    #site-search button.icon-remove-sign svg { display: block; width: 100%; height: 100%; }
+
+    .bar-header #menu:focus-visible,
+    .bar-header #search:focus-visible,
+    #site-search .search-field:focus-visible,
+    #site-search button.icon-remove-sign:focus-visible {
+        outline: 2px solid #498bc7;
+        outline-offset: 3px;
+    }
+</style>
+
+<script>
+    (() => {
+        const menu = document.getElementById("menu");
+        const sidebar = document.getElementById("sidebar");
+        const search = document.getElementById("search");
+        const searchPanel = document.getElementById("site-search");
+
+        function track(trigger, panel, openClass, focusTarget) {
+            const observer = new MutationObserver(() => {
+                const open = panel.classList.contains(openClass);
+                if (trigger.getAttribute("aria-expanded") === String(open)) return;
+                trigger.setAttribute("aria-expanded", String(open));
+                if (open) (panel.querySelector(focusTarget) || trigger).focus();
+                else trigger.focus();
+            });
+            observer.observe(panel, { attributes: true, attributeFilter: ["class"] });
+        }
+
+        track(menu, sidebar, "open", "nav a");
+        track(search, searchPanel, "active", "input");
+
+        document.addEventListener("keydown", (event) => {
+            if (event.key === "Escape" && sidebar.classList.contains("open")) {
+                document.getElementById("mask").click();
+            }
+        });
+    })();
+</script>

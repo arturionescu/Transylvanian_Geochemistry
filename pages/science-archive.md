@@ -1,9 +1,8 @@
 ---
 layout: page
 title: Publication Archive
-permalink: /science/archive
+permalink: /science/archive/
 menu: false
-title: The Science
 description: A little more about the science produced in the framework of the group activities
 ---
 
