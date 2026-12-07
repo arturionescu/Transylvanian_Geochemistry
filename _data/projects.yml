@@ -15,6 +15,7 @@
   description: "Reconstructing present and past deep-carbon emissions."
   team:
   - arturionescu
+  - alessandraariano
   - szilardbalo
 
 - slug: ursu
@@ -22,6 +23,7 @@
   description: "Carbon cycling and fluid geochemistry in a heliothermal lake."
   team:
     - arturionescu
+    - alessandraariano
 
 - slug: pulse
   title: "Carpathian Pulse"

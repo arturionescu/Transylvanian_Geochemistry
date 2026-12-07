@@ -20,7 +20,7 @@ permalink: /visitors/
               {% if visitor.photo and visitor.photo != '' %}
                 <img class="img-rounded" src="{{ visitor.photo | relative_url }}" width="300" alt="">
               {% endif %}
-              {{ visitor.name | escape }}
+              {{ visitor.display_name | default: visitor.name | escape }}
             </h2>
             {% if visitor.institution or visitor.visit %}
               <p class="position">
@@ -30,6 +30,9 @@ permalink: /visitors/
               </p>
             {% endif %}
             {% if visitor.bio %}<p>{{ visitor.bio | escape }}</p>{% endif %}
+            {% if visitor.display_name and visitor.name %}
+              {% include member-project-logos.html member=visitor %}
+            {% endif %}
           {% endfor %}
         </div>
       </section>
