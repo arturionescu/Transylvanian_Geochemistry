@@ -1,0 +1,40 @@
+---
+layout: page
+title: Group Visitors
+description: Researchers and students who have visited the Transylvanian Geochemistry Research Group.
+permalink: /visitors/
+---
+
+<h1>Group visitors</h1>
+
+<p>Meet the researchers and students who have visited the group and learn what they worked on during their stay.</p>
+
+{% assign visitors = site.data.visitors %}
+{% if visitors and visitors.size > 0 %}
+  <div class="staff">
+    <div class="item">
+      <section class="staff" aria-label="Visitor profiles">
+        <div class="details">
+          {% for visitor in visitors %}
+            <h2 class="name">
+              {% if visitor.photo and visitor.photo != '' %}
+                <img class="img-rounded" src="{{ visitor.photo | relative_url }}" width="300" alt="">
+              {% endif %}
+              {{ visitor.name | escape }}
+            </h2>
+            {% if visitor.institution or visitor.visit %}
+              <p class="position">
+                {{ visitor.institution | escape }}
+                {% if visitor.institution and visitor.visit %} · {% endif %}
+                {{ visitor.visit | escape }}
+              </p>
+            {% endif %}
+            {% if visitor.bio %}<p>{{ visitor.bio | escape }}</p>{% endif %}
+          {% endfor %}
+        </div>
+      </section>
+    </div>
+  </div>
+{% else %}
+  <p>Visitor profiles will appear here as they are added.</p>
+{% endif %}
