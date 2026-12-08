@@ -3,13 +3,16 @@
   description: "Exploring volcanism and its geological evolution in the Carpathians."
   team:
     - arturionescu
-    - francescocapecchiacci 
+    - francescocapecchiacci
+    - kyriakidaskalopoulou 
 
 - slug: herculane
   title: "Thermal Karst of Herculane"
   description: "Thermal waters, karst circulation, and water–rock interactions."
   team:
-    - arturionescu 
+    - arturionescu
+    - kyriakidaskalopoulou
+    - marjantemovski 
 
 - slug: glaciovolcanic
   title: "Glaciovolcanic Caves Project"
@@ -187,6 +190,7 @@
     - lucabumb
     - tudorhilma
     - lindasobolewski
+    - marjantemovski
 
 - slug: cagua
   title: "From Acid to Life: Cagua Volcano"
