@@ -1,6 +1,6 @@
 - name: "lindasobolewski"
   display_name: "Linda Sobolewski"
-  institution: "University of Iceland, Science Institute - Earth Sciences, Iceland"
+  institution: "Science Institute - Earth Sciences, University of Iceland, Iceland"
   visit: "2026"
   photo: "/assets/img/visitor/linda.png"
   bio: >-
@@ -18,7 +18,7 @@
 
 - name: "antoniorandazzo"
   display_name: "Antonio Randazzo"
-  institution: "National Institute of Geophysics and Volcanology, Section Rome1,Italy"
+  institution: "National Institute of Geophysics and Volcanology, Section Rome1, Italy"
   visit: "2024"
   photo: "/assets/img/visitor/antonio.png"
   bio: >-
