@@ -4,8 +4,8 @@
   visit: "2026"
   photo: "/assets/img/visitor/linda.png"
   bio: >-
-    The fire-and-ice explorer of the group, investigating the fascinating interactions between volcanoes, glaciers
-    hydrothermal systems, and exploring the hidden world of glaciovolcanic caves.
+    The fire-and-ice explorer of the group, investigating the fascinating interactions between volcanoes / glaciers, 
+    and exploring the hidden world of glaciovolcanic caves.
   
 - name: "rebeccabiagi"
   display_name: "Rebecca Biagi"
@@ -49,7 +49,7 @@
   visit: "2019, 2026"
   photo: "/assets/img/visitor/marjan.png"
   bio: >-
-    The underground detective of the group, combining karst science and isotope geochemistry to unravel 
+    The underground detective of the group, combining speleology and isotope geochemistry to unravel 
     how deep fluids shape caves and how mineral deposits preserve the envirnmental history.
 
 - name: "kyriakidaskalopoulou"
@@ -58,6 +58,6 @@
   visit: "2018-2019"
   photo: "/assets/img/visitor/kiki.png"
   bio: >-
-    The carbon chaser of the group, following the chemical and isotopic fingerprints of natural gas emissions to uncover their origin,
+    The carbon chaser of the group, following the chemical and isotopic fingerprints of gas emissions to uncover their origin,
     and understand their role in the Earth system.
     
