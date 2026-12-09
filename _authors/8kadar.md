@@ -1,6 +1,6 @@
 ---
 layout: author
-photo: /assets/img/teampic/botond.png 
+photo: /assets/img/teampic/botond.jpg
 name: botondkadar
 display_name: Botond Kádár 
 position: BSc student in Environmental Science
