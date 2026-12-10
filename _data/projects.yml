@@ -216,7 +216,6 @@
     - botondkadar 
     - teklamar
   
-
 - slug: history
   title: "History of CO₂ Emission Research"
   description: "Historical investigations of Eastern Carpathian gas emissions."
@@ -274,6 +273,20 @@
     - arturionescu
     - dariamarghiolu
     - ralucapintea
+
+- slug: geovault
+  title: "GeoVault"
+  description: "Scientific Sample Database and Repository for Geosciences."
+  team: 
+    - arturionescu
+    - botondkadar
+
+- slug: litho360
+  title: "Litho360"
+  description: "Exploring Geological Collections in 360°."
+  team: 
+    - arturionescu
+    - teklamar
 
 - slug: seep_frontiers
   title: "Into the Seep: Microbial Frontiers"
