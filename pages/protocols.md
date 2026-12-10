@@ -17,7 +17,7 @@ Our protocols cover the entire journey from the field to the laboratory: how to 
 
 The aim is simple:<br>
 **make reliable methods easier to understand,**<br>
-**easier to teach and easier to reproduce.**
+**easier to teach and easier to reproduce.**<br>
 Below you can explore our growing collection of field and laboratory protocols.<br>
 They are continuously updated as we test new methods,<br>
 learn from collaborators and gain experience in new environments.
