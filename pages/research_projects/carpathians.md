@@ -8,12 +8,4 @@ permalink: pages/research_projects/carpathians/
 
 Exploring volcanism and its geological evolution in the Carpathians.
 
-## Project overview
-
-## Scientific objectives
-
-## Study areas
-
 {% include project-team.html slug="carpathians" %}
-
-## Results and publications
