@@ -1,7 +1,7 @@
 ---
 layout: project-summary
 title: "GeoUnlocked: Unlocking Earth Science for Everyone"
-permalink: /pages/research_projects/geounlockedt/
+permalink: /pages/research_projects/geounlocked/
 project_slug: geounlocked
 ---
 
