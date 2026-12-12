@@ -12,8 +12,8 @@
   description: "Read More"
   team:
     - arturionescu
-    - kyriakidaskalopoulou
     - marjantemovski
+    - kyriakidaskalopoulou
     - katamolnar 
 
 - slug: glaciovolcanic
@@ -36,8 +36,8 @@
   description: "Read More"
   team:
     - arturionescu
-    - alessandraariano
     - francescocapecchiacci
+    - alessandraariano
 
 - slug: geounlocked
   title: "GeoUnlocked: Unlocking Earth Science for Everyone"
@@ -92,19 +92,19 @@
   team:
     - arturionescu
     - botondkurucz
+    - iuliaungur
+    - ioanchis
+    - elodkomives
+    - catalincirje
+    - mateirogozan
     - botondholinka
     - anamariasarlea
-    - ioanchis
-    - iuliaungur
-    - mateirogozan
-    - dragosmuntean
-    - catalincirje
-    - miriamdragomir
-    - elodkomives
-    - andreimoldoveanu
-    - szilardbalo
-    - lucabumb
     - rebeccabiagi
+    - dragosmuntean
+    - szilardbalo
+    - lucabumb 
+    - miriamdragomir
+    - andreimoldoveanu
     - paulamuraru
 
 - slug: lazarfalva
@@ -112,12 +112,12 @@
   description: "Read More"
   team:
     - arturionescu
-    - botondholinka
-    - ioanchis
+    - catalincirje
     - iuliaungur
     - mateirogozan
-    - catalincirje
+    - ioanchis
     - szilardbalo
+    - botondholinka
     
 - slug: movile
   title: "Movile Cave: A Unique Interaction Between Fluid Geochemsitry and a Chemoautotrophically Based Cave Ecosystem"
@@ -144,6 +144,7 @@
   description: "Read More"
   team:
     - arturionescu
+    - catalincirje
     - anamariasarlea
     - andreimoldoveanu
     - anitabozsik
@@ -152,7 +153,6 @@
     - szilardbalo
     - botondholinka
     - botondkurucz
-    - catalincirje
     - dragosmuntean
     - elodkomives
     - gergobokor
@@ -170,9 +170,9 @@
   description: "Read More"
   team:
     - arturionescu
-    - lucabumb
     - gergobokor
-
+    - lucabumb
+    
 - slug: fluids_vs_rocks
   title: "From Fluids to Rocks: Fluid Geochemistry and Igneous Petrology"
   description: "Read More"
@@ -192,8 +192,8 @@
   description: "Read More"
   team:
     - arturionescu
-    - botondkurucz
     - balazsveress
+    - botondkurucz
 
 - slug: cosmogenic
   title: "Where Water Meets Time: Hydrology and Cosmogenic Isotopes"
@@ -232,11 +232,11 @@
     - botondkurucz
     - katagergely
     - adamvitos
-    - kingapako
     - violettaincze
     - attilajakab
     - botondkadar 
     - teklamar
+    - kingapako
   
 - slug: history
   title: "History of Science of CO₂ Emission in the Eastern Carpathians"
