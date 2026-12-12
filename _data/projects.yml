@@ -310,6 +310,14 @@
     - arturionescu
     - teklamar
 
+ slug: mofetta_roots
+  title: "Mofetta Roots"
+  description: "Traditional Architecture, CO2 Dynamics and Cultural Heritage"
+  team:
+    - arturionescu
+    - botondgabor
+    - botondkurucz
+
 - slug: seep_frontiers
   title: "Into the Seep: Microbial Frontiers"
   description: "Exploring microbial communities in terrestrial hydrocarbon seeps."
