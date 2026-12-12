@@ -1,14 +1,24 @@
 ---
 layout: page
 ---
+
 {% assign project = site.data.projects | where: "slug", page.project_slug | first %}
+{% assign project_content = content | strip %}
 
 <h1>{{ page.title | escape }}</h1>
 
-{% if project.description %}
+{% if project_content != "" %}
+  <div class="project-description">
+    {{ content }}
+  </div>
+{% elsif project.description %}
   <p>{{ project.description | escape }}</p>
 {% endif %}
 
 {% include project-team.html slug=page.project_slug %}
 
-<p><a href="{{ '/research/' | relative_url }}">All research projects</a></p>
+<p>
+  <a href="{{ '/research/' | relative_url }}">
+    All research projects
+  </a>
+</p>
