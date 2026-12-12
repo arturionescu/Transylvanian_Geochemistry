@@ -2,8 +2,17 @@
 layout: page
 ---
 
+{% assign logo_url = '/assets/img/project-logos/' 
+   | append: page.project_slug | append: '.png' %}
+
 <div class="project-description">
+
+  <img class="project-page-logo"
+       src="{{ logo_url | relative_url }}"
+       alt="{{ page.title | escape }} logo">
+
   {{ content }}
+
 </div>
 
 <p>
@@ -11,3 +20,32 @@ layout: page
     All research projects
   </a>
 </p>
+
+<style>
+.project-description {
+  display: flow-root;
+}
+
+.project-page-logo {
+  float: right;
+  width: 220px;
+  max-width: 40%;
+  height: auto;
+  object-fit: contain;
+  margin: 0 0 20px 30px;
+}
+
+.project-description h2 {
+  clear: both;
+}
+
+@media (max-width: 600px) {
+  .project-page-logo {
+    float: none;
+    display: block;
+    width: 180px;
+    max-width: 80%;
+    margin: 0 auto 25px;
+  }
+}
+</style>
