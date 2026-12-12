@@ -1,5 +1,5 @@
 ---
-layout: project_summary
+layout: project-summary
 title: "Discovering the Carpathian Volcanism"
 permalink: /pages/research_projects/carpathians/
 project_slug: carpathians
