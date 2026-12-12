@@ -1,7 +1,7 @@
 ---
 layout: project_summary
 title: "Discovering the Carpathian Volcanism"
-permalink: pages/research_projects/carpathians/
+permalink: /pages/research_projects/carpathians/
 project_slug: carpathians
 ---
 
