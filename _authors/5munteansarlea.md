@@ -2,7 +2,7 @@
 layout: author
 photo: /assets/img/teampic/anamari.jpg 
 name: anamariasarlea
-display_name: Anamaria Muntean-Sarlea
+display_name: Anamaria Muntean-Șarlea
 position: MSc in Environmental Managment and Protection; BSc in Environmental Science 
 bio: The traveller, loving nature and science in all of his aspects, especially multidisciplinary approaches to study the environment.  
 ---
