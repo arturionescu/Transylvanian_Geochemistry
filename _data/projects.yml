@@ -5,7 +5,14 @@
     - arturionescu
     - francescocapecchiacci
     - kyriakidaskalopoulou
-    - alessandraariano 
+    - alessandraariano
+
+- slug: tectonic_carbon
+  title: "Tectonic Carbon Flux - Balkans: Improving the Estimation of the Tectonic Carbon Flux"
+  description: "Read More"
+  team:
+    - arturionescu
+    - kyriakidaskalopoulou
 
 - slug: herculane
   title: "Thermal Karst of Herculane"
