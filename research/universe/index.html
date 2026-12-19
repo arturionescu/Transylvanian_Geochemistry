@@ -492,7 +492,7 @@ function show(id=0,group=-1,reset=true,fromHistory=false){
    b.append(el('span','swatch'),el('span','name',S[i][0]),el('span','number',String(F[i][3].length)));
    list.append(b);
   }
-  note.textContent='The map includes 45 projects and expeditions, plus GeoSafe, a proposed initiative. Curves show 36 selected links between clusters. Choose individual projects to explore all 111 links.';
+  
  }else if(!id){
   eyebrow.textContent=g<6?'Research cluster':'Shared initiatives';
   heading.textContent=S[g][0];
@@ -516,7 +516,8 @@ function show(id=0,group=-1,reset=true,fromHistory=false){
     const a=el('a','details','View project and research team');
     a.href=urls[id];content.append(a);
  }
- content.append(sub,list,note);
+ content.append(sub,list);
+ if(note.textContent)content.append(note);
  $('aside').scrollTop=0;
  sync(id,g,fromHistory);
  if(!fromHistory&&document.activeElement===document.body&&id){
