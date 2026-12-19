@@ -120,6 +120,16 @@
     - ioanchis
     - szilardbalo
     - botondholinka
+
+- slug: field_diy
+  title: "Field DIY Lab: Developing Low-Cost Field Equipment"
+  description: "Read More"
+  team: 
+    - arturionescu
+    - tudorhilma
+    - andreihuminic
+    - ioanchis
+    - rebeccabiagi
     
 - slug: movile
   title: "Movile Cave: A Unique Interaction Between Fluid Geochemsitry and a Chemoautotrophically Based Cave Ecosystem"
@@ -189,6 +199,22 @@
     - arturionescu
     - efthymiaefstathiou
 
+- slug: seep_frontiers
+  title: "Into the Seep: Microbial Frontiers"
+  description: "Read More"
+  team: 
+  - arturionescu
+  - botondholinka
+  - kamillatoth
+
+- slug: saltflow
+  title: "SALTFLOW: Fluid Circulation and Geochemical Evolution in Salt-Bearing Geological Systems"
+  description: "Read More"
+  team: 
+  - arturionescu
+  - botondkurucz
+  - ralucapintea
+
 - slug: budos
   title: "Torjai Büdös Barlang: Mineral Geochemistry"
   description: "Read More"
@@ -257,24 +283,6 @@
   - francescoguerra
   - gergobokor
 
-- slug: erdoviz
-  title: "Erdővíz: From Rain to Mineral Springs (Erdővidék · Transylvania)"
-  description: "Read More"
-  team: 
-    - arturionescu 
-    - violettaincze
-    - attilajakab
-
-- slug: field_diy
-  title: "Field DIY Lab: Developing Low-Cost Field Equipment"
-  description: "Read More"
-  team: 
-    - arturionescu
-    - tudorhilma
-    - andreihuminic
-    - ioanchis
-    - rebeccabiagi
-
 - slug: sulfur_nexus
   title: "Baia di Levante Sulfur Nexus: Geochemistry × Geomicrobiology"
   description: "Read More"
@@ -290,6 +298,14 @@
     - katagergely
     - adamvitos
 
+- slug: erdoviz
+  title: "Erdővíz: From Rain to Mineral Springs (Erdővidék · Transylvania)"
+  description: "Read More"
+  team: 
+    - arturionescu 
+    - violettaincze
+    - attilajakab
+
 - slug: serpenth2
   title: "SerpentH2: Structural Controls on Serpentinization and Natural Hydrogen Generation"
   description: "Read More"
@@ -297,6 +313,18 @@
     - arturionescu
     - dariamarghiolu
     - ralucapintea
+
+- slug: gascope
+  title: "GASCOPE: Remote Sensing of Geological Degassing Footprints"
+  description: "Read More"
+  team: 
+    - arturionescu
+
+- slug: sulfurscope
+  title: "SULFURSCOPE: Remote Sensing of Sulfur-Rich Aquatic Systems"
+  description: "Read More"
+  team: 
+    - arturionescu
 
 - slug: geovault
   title: "GeoVault: Scientific Sample Database" 
@@ -321,10 +349,18 @@
     - botondgabor
     - botondkurucz
 
-- slug: seep_frontiers
-  title: "Into the Seep: Microbial Frontiers"
+- slug: extremolim
+  title: "EXTREMOLIM: Exploring Extreme Lake Environments through Integrated Limnology, Geochemistry and Geomicrobiology"
   description: "Read More"
   team: 
   - arturionescu
-  - botondholinka
-  - kamillatoth
+  - danielamatias
+  - botondkurucz
+
+- slug: haloflux
+  title: "HALOFLUX: Thermal Stratification, Gas Dynamics and Biogeochemical Cycling in Hypersaline Lakes"
+  description: "Read More"
+  team: 
+  - arturionescu
+  - danielamatias
+  - botondkurucz
