@@ -320,11 +320,17 @@
   team: 
     - arturionescu
 
+- slug: karstlines
+  title: "Cave Exploration, Geothermal Waters and Speleogenesis in Northwestern Việt Nam"
+  description: "Read More"
+  team: 
+    - arturionescu
+
 - slug: sulfurscope
   title: "SulfurScope: Remote Sensing of Sulfur-Rich Aquatic Systems"
   description: "Read More"
   team: 
-    - arturionescu
+    - arturionescu  
 
 - slug: geovault
   title: "GeoVault: Scientific Sample Database" 
