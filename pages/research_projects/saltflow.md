@@ -1,7 +1,7 @@
 ---
 layout: project-summary
 title: "Saltflow: Fluid Circulation and Geochemical Evolution in Salt-Bearing Geological Systems"
-permalink: /pages/research_projects/albania/
+permalink: /pages/research_projects/saltflow/
 project_slug: saltflow
 ---
 
