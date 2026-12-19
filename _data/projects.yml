@@ -360,6 +360,13 @@
   team: 
     - arturionescu
 
+- slug: GeoSafe
+  title: "GeoSafe: Advancing Safety in Geoscientific Fieldwork"
+  description: "Read More"
+  team: 
+    - arturionescu
+    - botondkurucz
+
 - slug: karstlines
   title: "Cave Exploration, Geothermal Waters and Speleogenesis in Northwestern Việt Nam"
   description: "Read More"
