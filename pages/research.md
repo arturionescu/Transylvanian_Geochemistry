@@ -44,6 +44,33 @@ And knowing us, there will probably be a few more logos here by the time you vis
 
 <h2>Choose a logo, discover the science behind it and meet the people making it happen.</h2>
 
+<div style="text-align: center; margin: 40px 0;">
+
+  <h2 style="color: #086760;">
+    The TGRG Research Universe
+  </h2>
+
+  <p>
+    <em>From Deep Earth to Life and Society</em>
+  </p>
+
+  <p>
+    One research group. Interconnected scientific questions.
+  </p>
+
+  <a href="/research/universe/"
+     style="display: inline-block;
+            background-color: #086760;
+            color: white;
+            padding: 14px 28px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: bold;">
+    Explore the Research Universe →
+  </a>
+
+</div>
+
 <div class="tgrg-project-grid">
 
 {% for project in site.data.projects %}
