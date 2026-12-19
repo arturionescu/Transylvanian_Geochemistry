@@ -22,7 +22,13 @@
     - arturionescu
     - marjantemovski
     - kyriakidaskalopoulou
-    - katamolnar 
+    - katamolnar
+
+- slug: apuseni
+  title: "Apuseni Springline: Tracing the Origins and Geochemical Evolution of Thermal and Mineral Waters in the Apuseni Mountains"
+  description: "Read More"
+  team:
+    - arturionescu 
 
 - slug: glaciovolcanic
   title: "Glaciovolcanic Caves Project"
