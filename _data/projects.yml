@@ -24,6 +24,20 @@
     - kyriakidaskalopoulou
     - katamolnar
 
+- slug: macedonia
+  title: "Macedonian Geogenic Carbon Degassing"
+  description: "Read More"
+  team:
+    - arturionescu
+    - marjantemovski
+    - katamolnar
+
+- slug: eden
+  title: "Eden – The Uncharted Terrain: Serbian Vardar Suture Zone"
+  description: "Read More"
+  team:
+    - arturionescu
+
 - slug: apuseni
   title: "Apuseni Springline: Tracing the Origins and Geochemical Evolution of Thermal and Mineral Waters in the Apuseni Mountains"
   description: "Read More"
