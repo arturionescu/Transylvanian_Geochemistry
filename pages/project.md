@@ -11,9 +11,13 @@ description: About
 
 We are a team of geochemists, geologists, microbiologists, engineers, environmental scientists, explorers and storytellers, brought together by one shared curiosity:
 
-**What is really happening below the surface?**
+**What happens benetath our feet?**
 
-To find out, we follow the signals that make their way upward. We chase gases, sample mineral- and thermal waters, study rocks and minerals, follow faults, investigate extreme microorganisms, build instruments, fly drones, run experiments and turn complex datasets into models.
+Put a geochemist, a microbiologist and a geologist beside a bubbling spring and give them ten minutes. One will want to catch the gas. Another will be examining the thin film growing on the stones. The third may already be halfway up the hillside, trying to work out why the water comes out here.
+
+At the Transylvanian Geochemistry Research Group, we usually end up wanting to know all three things. What’s in the bubbles? What lives in the water? And why this particular spot?
+
+We start by looking around. Usually after the first sampling or field survey, we’ve often found a reason to find and fill a second "bootle". To find the answers, we follow the signals that make their way upward. We chase gases, sample mineral- and thermal waters, study rocks and minerals, follow faults, investigate extreme microorganisms, build instruments, fly drones, run experiments and turn complex datasets into models.
 
 Some of us hunt CO₂, H₂ and CH₄. Others track radon, groundwater, mineral reactions or microbial life. Some build sensors and reactors, some reconstruct hidden fluid pathways, and some make sure the rest of us actually make it back from the field.
 
