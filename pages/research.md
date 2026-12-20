@@ -8,17 +8,17 @@ permalink: /research/
 
 <h2>Every project has a story. And apparently, a logo.</h2>
 
-If you ever join us for a day in the field, there is one sentence you should probably be suspicious of.
+If you ever join us for a day in the field, there is one sentence you should probably take with a pinch of salt.
 
-“Let’s just stop here for five minutes.”
+*“Let’s just stop here for five minutes.”*
 
-Five minutes later, someone is collecting water samples, someone else is measuring gas concentrations, a discussion about geological structures has started, and somebody is already wondering whether this could become a new research project.
+We’ve spotted a mineral spring by the side of the road. It’s bubbling. Someone goes back to the car for a sampling bottle. By the time they return, somebody else has already unpacked the gas analyser, two people are debating where the nearest fault runs, and a local has just told us about another spring a little further up the hill.
 
-And quite often, it does!
+So much for five minutes.
 
-At the Transylvanian Geochemistry Research Group (TGRG), many of our research ideas emerge from unexpected field observations, discussions with colleagues, conversations with local communities, student curiosity or simply from looking at something familiar from a slightly different perspective.
+Quite a few of our research ideas at the Transylvanian Geochemistry Research Group (TGRG) start somewhere along these lines. Others come from conversations over coffee, discussions with colleagues, unexpected laboratory results or a student asking a seemingly simple question that none of us can quite answer.
 
-Sometimes, answering one question generates another five. This probably explains why our list of research projects keeps growing.
+The trouble with being curious is that answering one question usually leaves you with several more. Which might explain why this page keeps getting longer.
 
 <details markdown="1">
 
@@ -27,22 +27,29 @@ font-size: 1.3em; font-weight: bold;">
 Why all the logos?
 </summary>
 
-There is something fascinating about scientific mission badges. They capture the spirit of exploration, give an identity to a scientific endeavour and create a sense of belonging among the people involved.
+We have always liked the idea of scientific expeditions having their own mission badges. There is something rather special about being able to capture a place, a scientific question and the memories of an entire field campaign in a single illustration.
 
-Inspired by this tradition, including the expedition badges of our friends at the Giovannelli Lab, we decided to give our research projects their own visual identities.
+Taking inspiration from the wonderful expedition badges of our friends at the [Giovannelli Lab](https://www.donatogiovannelli.com/missionbadges/), we thought it would be fun to give our research projects an identity of their own.
 
-Each logo tells a small part of a much larger scientific story. The landscapes, geological formations, minerals, microorganisms, instruments and other elements incorporated into their designs reflect the environments we explore, the processes we investigate and the questions we hope to answer.
+And, well, we may have got a little carried away.
 
-Behind each of these logos are people. Students taking their first steps into research, colleagues bringing different perspectives, international collaborators sharing their expertise, and occasionally someone who simply had an idea that was too interesting to ignore.
-Some of these projects are part of larger funded research programmes, others are independent scientific initiatives, interdisciplinary collaborations, exploratory studies, BSc, MSc or PhD research topics, technological developments or science communication activities. Some will last a few months, others may accompany us throughout our scientific careers.
+If you look closely, you will find familiar landscapes, volcanoes, caves, mineral springs, geological structures, tiny microorganisms and the occasional piece of scientific equipment. There is usually a reason why each of them is there.
 
-Together, they form an interconnected and continuously evolving collection of research activities, exploring the relationships between rocks, water, gases, life and people, from the depths of the Earth to its surface and beyond.
+What you won’t see in the logos are the long days in the field, the muddy boots, the equipment that decides to stop working at the worst possible moment, the endless discussions, the failed experiments and the excitement of finally getting a result that makes sense. Or, even better, one that doesn’t.
 
-And knowing us, there will probably be a few more logos here by the time you visit this page again.
+Some of the projects below began as a student’s BSc thesis. Others grew out of years of collaboration with friends and colleagues around the world. Some are part of larger funded research programmes, while others are ideas we simply couldn’t resist exploring. A few have taken us into filmmaking, history, traditional architecture and even building our own scientific instruments.
+
+Some will keep us busy for a few months. Others, we suspect, will keep us busy for the rest of our careers.
+
+What brings them all together is our curiosity about the relationships between rocks, water, gases, life and people.
 
 </details>
 
-<h2>Choose a logo, discover the science behind it and meet the people making it happen.</h2>
+And as for that second mineral spring further up the hill…
+
+*"Apparently, it’s only another five minutes away."*
+
+<h2>Choose a logo, discover the story behind it and meet the people making it happen.</h2>
 
 <div style="text-align: center; margin: 40px 0;">
 
