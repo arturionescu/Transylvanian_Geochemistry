@@ -11,6 +11,10 @@ description: Field and sampling protocols for everyone!
 
 Good science starts with good sampling.
 
+Six months after a field trip, a colleague opens the sample box. There are two bottles from the same spring, collected on the same day. Which one goes to the isotope laboratory? And where did we write down how we preserved it?
+
+We wrote these guides with both ends of that journey in mind. They cover water, gases, rocks, sediments and samples for microbiological analysis, along with field measurements, transport and record keeping.
+
 At the Transylvanian Geochemistry Research Group, we are developing a collection of practical protocols to make fieldwork, sampling, preservation and data collection more consistent, reproducible and safe. These resources are built from our own field experience and are designed for students, researchers and collaborators working with natural fluids, gases, rocks, sediments and microbial systems.
 
 Our protocols cover the entire journey from the field to the laboratory: how to collect water and gas samples, measure soil-gas and diffuse emissions, preserve samples for chemical, isotopic and microbiological analyses, record metadata, transport samples correctly and work safely in challenging environments.
