@@ -8,7 +8,7 @@
     - alessandraariano
 
 - slug: tectonic_carbon
-  title: "Tectonic Carbon Flux - Balkans: Improving the Estimation of the Tectonic Carbon Flux"
+  title: "Tectonic Carbon Flux - Balkans"
   description: "Read More"
   team:
     - arturionescu
@@ -33,13 +33,13 @@
     - katamolnar
 
 - slug: eden
-  title: "Eden - The Uncharted Terrain: Serbian Vardar Suture Zone"
+  title: "Eden - The Uncharted Terrain"
   description: "Read More"
   team:
     - arturionescu
 
 - slug: apuseni
-  title: "Apuseni Springline: Tracing the Origins and Geochemical Evolution of Thermal and Mineral Waters in the Apuseni Mountains"
+  title: "Apuseni Springline"
   description: "Read More"
   team:
     - arturionescu 
@@ -52,7 +52,7 @@
   - lindasobolewski
 
 - slug: carbochron
-  title: "CARBOCHRON: Carpathian Carbon Emissions: A Chronological Perspective"
+  title: "Carbochron"
   description: "Read More"
   team:
   - arturionescu
@@ -60,7 +60,7 @@
   - szilardbalo
 
 - slug: ursu
-  title: "Lacul Ursu: The Carbon Mystery"
+  title: "Lacul Ursu"
   description: "Read More"
   team:
     - arturionescu
@@ -68,7 +68,7 @@
     - alessandraariano
 
 - slug: geounlocked
-  title: "GeoUnlocked: Unlocking Earth Science for Everyone"
+  title: "GeoUnlocked"
   description: "Read More"
   team:
     - arturionescu
@@ -98,20 +98,20 @@
     - botondholinka
 
 - slug: shqiptare
-  title: "Thermal and Mineral Waters of Shqiptare Regions: Fluid Geochemical Expedition across Albania, Kosovo and North Macedonia"
+  title: "Thermal and Mineral Waters of Shqiptare Regions"
   description: "Read More"
   team:
     - arturionescu
 
 - slug: hydrotrace
-  title: "Hydrotrace: From Mountains to Plains"
+  title: "Hydrotrace"
   description: "Read More"
   team:
     - arturionescu
     - antoniorandazzo
 
 - slug: pulse
-  title: "Carpathian Pulse: Exploring the Hidden Pulse of the Carpathians"
+  title: "Carpathian Pulse"
   description: "Read More"
   team:
     - arturionescu
@@ -123,7 +123,7 @@
     - arturionescu
 
 - slug: covasna
-  title: "Covasna: Topo-Transylvania - Mapping Earth's Hidden Forces"
+  title: "Covasna - Topo-Transylvania"
   description: "Read More"
   team:
     - arturionescu
@@ -144,7 +144,7 @@
     - paulamuraru
 
 - slug: lazarfalva
-  title: "Lázárfalva: Living Alongside Volcanic Carbon Dioxide"
+  title: "Lázárfalva"
   description: "Read More"
   team:
     - arturionescu
@@ -154,19 +154,9 @@
     - ioanchis
     - szilardbalo
     - botondholinka
-
-- slug: field_diy
-  title: "Field DIY Lab: Developing Low-Cost Field Equipment"
-  description: "Read More"
-  team: 
-    - arturionescu
-    - tudorhilma
-    - andreihuminic
-    - ioanchis
-    - rebeccabiagi
-    
+  
 - slug: movile
-  title: "Movile Cave: A Unique Interaction Between Fluid Geochemsitry and a Chemoautotrophically Based Cave Ecosystem"
+  title: "Movile Cave"
   description: "Read More"
   team:
     - arturionescu
@@ -177,7 +167,7 @@
     - paulamuraru
 
 - slug: buzau
-  title: "Geoseep Methane: The Pulse of Buzău County"
+  title: "Geoseep Methane"
   description: "Read More"
   team:
     - arturionescu
@@ -185,8 +175,18 @@
     - szilardbalo
     - dragosmuntean
 
+- slug: field_diy
+  title: "Field DIY Lab"
+  description: "Read More"
+  team: 
+    - arturionescu
+    - tudorhilma
+    - andreihuminic
+    - ioanchis
+    - rebeccabiagi
+    
 - slug: megaco2
-  title: "M.E.G.A. CO₂: Monitoring of Geological CO₂ Emissions from Mineral Springs and Gas Seeps"
+  title: "M.E.G.A. CO₂"
   description: "Read More"
   team:
     - arturionescu
@@ -212,7 +212,7 @@
     - tudorhilma
 
 - slug: radon
-  title: "Radon Activity: Geochemistry of Mineral / Thermal Waters"
+  title: "Radon Activity"
   description: "Read More"
   team:
     - arturionescu
@@ -220,21 +220,21 @@
     - lucabumb
     
 - slug: fluids_vs_rocks
-  title: "From Fluids to Rocks: Fluid Geochemistry and Igneous Petrology"
+  title: "From Fluids to Rocks"
   description: "Read More"
   team: 
     - arturionescu  
     - efthymiaefstathiou
 
 - slug: harghita_persani
-  title: "Harghita–Perșani: Water-Gas-Rock Interactions"
+  title: "Harghita–Perșani"
   description: "Read More"
   team:
     - arturionescu
     - efthymiaefstathiou
 
 - slug: seep_frontiers
-  title: "Into the Seep: Microbial Frontiers"
+  title: "Into the Seep"
   description: "Read More"
   team: 
   - arturionescu
@@ -242,7 +242,7 @@
   - kamillatoth
 
 - slug: saltflow
-  title: "Saltflow: Fluid Circulation and Geochemical Evolution in Salt-Bearing Geological Systems"
+  title: "Saltflow"
   description: "Read More"
   team: 
   - arturionescu
@@ -250,7 +250,7 @@
   - ralucapintea
 
 - slug: budos
-  title: "Torjai Büdös Barlang: Mineral Geochemistry"
+  title: "Torjai Büdös Barlang"
   description: "Read More"
   team:
     - arturionescu
@@ -258,7 +258,7 @@
     - botondkurucz
 
 - slug: cosmogenic
-  title: "Where Water Meets Time: Hydrology and Cosmogenic Isotopes"
+  title: "Where Water Meets Time"
   description: "Read More"
   team: 
     - arturionescu
@@ -266,7 +266,7 @@
     - lindasobolewski
 
 - slug: scarisoara
-  title: "Scărișoara Ice Cave: Cryo-Geochemsitry"
+  title: "Scărișoara Ice Cave"
   description: "Read More"
   team:
     - arturionescu
@@ -278,7 +278,7 @@
     - marjantemovski
 
 - slug: cagua
-  title: "From Acid to Life: Hydrothermal System of Cagua Volcano"
+  title: "From Acid to Life"
   description: "Read More"
   team:
     - arturionescu
@@ -286,7 +286,7 @@
     - gergobokor
 
 - slug: kelemen
-  title: "Kelemen Havasok: Water · Rock · Carbon · Life"
+  title: "Kelemen Havasok"
   description: "Read More"
   team:
     - arturionescu
@@ -301,14 +301,14 @@
     - kingapako
   
 - slug: history
-  title: "History of Science of CO₂ Emission in the Eastern Carpathians"
+  title: "A History of CO₂ Research in the Eastern Carpathians"
   description: "Read More"
   team:
     - arturionescu
     - kingapako
 
 - slug: breath_carpathians
-  title: "Breath of the Carpathians: Living with the Earth's Hidden Gases"
+  title: "Breath of the Carpathians"
   description: "Read More"
   team: 
   - arturionescu
@@ -318,14 +318,14 @@
   - gergobokor
 
 - slug: sulfur_nexus
-  title: "Baia di Levante Sulfur Nexus: Geochemistry × Geomicrobiology"
+  title: "Baia di Levante Sulfur Nexus"
   description: "Read More"
   team:
     - arturionescu
     - katagergely
 
 - slug: cryptokarst
-  title: "Cryptokarst: Hidden Deep Carbon Degassing in Karst Springs"
+  title: "Cryptokarst"
   description: "Read More"
   team:
     - arturionescu
@@ -333,7 +333,7 @@
     - adamvitos
 
 - slug: erdoviz
-  title: "Erdővíz: From Rain to Mineral Springs (Erdővidék · Transylvania)"
+  title: "Erdővíz"
   description: "Read More"
   team: 
     - arturionescu 
@@ -341,7 +341,7 @@
     - attilajakab
 
 - slug: serpenth2
-  title: "SerpentH2: Structural Controls on Serpentinization and Natural Hydrogen Generation"
+  title: "SerpentH2"
   description: "Read More"
   team: 
     - arturionescu
@@ -349,32 +349,32 @@
     - ralucapintea
 
 - slug: degascope
-  title: "Degascope: Remote Sensing of Geological Degassing Footprints"
+  title: "Degascope"
   description: "Read More"
   team: 
     - arturionescu
 
 - slug: sulfurscope
-  title: "SulfurScope: Remote Sensing of Sulfur-Rich Aquatic Systems"
+  title: "SulfurScope"
   description: "Read More"
   team: 
     - arturionescu
 
 - slug: geosafe
-  title: "GeoSafe: Advancing Safety in Geoscientific Fieldwork"
+  title: "GeoSafe"
   description: "Read More"
   team: 
     - arturionescu
     - botondkurucz
 
 - slug: karstlines
-  title: "Cave Exploration, Geothermal Waters and Speleogenesis in Northwestern Việt Nam"
+  title: "Karstlines"
   description: "Read More"
   team: 
     - arturionescu
 
 - slug: geovault
-  title: "GeoVault: Scientific Sample Database" 
+  title: "GeoVault" 
   description: "Read More"
   team: 
     - arturionescu
@@ -382,14 +382,14 @@
     - botondkurucz
 
 - slug: litho360
-  title: "Litho360: Exploring Geological Collections in Three Dimensions"
+  title: "Litho360"
   description: "Read More"
   team: 
     - arturionescu
     - teklamar
 
 - slug: mofetta_roots
-  title: "Mofetta Roots: Traditional Architecture, CO₂ Dynamics and Cultural Heritage"
+  title: "Mofetta Roots"
   description: "Read More"
   team:
     - arturionescu
@@ -397,7 +397,7 @@
     - botondkurucz
 
 - slug: extremolim
-  title: "Extremolim: Exploring Extreme Lake Environments through Integrated Limnology, Geochemistry and Geomicrobiology"
+  title: "Extremolim"
   description: "Read More"
   team: 
   - arturionescu
@@ -405,7 +405,7 @@
   - botondkurucz
 
 - slug: haloflux
-  title: "Haloflux: Thermal Stratification, Gas Dynamics and Biogeochemical Cycling in Hypersaline Lakes"
+  title: "Haloflux"
   description: "Read More"
   team: 
   - arturionescu
