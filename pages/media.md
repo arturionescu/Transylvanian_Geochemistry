@@ -24,6 +24,11 @@ coverage:
     description: "This report focuses on the workshop at Lakes Pandin and Mojicap in the Philippines."
     url: "https://web.facebook.com/share/v/1CU47mTGh4/"
     facebook: "https://www.facebook.com/reel/3954191938209641/"
+  - title: "I viaggi di Donato Giovannelli - Kilimangiaro - 19/10/2025"
+    source: Rai
+    source_url: "https://www.youtube.com/@rai"
+    description: "Microbiologist Donato Giovannelli, a professor at the University of Naples Federico II, shares stories from his recent expeditions."
+    video: "Wn6khKSJjVs"
   - title: "Hányadán állunk a vulkáni gázokkal és az ásványvizekkel?"
     source: "Kolozsvári Rádió"
     date_label: "21 August 2025"
