@@ -4,7 +4,7 @@ title: Research Projects
 permalink: /research/
 ---
 
-<h1>Current Research Projects</h1>
+<h1>Research Projects</h1>
 
 <h2>Every project has a story. And apparently, a logo.</h2>
 
