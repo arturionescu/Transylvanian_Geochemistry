@@ -29,7 +29,7 @@ schools:
 
 <h2 id="summer-schools">Carpathian Fluid Geochemistry Summer School</h2>
 
-The Eastern Carpathians, Romania, hosted three editions of this field school. The archive brings together the original materials for each edition.
+We held our first three summer schools in Romania’s Eastern Carpathians. Below you’ll find the original programmes and a few of the questions we took into the field.
 
 {% assign education_pdf_viewer = '/assets/pdfjs/web/viewer.html' | relative_url %}
 <div class="education-outreach education-school-list">
