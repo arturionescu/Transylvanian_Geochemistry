@@ -6,7 +6,8 @@ permalink: /research/
 
 <h1>Research Projects</h1>
 
-<h2>Every project has a story. And apparently, a logo.</h2>
+<h2>Every project has a story.<br> 
+And apparently, a logo.</h2>
 
 If you ever join us for a day in the field, there is one sentence you should probably take with a pinch of salt.
 
