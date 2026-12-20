@@ -154,6 +154,17 @@
     - ioanchis
     - szilardbalo
     - botondholinka
+
+- slug: pokolsar
+  title: "Pokolsár"
+  description: "Read More"
+  team:
+    - arturionescu
+    - catalincirje
+    - iuliaungur
+    - ioanchis
+    - elodkomives
+    - botondkurucz
   
 - slug: movile
   title: "Movile Cave"
@@ -184,7 +195,7 @@
     - andreihuminic
     - ioanchis
     - rebeccabiagi
-    
+
 - slug: megaco2
   title: "M.E.G.A. CO₂"
   description: "Read More"
@@ -210,6 +221,17 @@
     - miriamdragomir
     - ralucaciur
     - tudorhilma
+
+- slug: carbosense
+  title: "Carbosense"
+  description: "Read More"
+  team:
+    - arturionescu
+    - botondkurucz
+    - lucabumb
+    - mateirogozan
+    - ioanchis
+    - rebeccabiagi
 
 - slug: radon
   title: "Radon Activity"
