@@ -27,7 +27,7 @@ coverage:
   - title: "I viaggi di Donato Giovannelli - Kilimangiaro - 19/10/2025"
     source: Rai
     source_url: "https://www.youtube.com/@rai"
-    description: "Microbiologist Donato Giovannelli, a professor at the University of Naples Federico II, shares stories from his recent expeditions."
+    description: "Microbiologist Donato Giovannelli, a professor at the University of Naples Federico II, shares stories from his recent expeditions, including Transylvania."
     video: "Wn6khKSJjVs"
   - title: "Hányadán állunk a vulkáni gázokkal és az ásványvizekkel?"
     source: "Kolozsvári Rádió"
