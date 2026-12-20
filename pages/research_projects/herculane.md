@@ -7,6 +7,6 @@ project_slug: herculane
 
 # Thermal Karst of Herculane
 
-The project investigates the complex interactions between karst systems, geothermal circulation and geological gas emissions in the Cerna Valley and Băile Herculane region of the Southern Carpathians. The area is characterized by distinctive thermal waters, elevated helium concentrations in associated gases and naturally occurring radioactivity. By integrating comprehensive fluid geochemistry, stable isotope analyses and groundwater dating techniques, the project aims to constrain fluid origins, groundwater residence times, circulation pathways and gas–water–rock interactions. Particular emphasis is placed on understanding the geological and structural factors controlling geothermal fluid migration. Ultimately, the project seeks to develop an integrated conceptual model of the Herculane thermal karst system.
+At Băile Herculane, the gases that rise with the hot spring water contain unusually high concentrations of helium. That observation gives us a starting point for tracing the water’s journey beneath the Cerna Valley in Romania’s Southern Carpathians. Groundwater dating gives us an estimate of the time between recharge and discharge at the springs. Stable isotopes, natural radioactivity and the chemistry of the water and gases offer other clues about its origins and the rocks it has encountered. We then look at where the springs emerge in relation to faults and limestone passages to reconstruct how heated water returns to the surface.
 
 {% include project-team.html slug="herculane" %}

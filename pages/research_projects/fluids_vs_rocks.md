@@ -7,6 +7,6 @@ project_slug: fluids_vs_rocks
 
 # From Fluids to Rocks: Fluid Geochemistry and Igneous Petrology
 
-The From Fluids to Rocks project bridges two traditionally distinct research disciplines: fluid geochemistry and igneous petrology. While fluid geochemists primarily investigate the chemical and isotopic characteristics of gases and waters, petrologists focus on the composition, origin and evolution of rocks. By integrating these complementary datasets, the project aims to develop a holistic understanding of the relationships between magmatic evolution, fluid generation, migration pathways and present-day geological degassing. Focusing on the Eastern Carpathian volcanic chain, the project seeks to develop comprehensive gas–water–rock interaction models, connecting the geological and petrological evolution of volcanic systems with the geochemical signatures of their present-day fluid manifestations.
+A petrologist can pick up a volcanic rock and read part of the history of the magma that formed it. A geochemist sampling a spring nearby sees what water and gas are doing in that same volcanic system today. We wanted to know where those two histories overlap. Along the Eastern Carpathian volcanic chain, we bring rock analyses together with the chemistry and isotope ratios of present-day waters and gases. We use both sets of evidence to model what happens when fluids encounter volcanic rocks and to test which features of today’s emissions might still reflect earlier magmatic activity.
 
 {% include project-team.html slug="fluids_vs_rocks" %}

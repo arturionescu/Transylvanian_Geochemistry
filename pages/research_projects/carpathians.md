@@ -7,6 +7,6 @@ project_slug: carpathians
 
 # Discovering the Carpathian Volcanism
 
-The project investigates the relationships between volcanic evolution, regional geology and contemporary fluid manifestations along the Eastern Carpathian volcanic chain. Through a regional transect extending from the oldest to the youngest volcanic structures, the project explores not only volcanic formations but also the intervening geological environments, including the Transylvanian Basin, pyroclastic formations, metamorphic carbonates and flysch deposits. By integrating gas and water geochemistry with regional geological and petrological information, the project aims to identify fluid origins, migration pathways and the influence of different geological formations on fluid composition. Ultimately, the project seeks to establish a comprehensive conceptual model connecting the geological evolution of the Eastern Carpathians with present-day fluid circulation and degassing.
+Our route through Romania’s Eastern Carpathians follows the volcanic chain from its oldest centres to its youngest. Some of the most revealing stops, though, are beyond the edges of the volcanoes. We sample water and gas along the chain and in the neighbouring Transylvanian Basin, crossing layers of volcanic debris, metamorphosed carbonate rocks and flysch. A spring may carry gases from far below, yet much of its chemistry can come from the last stretch of its journey. We compare the fluids with the local rocks to tease apart those influences.
 
 {% include project-team.html slug="carpathians" %}

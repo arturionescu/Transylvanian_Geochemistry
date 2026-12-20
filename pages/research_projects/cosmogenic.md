@@ -7,6 +7,6 @@ project_slug: cosmogenic
 
 # Where Water Meets Time: Hydrology and Cosmogenic Isotopes
 
-The Where Water Meets Time project investigates the age, origin and circulation pathways of mineral and thermal waters in the Apuseni Mountains of Romania. Through the sampling of selected mineral and thermal water springs and the application of cosmogenic isotope analyses, the project aims to constrain groundwater residence times and reconstruct subsurface circulation pathways. By integrating groundwater dating with fluid geochemistry and regional geological and hydrogeological characteristics, the project seeks to understand the relationships between groundwater recharge, circulation depth and water–rock interactions. Ultimately, the project aims to develop an integrated hydrogeological interpretation of mineral and thermal water systems, highlighting the temporal dimension of groundwater circulation and evolution.
+When did the water flowing from an Apuseni spring last fall as rain or snow? One bottle may hold a mixture of recent rainfall and water that has travelled through the rock for much longer. For Where Water Meets Time, we sampled selected mineral and thermal springs in the Apuseni Mountains. We use naturally occurring isotopes produced by cosmic rays to estimate how long the water has spent underground. We then compare those estimates with the water chemistry and local geology to explore which springs receive recent recharge and which draw on longer, deeper circulation paths.
 
 {% include project-team.html slug="cosmogenic" %}

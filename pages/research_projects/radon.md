@@ -7,6 +7,6 @@ project_slug: radon
 
 # Radon Activity: Geochemistry of Mineral / Thermal Waters
 
-The project investigates natural radon activity in mineral and thermal waters at selected sites across western Romania, aiming to understand the geological and hydrogeochemical factors controlling its occurrence and spatial distribution. A distinctive aspect of the project is the application of on-site radon activity measurements rather than conventional laboratory-based analyses, minimizing potential radon losses associated with sample transport, storage and degassing. By integrating radon measurements with comprehensive fluid geochemical investigations, the project seeks to establish relationships between natural radioactivity, geological settings, groundwater circulation and water–rock interactions. Ultimately, the project aims to improve understanding of the processes governing radon activity in mineral and thermal water systems.
+With radon, the journey from the spring to the laboratory can change the very thing we want to measure. Some of the gas can escape from the sample, and radioactive decay continues while the bottle is in transit. That’s why we measure radon activity on site at selected mineral and thermal springs in western Romania. We can then compare those readings with the chemistry of the same waters and the geology around each outlet. Differences between springs give us clues about how radon enters groundwater from the surrounding rocks and how much escapes again as the water rises.
 
 {% include project-team.html slug="radon" %}

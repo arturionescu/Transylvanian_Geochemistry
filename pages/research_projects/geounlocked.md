@@ -7,6 +7,6 @@ project_slug: geounlocked
 
 # GeoUnlocked: Unlocking Earth Science for Everyone
 
-The GeoUnlocked project aims to bridge the gap between scientific research and society by making Earth sciences accessible, engaging and understandable to a wider audience. Through interactive workshops, educational activities, scientific demonstrations, field excursions and digital resources, the project introduces students and the general public to the fascinating world of geology, volcanology, geochemistry and environmental sciences. Particular emphasis is placed on translating complex scientific concepts into accessible and visually engaging content, drawing on real-world research experiences and discoveries. Ultimately, GEOUNLOCKED seeks to stimulate scientific curiosity, promote Earth science literacy, strengthen public engagement with research and inspire the next generation of Earth scientists.
+If you saw bubbles rising through a spring, how would you find out what was in them? That’s the kind of question we bring from the field into a GeoUnlocked workshop. Students and visitors get to think through the choices we face as geoscientists. What would you measure first? Where would you take a second sample? What result would make you change your mind? Through demonstrations, field trips and online resources, we share the observations and experiments behind our work on volcanoes, rocks, water and gases. We especially enjoy the moment someone suggests a question we hadn’t thought to ask.
 
 {% include project-team.html slug="geounlocked" %}

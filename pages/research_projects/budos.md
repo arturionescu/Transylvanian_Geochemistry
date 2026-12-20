@@ -7,6 +7,6 @@ project_slug: budos
 
 # Torjai Büdös Barlang: Mineral Geochemistry
 
-The Torjai Büdös-barlang project investigates the geochemical processes governing native sulfur formation and deposition within a distinctive cave environment characterized by abundant geological CO₂ and H₂S emissions. A significant aspect of this system is the transformation of hydrogen sulfide into elemental sulfur, which accumulates on the cave walls. By quantifying sulfur deposition rates and integrating these measurements with gas geochemical data and emission rates, the project aims to establish a sulfur mass balance and determine the proportion of hydrogen sulfide converted into native sulfur relative to that released into the atmosphere. Ultimately, the project seeks to improve understanding of gas–mineral interactions, sulfur cycling and mineralization in natural geological degassing environments.
+The yellow coating on the walls of Torjai Büdös-barlang begins with a gas. Most of the gas entering the cave is CO₂, but it also carries hydrogen sulfide. Some of the sulfur in that gas ends up on the walls as native sulfur. We measure how quickly sulfur accumulates on collection plates and compare the results with the composition and flow of gas through the cave. From those measurements we can build a sulfur mass balance and estimate what fraction of the incoming sulfur stays on the walls. The rest may leave the cave in the gas or take another chemical form.
 
 {% include project-team.html slug="budos" %}

@@ -7,6 +7,6 @@ project_slug: apuseni
 
 # Apuseni Springline: Tracing the Origins and Geochemical Evolution of Thermal and Mineral Waters in the Apuseni Mountains
 
-The Apuseni Springline project investigates the origin, circulation and geochemical evolution of thermal and mineral waters across the diverse geological environments of the Apuseni Mountains, Romania. By integrating water and gas chemistry, stable isotope analyses and regional geological and hydrogeological data, the project aims to identify groundwater recharge areas, reconstruct subsurface circulation pathways and characterize the processes responsible for water mineralization and geothermal heating. Particular emphasis is placed on the role of faults and fracture networks in facilitating deep fluid migration, the interaction between groundwater and different geological formations, and the contribution of deep-seated gases to water chemistry.
+Two springs can emerge close together in the Apuseni Mountains and differ markedly in temperature and mineral content. The distance between them on a map tells us little about the routes their waters have taken underground. In Apuseni Springline, we use stable isotopes to look for the areas where rain and snowmelt enter the ground. Dissolved minerals help us identify the rocks the water has encountered, while the gases offer clues to inputs from greater depths. We compare these findings with mapped faults and fractures to see which routes could allow water to circulate deeply, warm up and return to the surface.
 
 {% include project-team.html slug="apuseni" %}
