@@ -115,11 +115,25 @@ We held our first three summer schools in Romania’s Eastern Carpathians. Below
     <div>
       <h3 lang="hu">Fluidumvadászok</h3>
       <p lang="hu">Mintavételtől a felszín alatti folyamatokig</p>
-      <p class="education-event-date">Dr. Artur Ionescu · <time datetime="2026-10-09T17:00">9 October 2026, 17:00</time></p>
+      <p class="education-event-date">Dr. Artur Ionescu · <time datetime="2026-10-09">9 October 2026</time></p>
       <p>Babeș–Bolyai University, Sfântu Gheorghe (Sepsiszentgyörgy) Externsion · Faculty of Environmnetal Sciences and Engineering</p>
       <p>A lecture in Hungarian on how researchers use samples collected in the field to investigate processes below the surface.</p>
     </div>
   </article>
+  <article class="education-lecture" style="margin-top: 1.5rem;">
+    <a href="{{ '/assets/education/biroul-meu-poster.png' | relative_url }}"
+     aria-label="View the full Biroul meu lecture poster">
+      <img src="{{ '/assets/education/biroul-meu-poster.png' | relative_url }}"
+         width="3367" height="4762" loading="lazy"
+         alt="Lecture poster showing a volcano, an ice cave, and field sampling beside a spring">
+  </a>
+  <div>
+    <h3 lang="ro">Biroul meu, între foc, gheață și gaze</h3>
+    <p lang="ro">O zi (aproape) normală din viața unui cercetător</p>
+    <p class="education-event-date">Dr. Artur Ionescu · Romanian</p>
+    <p>A talk about what a day of geochemistry fieldwork can look like, from volcanoes and ice caves to sampling at mineral springs. At Colegiul Tehnic Ana Aslan from Cluj-Napoca, 12.01.2026</p>
+  </div>
+</article>
 </div>
 
 <style>
