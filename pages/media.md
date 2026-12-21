@@ -58,6 +58,11 @@ coverage:
     language: Portuguese
     description: "Portuguese television visits São Miguel in the Azores during the 2023 workshop on volcanic lakes."
     url: "https://www.rtp.pt/noticias/pais/lagos-vulcanicos-investigadores-internacionais-em-sao-miguel_v1511543"
+  - title: "Hungarian Researchers Study the Age of Groundwater in Varanasi"
+    source: "Newspaper clipping"
+    language: Hindi
+    description: "Hungarian researchers and colleagues at Banaras Hindu University collected groundwater samples in Varanasi to study the age of the water and how it is replenished."
+    url: "/assets/img/uploads/varanasi-newspaper.jpg"
   - title: "Vorstoß ins Innere eines Vulkans"
     source: GEO
     date_label: "January 2022"
