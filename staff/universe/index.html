@@ -32,6 +32,9 @@ main{display:grid;grid-template-columns:minmax(0,1fr) clamp(390px,33vw,540px);he
 #map .core:is(:hover,:focus-visible,.on) .mark{opacity:.17}
 #map .core:is(:hover,:focus-visible){opacity:1!important}
 .leaders{background:#f1f5f4;border-left:3px solid #b78a36;padding:0 10px;margin:10px 0}
+.leaders .row:first-child{color:#78500d;font-weight:700;border-bottom:1px solid #d6c6a9}
+.leaders .row:first-child .n{color:#78500d;font-weight:700}
+.leaders .row:first-child:hover{background:#f6eedc}
 .leaders .row:last-child{border-bottom:0}
 .leaders .row{padding-block:8px}
 #panel{min-width:0;background:#fbfcfc;overflow-y:auto;overscroll-behavior:contain}
@@ -138,6 +141,8 @@ const fullName=p=>p.name+(p.years?' · '+p.years:'');
 const roleIcon=i=>`<i class="symbol r${i}" aria-hidden="true"></i>`;
 const grouped=G.map((_,g)=>P.filter(p=>p.focus===g).sort((a,b)=>a.role-b.role||a.name.localeCompare(b.name)));
 const core=P.filter(p=>p.focus<0),central=i=>P[i]?.focus<0;
+const leadership={name:'Scientific Leadership & Coordination',dark:'#976511'};
+const leadIndex=G.length, clusters=[...G,leadership], members=[...grouped,core];
 const positions=['Group leader','Group coordinator'];
 const projectBy=slug=>J.find(j=>j.id===slug);
 const pairs=[];
@@ -160,7 +165,7 @@ function buildWheel(){
  let defs='',layers='',names='',lead='';
  const step=(360-G.length*5.8)/(P.length-core.length);
  let spans=G.map((g,i)=>grouped[i].length*step+5.8),start=-spans[0]/2-shift(535)+turn;
- for(let i=0;i<8;i++){
+ for(let i=0;i<G.length;i++){
   const g=G[i],list=grouped[i],end=start+spans[i],mid=(start+end)/2;
   mids[i]=mid+shift(380);
   const up=Math.cos((mid+shift(535))*rad)>0,lo=start+.48,hi=end-.48;
@@ -246,8 +251,8 @@ function paint(){
    }
    focus=angles[id]||0;
  }else if(view==='group'){
-   for(let p of grouped[id].filter(pass))on.add(p.id);
-   focus=mids[id];
+   for(let p of members[id].filter(pass))on.add(p.id);
+   focus=mids[id]??0;
  }else if(view==='project'){
    for(let n of projectBy(id).team)if(pass(P[n])){
     on.add(n);if(!central(n))connections.push(radiusLine(n,3.8));
@@ -268,10 +273,10 @@ function paint(){
  $('lines').innerHTML=connections.join('');
  for(let c of map.querySelectorAll('.core')){
   const k=+c.dataset.person,selected=view==='person'&&k===id;
-  c.classList.toggle('on',selected);c.setAttribute('aria-pressed',String(selected));
+  c.classList.toggle('on',selected||(view==='group'&&id===leadIndex&&on.has(k)));c.setAttribute('aria-pressed',String(selected));
   c.style.opacity=(role>0||(!all&&!on.has(k))) ? .44 : 1;
  }
- if(zoom>1&&(view==='group'||view==='person')){[cx,cy]=view==='person'&&central(id)?[0,0]:at(380,focus);viewport()}
+ if(zoom>1&&(view==='group'||view==='person')){[cx,cy]=(view==='person'&&central(id))||(view==='group'&&id===leadIndex)?[0,0]:at(380,focus);viewport()}
 }
 function row(action,icon,title,sub='',count=''){
 return `<button class="row" data-do="${action}">${icon}<span>${esc(title)}${sub?'<small>'+esc(sub)+'</small>':''}</span>${count!==''?'<span class="n">'+esc(count)+'</span>':''}</button>`}
@@ -288,20 +293,22 @@ function peopleList(list){
   return filtered.length?heading(val,filtered.length)+filtered.map(p=>personRow(p)).join(''):'';
  }).join('')||showNone('No one in this role is listed here. Select All to see other roles.')
 }
+const leaderRows=list=>list.map(p=>personRow(p,positions[p.id]+' · '+p.projects.length+' projects')).join('');
 const matches=()=>{
  const q=normalized($('q').value);
- return {persons:visible().filter(p=>normalized(p.name+' '+p.work).includes(q)),projects:J.filter(j=>normalized(j.name+' '+j.id).includes(q)&&j.team.some(n=>pass(P[n])))}
+ return {persons:visible().filter(p=>normalized(p.name+' '+p.work+' '+(central(p.id)?leadership.name:G[p.focus].name)).includes(q)),projects:J.filter(j=>normalized(j.name+' '+j.id).includes(q)&&j.team.some(n=>pass(P[n])))}
 };
 function render(follow=false){
  const people=visible(),over=['home','list','projects'].includes(view);
  $('roles').innerHTML=['All',...roles].map((r,i)=>`<button data-do="role/${i-1}" aria-pressed="${role===i-1}" aria-label="${r}">${i?roleIcon(i-1):''}${i===1?'Current':r} ${i?P.filter(p=>p.role===i-1).length:P.length}</button>`).join('');
  let html='';
  if(over){
-   html=title('50 people · 49 projects · 8 clusters','The TGRG People Universe');
+   html=title(`${P.length} people · ${J.length} projects · ${clusters.length} clusters`,'The TGRG People Universe');
    html+=`<p>Choose a name to see shared projects. Each person appears once, under a suggested research focus or group role.</p>`;
    html+=`<div class="tabs">${['Clusters','People','Projects'].map((t,i)=>`<button aria-pressed="${view===['home','list','projects'][i]}" data-do="${['home','list','projects'][i]}">${t}</button>`).join('')}</div>`;
    if(view==='home'){
-    if(role<1)html+='<div class="leaders">'+personRow(P[0],'Group leader · 49 projects')+personRow(P[1],'Group coordinator · 13 projects')+'</div>';
+    const heads=core.filter(pass);
+    html+='<div class="leaders">'+groupRow(leadership,leadIndex,heads.length)+leaderRows(heads)+'</div>';
     html+=G.map((g,i)=>groupRow(g,i,grouped[i].filter(pass).length)).join('');
     html+=`<p class="note">Curves link people in different clusters who share at least four project credits. Select any name, including the leader or coordinator, to explore shared projects.</p>`;
    }else if(view==='list')html+=peopleList(people);
@@ -316,15 +323,21 @@ function render(follow=false){
  }else{
    html='<button data-do="back" class="back">← Back</button>';
    if(view==='group'){
-    let g=G[id],list=grouped[id].filter(pass);
-    html+=title('Suggested focus · '+list.length+' '+(list.length===1?'person':'people'),g.name);
-    html+=peopleList(list);
-    html+=`<p class="note">Placement reflects published interests and roles. Choose a name for the projects that list that person.</p>`;
+    let g=clusters[id],list=members[id].filter(pass);
+    if(id===leadIndex){
+      html+=title('Central cluster · '+list.length+' '+(list.length===1?'person':'people'),g.name);
+      html+=list.length?'<div class="lead-list">'+leaderRows(list)+'</div>':showNone('Select All or Current to see the group leader and coordinator.');
+    }else{
+      html+=title('Suggested focus · '+list.length+' '+(list.length===1?'person':'people'),g.name);
+      html+=peopleList(list);
+      html+=`<p class="note">Placement reflects published interests and roles. Choose a name for the projects that list that person.</p>`;
+    }
    }else if(view==='person'){
     const p=P[id];
     html+=title((central(id)?positions[id]:single[p.role])+(p.years?' · '+p.years:''),p.name);
     html+=`<p class="description">${esc(p.work)}</p>`;
-    if(!central(id))html+=groupRow(G[p.focus],p.focus,'›');
+    const cluster=central(id)?leadIndex:p.focus;
+    html+=groupRow(clusters[cluster],cluster,'›');
     if(!p.projects.length)html+='<p>No project team page in this edition lists this person. Their placement is based on their public bio.</p>';
     else{
       const co=P.filter(q=>q.id!==id&&pass(q)&&q.projects.some(s=>p.projects.includes(s)));
@@ -413,18 +426,18 @@ function printPages(){
  $('paper').innerHTML=`<section class="sheet">
   <img class="brandmark" src="${mark}" alt="">
   <div class="kicker">Transylvanian Geochemistry Research Group &nbsp; / &nbsp; People</div>
-  <h1>One group, eight research clusters</h1>
+  <h1>Nine clusters in the TGRG People Universe</h1>
   <p class="intro">50 people across 49 projects and supporting roles. Each person appears once, grouped by a suggested focus from their bio and project credits.</p>
-  <div class="byline"><div><strong>Artur Ionescu</strong><b>Group leader</b><small>49 projects</small><strong>Botond-Csanád Kurucz</strong><b>Group coordinator</b><small>13 projects</small></div><span>29 current members including both roles &nbsp; / &nbsp; 13 alumni &nbsp; / &nbsp; 8 visitors</span></div>
+  <div class="byline"><div><strong>Artur Ionescu</strong><b>Group leader</b><small>49 projects</small><strong>Botond-Csanád Kurucz</strong><b>Group coordinator</b><small>13 projects</small></div><span><strong style="color:#f5d69c">${esc(leadership.name)}</strong><br>29 current members &nbsp; / &nbsp; 13 alumni &nbsp; / &nbsp; 8 visitors</span></div>
   <table><colgroup><col style="width:21%"><col style="width:39%"><col style="width:20%"><col style="width:20%"></colgroup>
   <thead><tr><th>Suggested focus</th><th>Current members</th><th>Alumni</th><th>Visitors</th></tr></thead><tbody>${table}</tbody></table>
   <p class="legendtext">* The bio establishes a research interest or support role. None of the 49 public project pages reviewed lists this person. A dash means no one was placed in that cell.</p>
   ${footer(1)}</section>
   <section class="sheet atlas"><div class="graph"></div><div>
   <div class="kicker">50 people &nbsp; / &nbsp; 49 projects</div><h1>The TGRG<br>People Universe</h1>
-  <p>The eight clusters surround the group leader and coordinator. Lines connect people in different clusters who appear together on at least four project pages.</p>
+  <p>Eight research clusters surround the central leadership cluster. Lines connect people in different clusters who appear together on at least four project pages.</p>
   ${roles.map((r,i)=>`<div class="row">${roleIcon(i)}${r} &nbsp; · &nbsp; ${P.filter(p=>p.role===i).length}</div>`).join('')}
-  <h2>At the centre</h2><p>Group leader Artur Ionescu is listed on all 49 projects. Group coordinator Botond-Csanád Kurucz is listed on 13, including Carbosense and Pokolsár.</p>
+  <h2>${esc(leadership.name)}</h2><p>Group leader Artur Ionescu is listed on all 49 projects. Group coordinator Botond-Csanád Kurucz is listed on 13, including Carbosense and Pokolsár.</p>
   <h2>Across clusters</h2><p>Iulia-Georgiana Ungur and Cătălin-George Cîrje share six project credits, including Covasna, Movile Cave and Pokolsár.</p>
   <p>Shared credits do not establish that people worked together at the same time.</p>
   </div>${footer(2)}</section>`;
