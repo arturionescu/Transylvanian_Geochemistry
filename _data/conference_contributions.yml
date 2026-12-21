@@ -1,0 +1,255 @@
+- id: "pako-elsedima-2026"
+  type: "conference_contribution"
+  year: 2026
+  title: "From early observations to modern geochemistry: A historical perspective on mineral waters and natural gas seepages in the Eastern Carpathians"
+  authors: "Kinga Pakó, Artur Ionescu, Melinda Vigh"
+  venue: "ELSEDIMA XIII – Environmental Legislation, Safety Engineering and Disaster Management"
+  details: "12–13 November, Cluj-Napoca, Romania"
+  topics: ["Hydrogeochemistry", "Deep Carbon"]
+  members: ["arturionescu","kingapako"]
+
+- id: "veress-elsedima-2026"
+  type: "conference_contribution"
+  year: 2026
+  title: "Quantifying elemental sulfur deposition across the CO₂-H₂S gas chemocline in the Stinky Cave, Eastern Carpathians"
+  authors: "Balázs-Zoltán Veress, Artur Ionescu, Botond-Csanád Kurucz, Melinda Vigh"
+  venue: "ELSEDIMA XIII – Environmental Legislation, Safety Engineering and Disaster Management"
+  details: "12–13 November, Cluj-Napoca, Romania"
+  topics: ["Cave Environments"]
+  members: ["balazsveress", "arturionescu", "botondkurucz"]
+
+- id: "kurucz-elsedima-2026"
+  type: "conference_contribution"
+  year: 2026
+  title: "Tectonic control on geogenic CO₂ degassing in the Covasna Region, Eastern Carpathians"
+  authors: "Botond-Csanád Kurucz, Artur Ionescu, Giancarlo Tamburello, Matei Rogozan, Melinda Vigh"
+  venue: "ELSEDIMA XIII – Environmental Legislation, Safety Engineering and Disaster Management"
+  details: "12–13 November, Cluj-Napoca, Romania"
+  topics: ["Deep Carbon"]
+  members: ["botondkurucz", "arturionescu", "mateirogozan"]
+
+- id: "ionescu-elsedima-2026"
+  type: "conference_contribution"
+  year: 2026
+  title: "Deep Carbon Transfer and Water-Gas-Rock Interaction in the Harghita–Perșani Volcanic Region"
+  authors: "Artur Ionescu, Efthymia Efstathiou"
+  venue: "ELSEDIMA XIII – Environmental Legislation, Safety Engineering and Disaster Management"
+  details: "12–13 November, Cluj-Napoca, Romania"
+  topics: ["Hydrogeochemistry", "Volcanology", "Deep Carbon"]
+  members: ["arturionescu", "efthymiaefstathiou"]
+
+- id: "ionescu-cbga-2026"
+  type: "conference_contribution"
+  year: 2026
+  title: "Deep Carbon and Water-Gas-Rock Interaction in the Harghita-Perșani Volcanic Region"
+  authors: "Artur Ionescu, Efthymia Efstathiou"
+  venue: "XXIII International Congress of the Carpathian-Balkan Geological Association"
+  details: "9–11 September, Cluj-Napoca, Romania"
+  topics: ["Hydrogeochemistry", "Volcanology", "Deep Carbon"]
+  members: ["arturionescu", "efthymiaefstathiou"]
+
+- id: "sarbu-icsb-2026"
+  type: "conference_contribution"
+  year: 2026
+  title: "BioVermiculations in sulfidic caves in Albania"
+  authors: "Serban M. Sarbu, Traian Brad, Raluca I. Băncilă, Mihai Hristescu, Artur Ionescu, Mark Maraun, Tamás Varga, Marjan Temovski, Balázs Áron Baráth, Danny Ionescu, Mina Bizic, Johann A. Gamboa Carrillo, Scott Tighe, Vasile Gherman, Alin Tudorache"
+  venue: "27th International Conference on Subterranean Biology"
+  details: "7–12 September, Mangalia, Romania"
+  topics: ["Cave Environments", "Geomicrobiology"]
+  members: ["arturionescu"]
+
+- id: "bumb-cvl-2026"
+  type: "conference_contribution"
+  year: 2026
+  title: "Best practices in investigating carbon-dioxide diffuse emission, based on the 1st CCVG-CVL Joint Workshop"
+  authors: "Luca Bumb, Artur Ionescu, Carlo Cardellini, Fátima Viveiros, César Andrade, Pedro A. Hernández, Germán D. Padilla, Salvatore Inguaggiato, M. Patricia Jácome Paz, Anna Jentsch, Walter Duesing, Franco Tassi"
+  venue: "12th IAVCEI Commission on Volcanic Lakes Workshop (CVL 12)"
+  details: "9–18 March, Philippines"
+  topics: ["Deep Carbon"]
+  members: ["arturionescu", "lucabumb"]
+
+- id: "hilma-cvl-2026"
+  type: "conference_contribution"
+  year: 2026
+  title: "Geochemical and Isotopic Characterization of Fluids from the Ciomadul Volcanic Area: Results from the Carpathian Fluid Geochemistry Summer Schools"
+  authors: "Tudor Hilma, Artur Ionescu, Pedro A. Hernández, Germán D. Padilla, Salvatore Inguaggiato, Rebecca Biagi, Francesco Capecchiacci, Franco Tassi"
+  venue: "12th IAVCEI Commission on Volcanic Lakes Workshop (CVL 12)"
+  details: "9–18 March, Philippines"
+  topics: ["Hydrogeochemistry", "Volcanology"]
+  members: ["tudorhilma","arturionescu"]
+
+- id: "ionescu-iwic-2026"
+  type: "conference_contribution"
+  year: 2026
+  title: "Importance of Thermal Equilibrium in the Formation of Glaciovolcanic Caves"
+  authors: "Artur Ionescu, Linda Sobolewski, Christian Stenner, Lee Florea"
+  venue: "11th International Workshop on Ice Caves (IWIC XI)"
+  details: "8–14 February, Ghețar, Romania"
+  topics: ["Volcanology", "Cave Environments"]
+  members: ["arturionescu", "lindasobolewski"]
+
+- id: "bumb-voitesti-2025"
+  type: "conference_contribution"
+  year: 2025
+  title: "Assessing Tectonic CO₂ Degassing Through Flux Measurements in Covasna"
+  authors: "Luca Bumb, Artur Ionescu, Giancarlo Tamburello"
+  venue: "Sesiunea Științifică Anuală «Ion Popescu Voitești»"
+  details: "5 December, Cluj-Napoca, Romania"
+  topics: ["Deep Carbon"]
+  members: ["lucabumb","arturionescu"]
+
+- id: "bokor-voitesti-2025"
+  type: "conference_contribution"
+  year: 2025
+  title: "Radon Variability in Thermal and Mineral Water Springs and Wells of the Apuseni Mountains and the Romanian Sector of the Pannonian Basin"
+  authors: "Gergő Bokor, Artur Ionescu, Salvatore Giammanco"
+  venue: "Sesiunea Științifică Anuală «Ion Popescu Voitești»"
+  details: "5 December, Cluj-Napoca, Romania"
+  topics: ["Hydrogeochemistry"]
+  members: ["gergobokor", "arturionescu"]
+
+- id: "ungur-voitesti-2025"
+  type: "conference_contribution"
+  year: 2025
+  title: "Tracing Tectonic CO₂ Through Fluid Geochemistry in Covasna"
+  authors: "Iulia-Georgiana Ungur, Artur Ionescu, Franco Tassi, Rebecca Biagi"
+  venue: "Sesiunea Științifică Anuală «Ion Popescu Voitești»"
+  details: "5 December, Cluj-Napoca, Romania"
+  topics: ["Hydrogeochemistry", "Deep Carbon"]
+  members: ["iuliaungur", "arturionescu"]
+
+- id: "hilma-voitesti-2025"
+  type: "conference_contribution"
+  year: 2025
+  title: "Developing a Robust Biogeochemical Sampling Protocol for Fluid-Derived CO₂ Systems: Adapting Methodology to Diverse Fluid Manifestations"
+  authors: "Tudor-Ștefan Hilma, Artur Ionescu, Franco Tassi, Donato Giovannelli"
+  venue: "Sesiunea Științifică Anuală «Ion Popescu Voitești»"
+  details: "5 December, Cluj-Napoca, Romania"
+  topics: ["Hydrogeochemistry", "Deep Carbon", "Geomicrobiology"]
+  members: ["tudorhilma", "arturionescu"]
+
+- id: "ionescu-voitesti-2025"
+  type: "conference_contribution"
+  year: 2025
+  title: "Decoding Deep Carbon Emissions: The Carpathian Mountains as a Natural Laboratory for Extreme CO₂ Environments"
+  authors: "Artur Ionescu, József-Szilárd Baló, Cătălin-George Cîrje, Iulia-Georgiana Ungur, Gergő Bokor, Anita Bozsik, Luca Bumb, Bogdan-Mihai Cerbu, Ioan Chiș, Raluca Andreea Ciur, Miriam Dragomir, Tudor-Ștefan Hilma, Botond Holinka, Előd Kőmives, Botond-Csanád Kurucz, Andrei Moldoveanu, Dragos Muntean, Anamaria Muntean-Sarlea, Matei Rogozan, Kamilla Toth, Balázs-Zoltán Veress"
+  venue: "Sesiunea Științifică Anuală «Ion Popescu Voitești»"
+  details: "5 December, Cluj-Napoca, Romania"
+  topics: ["Deep Carbon"]
+  members: ["arturionescu"]
+
+- id: "cardellini-ccvg-2025"
+  type: "conference_contribution"
+  year: 2025
+  title: "Investigating CO₂ diffuse emission: best practices and future developments"
+  authors: "Carlo Cardellini, Fátima Viveiros, César Andrade, Walter Duesing, Pedro A. Hernández, Salvo Inguaggiato, Artur Ionescu, M. Patricia Jácome Paz, Anna Jentsch, Boglárka-Mercedesz Kis, Germán D. Padilla, Réka Szalay, Franco Tassi, Marco Tassi, Mauro Tieri, Giorgio Virgili"
+  venue: "15th IAVCEI–CCVG Field Workshop on Volcanic Gases"
+  details: "2 September, Sapporo, Japan · Abstract 06"
+  pdf: "https://ccvg.iavceivolcano.org/content/uploads/sites/7/2025/09/ccvg2025_program_abstracts_v2.pdf#page=14"
+  topics: ["Deep Carbon", "Volcanology"]
+  members: ["arturionescu"]
+
+- id: "rogozan-environment-progress-2025"
+  type: "conference_contribution"
+  year: 2025
+  title: "Tracing Tectonic CO₂ Through Fluid Geochemistry in Covasna"
+  authors: "Matei Rogozan, Artur Ionescu, Franco Tassi, Rebecca Biagi"
+  venue: "ENVIRONMENT & PROGRESS"
+  details: "14 November, Cluj-Napoca, Romania"
+  topics: ["Hydrogeochemistry", "Deep Carbon"]
+  members: ["mateirogozan", "arturionescu", "rebeccabiagi"]
+
+- id: "bumb-environment-progress-2025"
+  type: "conference_contribution"
+  year: 2025
+  title: "Assessing Tectonic CO₂ Degassing Through Flux Measurements in Covasna"
+  authors: "Luca Bumb, Artur Ionescu, Giancarlo Tamburello"
+  venue: "ENVIRONMENT & PROGRESS"
+  details: "14 November, Cluj-Napoca, Romania"
+  topics: ["Deep Carbon"]
+  members: ["lucabumb","arturionescu"]
+
+- id: "ionescu-environment-progress-2025"
+  type: "conference_contribution"
+  year: 2025
+  title: "Decoding Deep Carbon Emissions: The Carpathian Mountains as a Natural Laboratory for Extreme CO₂ Environments"
+  authors: "Artur Ionescu, Franco Tassi, Orlando Vaselli, Carlo Cardellini, László Palcsu, Melinda Vigh, Nicoleta Brisan"
+  venue: "ENVIRONMENT & PROGRESS"
+  details: "14 November, Cluj-Napoca, Romania"
+  topics: ["Deep Carbon"]
+  members: ["arturionescu"]
+
+- id: "ionescu-smart-diaspora-2025"
+  type: "conference_contribution"
+  year: 2025
+  title: "Decoding Deep Carbon Emissions: The Carpathian Mountains as a Natural Laboratory for Extreme CO₂ Environments"
+  authors: "Artur Ionescu, József-Szilárd Baló, Cătălin-George Cîrje, Iulia-Georgiana Ungur, Anita Bozsik, Luca Bumb, Bogdan-Mihai Cerbu, Ioan Chiș, Raluca Andreea Ciur, Miriam Dragomir, Tudor-Ștefan Hilma, Botond Holinka, Előd Kőmives, Botond-Csanád Kurucz, Andrei Moldoveanu, Dragos Muntean, Anamaria Muntean-Sarlea, Matei Rogozan, Kamilla Toth, Balázs-Zoltán Veress"
+  venue: "Smart Diaspora 2025 – Interdisciplinary Frontiers of Knowledge: Extreme Environments from Past to Future"
+  details: "5 November, Cluj-Napoca, Romania"
+  topics: ["Deep Carbon"]
+  members: ["arturionescu"]
+
+- id: "ionescu-topo-europe-2025"
+  type: "conference_contribution"
+  year: 2025
+  title: "Quantifying Present and Past Geological CO₂ Degassing: The Carpathian Mofettic Area"
+  authors: "Artur Ionescu"
+  venue: "TOPO-EUROPE Workshop"
+  details: "30 September, Sopron, Hungary"
+  topics: ["Deep Carbon"]
+  members: ["arturionescu"]
+
+- id: "komives-szekelyfold-2025"
+  type: "conference_contribution"
+  year: 2025
+  title: "Eruption History of Covasna’s Devil’s Pond and Its Connection with the Vrancea Seismicity"
+  authors: "Előd Kőmives, Artur Ionescu, Melinda Vigh"
+  venue: "XXV. Székelyföldi Geológus Találkozó"
+  details: "Miercurea Ciuc (Csíkszereda), Romania"
+  topics: ["Mud Volcanism"]
+  members: ["elodkomives","arturionescu"]
+
+- id: "holinka-szekelyfold-2025"
+  type: "conference_contribution"
+  year: 2025
+  title: "The Cadastre of Mineral Waters of the Barót Mountains and Their Deep Carbon Emissions"
+  authors: "Botond Holinka, Artur Ionescu, Melinda Vigh"
+  venue: "XXV. Székelyföldi Geológus Találkozó"
+  details: "Miercurea Ciuc (Csíkszereda), Romania"
+  topics: ["Hydrogeochemistry", "Deep Carbon"]
+  members: ["botondholinka", "arturionescu"]
+
+- id: "ionescu-erdelyi-termeszettudomanyi-2024"
+  type: "conference_contribution"
+  year: 2024
+  title: "Jelen és múlt mélységi szén-dioxid kibocsátása a keleti-kárpátok mofettikus területein"
+  authors: "Artur Ionescu, József-Szilárd Baló, Alexandra-Maria Câțu, Ioan Chiș, Cătălin-George Cîrje, Miriam Dragomir, Botond Holinka, Előd Kőmives, Matei Rogozan, Iulia-Georgiana Ungur"
+  venue: "23. Erdélyi Természettudományi Konferencia (MTNE)"
+  topics: ["Deep Carbon"]
+  members: ["arturionescu"]
+
+- id: "ionescu-voitesti-2024"
+  type: "conference_contribution"
+  year: 2024
+  title: "Present and Past Deep Carbon Emissions in the Carpathian Mofettic Areas"
+  authors: "Artur Ionescu, József-Szilárd Baló, Alexandra-Maria Cățu, Ioan Chiș, Cătălin-George Cîrje, Botond Holinka, Iulia-Georgiana Ungur"
+  venue: "Sesiunea Științifică Anuală «Ion Popescu Voitești»"
+  topics: ["Deep Carbon"]
+  members: ["arturionescu"]
+
+- id: "ionescu-environment-progress-2024"
+  type: "conference_contribution"
+  year: 2024
+  title: "Origin and geochemistry of fluid manifestations in the Ukrainian Carpathians: a comprehensive review and novel interpretations"
+  authors: "Artur Ionescu, Elemer Laszlo, Franco Tassi, László Palcsu, Orlando Vaselli"
+  venue: "ENVIRONMENT & PROGRESS"
+  topics: ["Hydrogeochemistry", "Deep Carbon"]
+  members: ["arturionescu"]
+
+- id: "ionescu-icub-deep-carbon"
+  type: "conference_contribution"
+  title: "Decoding Deep Carbon Emissions: The Carpathian Mountains as a Natural Laboratory for Extreme CO₂ Environments"
+  authors: "Artur Ionescu"
+  venue: "ICUB meeting, University of Bucharest"
+  topics: ["Deep Carbon"]
+  members: ["arturionescu"]

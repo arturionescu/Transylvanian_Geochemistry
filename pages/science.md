@@ -31,6 +31,7 @@ description: Publications and scientific outputs of TGRG
         <option value="">All output types</option>
         <option value="article">Journal articles</option>
         <option value="proceeding">Proceedings</option>
+        <option value="conference_contribution">Conference contributions</option>
         <option value="preprint">Preprints</option>
         <option value="thesis">Theses</option>
         <option value="internship">Internships</option>
@@ -52,8 +53,11 @@ description: Publications and scientific outputs of TGRG
 
   <div id="tgrg-publications">
 
-  {% assign publications = site.data.publications
-     | sort: "year" | reverse %}
+  {% assign publications = site.data.publications %}
+  {% if site.data.conference_contributions %}
+    {% assign publications = publications | concat: site.data.conference_contributions %}
+  {% endif %}
+  {% assign publications = publications | sort: "year", "first" | reverse %}
 
   {% for pub in publications %}
 
@@ -66,7 +70,7 @@ description: Publications and scientific outputs of TGRG
 
       <div class="tgrg-pub-meta">
         <span>{{ pub.type | replace: "_", " " | capitalize }}</span>
-        <span>{{ pub.year }}</span>
+        {% if pub.year %}<span>{{ pub.year }}</span>{% endif %}
       </div>
 
       <h3>{{ pub.title | escape }}</h3>
@@ -308,7 +312,7 @@ document.addEventListener("DOMContentLoaded", function () {
   const empty = document.getElementById("pub-empty");
 
   const years = [...new Set(
-    cards.map(card => card.dataset.year)
+    cards.map(card => card.dataset.year).filter(Boolean)
   )].sort((a, b) => Number(b) - Number(a));
 
   years.forEach(value => {
