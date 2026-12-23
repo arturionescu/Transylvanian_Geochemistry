@@ -20,6 +20,31 @@
     - gergobokor
     - botondkurucz
 
+- slug: hysed-ro
+  title: "Hydrocarbon Seepage Database of Romania"
+  description: "Read More"
+  team:
+    - arturionescu
+
+- slug: ciomadul
+  title: "Ciomadul"
+  description: "Read More"
+  team:
+    - arturionescu
+    - attilaferencz
+
+- slug: pontus
+  title: "Pontus"
+  description: "Read More"
+  team:
+    - arturionescu
+
+- slug: rock2gas
+  title: "Rock2Gas"
+  description: "Read More"
+  team:
+    - arturionescu
+
 - slug: carpathians
   title: "Discovering the Carpathian Volcanism"
   description: "Read More"
