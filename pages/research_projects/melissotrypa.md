@@ -1,6 +1,6 @@
 ---
 layout: project-summary
-title: "Sulfidic Caves of Albania"
+title: "Melissotrypa"
 permalink: /pages/research_projects/melissotrypa/
 project_slug: melissotrypa
 ---
